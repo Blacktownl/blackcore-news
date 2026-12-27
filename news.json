@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "2026-12-27-rsa-authentication-manager-cve-2026-103052",
+      "published": "2026-12-27",
+      "sourceDate": "2026-12-26",
+      "category": "Pažeidžiamumai",
+      "region": "Tarptautinė",
+      "title": "RSA Authentication Manager: kritinė saugumo spraga reikalauja atnaujinimo",
+      "summary": "Gruodžio 26 d. paskelbta informacija apie kritinį RSA Authentication Manager pažeidžiamumą CVE-2026-103052. Organizacijoms rekomenduojama patikrinti naudojamas versijas ir įdiegti pataisas.",
+      "body": [
+        "RSA Authentication Manager naudojama tapatybei patvirtinti organizacijose. CVE-2026-103052 susijęs su nuotolinio kodo vykdymo rizika CT-KIP paslaugoje. Viešame CVE įraše nurodytas kritinis pavojingumas; aktyvaus išnaudojimo fakto pagal turimus šaltinius netvirtiname.",
+        "Administratoriams svarbu inventorizuoti RSA sistemas, patikrinti gamintojo nurodytas paveiktas versijas ir suplanuoti atnaujinimą. Pataisytos versijos: 8.9 P4, 8.8 P5 ir 8.7 SP2 P8.",
+        "Po atnaujinimo patikrinkite paslaugos veikimą, įvertinkite autentifikavimo žurnalus ir, jei įmanoma, apribokite nereikalingą išorinę prieigą. Vadovaukitės gamintojo rekomendacijomis."
+      ],
+      "sources": [
+        {
+          "name": "NIST NVD – CVE-2026-103052",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-103052"
+        },
+        {
+          "name": "GitHub Advisory Database",
+          "url": "https://github.com/advisories/GHSA-x4p2-9x73-xfp5"
+        }
+      ]
+    }
+  ]
+}

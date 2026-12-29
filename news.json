@@ -2,6 +2,33 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-29-citrix-cem-duomenu-incidentas",
+      "published": "2026-12-29",
+      "sourceDate": "2026-12-28",
+      "category": "Duomenų nutekėjimai",
+      "region": "Tarptautinė",
+      "title": "„Citrix“ patvirtino debesijos įrenginių valdymo sistemos duomenų nutekėjimą",
+      "summary": "Gruodžio 28 d. „Citrix“ pranešė apie neteisėtą prieigą prie „Endpoint Management“ debesijos aplinkos ir dalies klientų duomenų kopijavimą. Įmonė atkūrė paslaugą ir ragina klientus pakeisti sistemoje naudotus prieigos duomenis.",
+      "body": [
+        "„Citrix“ duomenimis, incidentas įvyko 2026 m. gruodžio 24 d. ir palietė dalį „Citrix Endpoint Management“ (CEM) debesijos klientų. Bendrovė pranešė, kad pasinaudota žinomu trečiosios šalies komponento „Apache Axis“ pažeidžiamumu CVE-2026-90436.",
+        "Paveiktų klientų informacija gali apimti naudotojų kontaktus, valdomų įrenginių duomenis, jų vietos istoriją bei integracijoms skirtus prieigos raktus ir sertifikatus. Viešame pranešime nenurodytas bendras paveiktų klientų skaičius.",
+        "Bendrovė teigia nutraukusi neteisėtą prieigą, atkūrusi debesijos aplinką naujuose serveriuose ir pakeitusi savo valdomus prieigos duomenis. Paveikti klientai informuoti tiesiogiai; tyrimas ir stebėsena tęsiami.",
+        "Organizacijoms, naudojančioms CEM debesijos paslaugą, rekomenduojama pakeisti integracijų slaptažodžius, API raktus ir prieigos žetonus, atnaujinti susijusius sertifikatus bei peržiūrėti paskyrų ir valdomų įrenginių veiklą nuo gruodžio 24 d. Darbuotojus verta įspėti apie galimus tikslinius sukčiavimo pranešimus.",
+        "Savarankiškai diegiamo „XenMobile Server“ aplinkų šis konkretus debesijos duomenų incidentas, gamintojo teigimu, nepalietė. Tačiau gamintojas patvirtina pažeidžiamumo išnaudojimą neapsaugotose šio produkto sistemose ir ragina nedelsiant įdiegti oficialiame biuletenyje CTX697472 nurodytas pataisas.",
+        "BlackCore rekomenduoja į paslaugų tiekėjo incidentą reaguoti ne tik atnaujinant programinę įrangą: būtina patikrinti susietų sistemų prieigas ir įvertinti galimas duomenų apsaugos bei incidento pranešimo pareigas."
+      ],
+      "sources": [
+        {
+          "name": "Citrix – oficialus pranešimas apie incidentą",
+          "url": "https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/"
+        },
+        {
+          "name": "Citrix saugumo biuletenis CTX697472",
+          "url": "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html"
+        }
+      ]
+    },
+    {
       "id": "2026-12-27-rsa-authentication-manager-cve-2026-103052",
       "published": "2026-12-27",
       "sourceDate": "2026-12-26",

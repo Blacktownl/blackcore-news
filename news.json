@@ -2,6 +2,68 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-30-princess-cruises-rezervaciju-duomenys-sukciavimas",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-30",
+      "category": "Sukčiavimas",
+      "region": "Tarptautinė",
+      "title": "Sukčiai apsimeta „Princess Cruises“ ir laiškuose naudoja tikrus kelionių užsakymų duomenis",
+      "summary": "Kruizų bendrovė patvirtino, kad dalis jos klientų sulaukė apgaulingų mokėjimo ar pinigų grąžinimo reikalavimų. Tikslūs rezervacijos duomenys laiške nėra įrodymas, kad siuntėjas patikimas.",
+      "body": [
+        "Gruodžio 30 dieną „USA TODAY“ pranešė apie sukčiavimą, nukreiptą prieš „Princess Cruises“ keleivius. Bendrovės atstovai žiniasklaidai patvirtino, kad klientus pasiekė žmonių, apsimetančių jos darbuotojais, pranešimai, kuriuose reikalaujama atlikti mokėjimą arba siūloma grąžinti pinigus.",
+        "Pasak apie laiškus pranešusių keleivių, juose būta tikrų kelionės duomenų: užsakymo numerio, keleivio vardo, kelionės informacijos ir kai kuriais atvejais ankstesnių mokėjimų detalių. Dalis pranešimų gąsdino galimu rezervacijos atšaukimu. Toks individualizuotas sukčiavimas yra įtikinamesnis už bendro pobūdžio šlamštą.",
+        "Kol kas nėra patvirtinta, kaip nusikaltėliai gavo rezervacijų informaciją. Vien jos naudojimas neįrodo, kad šiuo metu buvo įsilaužta į pačios kruizų bendrovės sistemas. Bendrovė teigia tirianti pranešimus ir ragina klientus neatsakyti į įtartinas žinutes.",
+        "Keliautojams rekomenduojama mokėjimo būseną patikrinti savarankiškai atsidarius oficialią paslaugos teikėjo svetainę arba susisiekus su kelionių agentu anksčiau žinomu numeriu. Netikėtuose laiškuose pateiktų mokėjimo nuorodų nevertėtų naudoti, net jei užsakymo detalės visiškai sutampa.",
+        "Jeigu įtartinoje svetainėje jau įvesti kortelės duomenys, nedelsiant susisiekite su kortelės išdavėju per oficialų kanalą ir aptarkite jos blokavimą bei galimų operacijų kontrolę. Jei atskleidėte prisijungimo duomenis, pakeiskite slaptažodį oficialioje svetainėje ir nutraukite nepažįstamas sesijas, jei tokia funkcija prieinama.",
+        "BlackCore rekomendacija Lietuvos kelionių agentūroms ir elektroninėms parduotuvėms: iš anksto informuokite klientus, kokiais kanalais siunčiami mokėjimo priminimai, ribokite darbuotojų prieigą prie rezervacijų duomenų ir nustatykite aiškią įtartinų laiškų pranešimo tvarką."
+      ],
+      "sources": [
+        {
+          "name": "USA TODAY (per AOL) – bendrovės pareiškimas, 2026-12-30",
+          "url": "https://www.aol.com/articles/princess-cruises-customers-targeted-apparent-050029000.html"
+        },
+        {
+          "name": "TravelPulse – bendrovės atstovo komentaras, 2026-12-29",
+          "url": "https://www.travelpulse.com/news/cruise/princess-cruises-warns-guests-about-fraudulent-payment-emails"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-apache-syncope-atakos-anatomija-cve-2026-149407",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-21",
+      "category": "BlackCore analizė",
+      "region": "Tarptautinė",
+      "title": "Atakos anatomija: kaip demonstracinė „Apache Syncope“ sistema tapo grėsme vidinei infrastruktūrai",
+      "summary": "„Apache Software Foundation“ gruodžio 21 dieną paskelbė apie neteisėtą prieigą prie dalies vidinių sistemų ir atsarginių kopijų. Gruodžio 30 dieną incidentą vėl iškėlė kibernetinio saugumo žiniasklaida – jo pamokos aktualios ir mažoms įmonėms.",
+      "body": [
+        "Kas įvyko? 2026 metų gruodžio 8 dieną „Apache Software Foundation“ (ASF), daugelio atvirojo kodo projektų organizacija, aptiko neteisėtą prieigą prie dalies savo infrastruktūros. Gruodžio 21 dieną paskelbtame oficialiame pranešime organizacija nurodė, kad tyrimas susiejo incidentą su viešai pasiekiama „Apache Syncope“ demonstracine sistema. Gruodžio 30 dieną įvykį aptarė „The Hacker News“. Tai nėra tą dieną prasidėjusi ataka: analizuojame jau dokumentuotą incidentą, kurio saugumo pamokos tebėra aktualios.",
+        "Technologinis kontekstas. „Apache Syncope“ yra tapatybių valdymo sistema. Tokios platformos padeda tvarkyti naudotojų paskyras, teises ir ryšius su kitomis informacinėmis sistemomis. Jos gali turėti prieigą prie didesnės organizacijos infrastruktūros, todėl net atskiras bandomasis egzempliorius turi būti griežtai izoliuotas. Šiuo atveju problema buvo ne vien konkrečios programos saugumo spraga. Svarbu ir tai, kokias privilegijas suteikė demonstracinė aplinka bei kokius išteklius buvo galima pasiekti iš paveiktų sistemų.",
+        "Pirminės prieigos ir pažeidžiamumo esmė. ASF patvirtino, kad demonstracinėje sistemoje lankytojams testavimui buvo suteikiama administratoriaus prieiga. CVE-2026-149407 apibūdina nepakankamą komponentų izoliaciją: paveiktoje programinėje įrangoje esantis komponentas galėjo suteikti administravimo veiksmams poveikį serverio operacinei sistemai. Tai svarbus skirtumas tarp teisės valdyti programą ir teisės kontroliuoti visą serverį. Apie konkrečias nusikaltėlio naudotas komandas, tapatybę ar platesnę veiklą ASF nepaskelbė, todėl šių detalių nepriskiriame dokumentuotam incidentui.",
+        "Konceptuali atakos schema gynybos požiūriu: viešai pasiekiama demonstracinė aplinka → nepakankamai izoliuotos administravimo teisės → pavojus sistemų saugumo riboms → neteisėta prieiga prie dalies vidinių išteklių. Ši supaprastinta schema iliustruoja patvirtintus esminius rizikos taškus, o ne išsamų įsibrovimo veiksmų protokolą. Kiekvienoje riboje gynyba galėjo būti sustiprinta: apribojant viešą prieigą, izoliuojant bandomąsias paskyras, atskiriant tinklus ir neleidžiant nekritinei sistemai naudoti jautrių infrastruktūros paslapčių.",
+        "Patvirtintos pasekmės ir tyrimo ribos. Organizacija pranešė apie prieigą prie kai kurių vidinių sistemų, atsarginių kopijų ir jose saugomų prisijungimo duomenų. Ji nurodė pakeitusi galimai atskleistus prisijungimo duomenis, išjungusi demonstracinę sistemą, uždariusi nustatytus prieigos kelius ir informavusi susijusius projektus bei šalis. ASF vertinimu, jos projektų išeities kodas ir programinės įrangos leidimai nebuvo paveikti. Viešas pranešimas neatskleidžia, ar konkretūs duomenys buvo nukopijuoti, todėl neteisinga tai pateikti kaip patvirtintą duomenų vagystę arba programinės įrangos tiekimo grandinės kompromitavimą.",
+        "Ką turi patikrinti „Syncope“ administratoriai? Oficialus CVE įrašas nurodo paveiktas 3.0, 4.0 ir 4.1 leidimų šakas ir rekomenduoja pereiti į 4.1.5 arba 4.2.0 versiją. Administratoriams taip pat nurodyta patikrinti, ar sukonfigūruotame komponentų kataloge neliko „ConnId CMD“ jungties JAR failo, jį pašalinti, jeigu yra, ir iš naujo paleisti visas „Syncope Core“ instancijas. Darbus atlikite pagal gamintojo rekomendacijas savo prižiūrimoje aplinkoje, iš anksto suplanuodami atsarginę kopiją, patikrą ir galimą paslaugos sutrikimą. Vien atnaujintos versijos numeris šiuo atveju dar nepatvirtina, kad visi nesaugūs komponentai pašalinti.",
+        "Hipotetinis Lietuvos smulkiojo verslo pavyzdys. Įmonė turi veikiančią elektroninę parduotuvę ir atskirą demonstracinę svetainę, skirtą papildiniams išbandyti. Abi aplinkos naudoja tą pačią duomenų bazės paskyrą arba bendrą atsarginių kopijų saugyklą. Jeigu bandomoji svetainė pažeidžiama, vien jos išjungimo gali nepakakti, nes ta pati prieiga gali veikti ir kitur. Tai iliustracija, o ne patvirtinta ASF infrastruktūros konfigūracija. Praktinis sprendimas – atskiri techniniai prisijungimai, atskira saugykla su ribotomis teisėmis ir sintetiniai klientų duomenys bandomojoje aplinkoje.",
+        "Gynybos kontrolinis sąrašas. Inventorizuokite visas bandomąsias svetaines, demonstracines aplikacijas ir senus subdomenus. Kiekvienai aplinkai paskirkite atsakingą asmenį ir nustatykite, kas gali ją pasiekti. Pašalinkite nebereikalingas sistemas, atskirkite jų tinklus bei paskyras, neperkelkite į jas realių klientų duomenų. Patikrinkite, ar slaptažodžiai, API raktai ir atsarginių kopijų teisės nėra bendri su produkcine aplinka. Užtikrinkite, kad administravimo veiksmų bei prisijungimų žurnalai būtų išsaugomi ir periodiškai peržiūrimi.",
+        "Incidento valdymas. Jeigu teisėtai prižiūrimos sistemos žurnaluose aptinkate įtartiną administravimo veiklą, išsaugokite susijusius įrašus, izoliuokite paveiktą paslaugą ir nustatykite, kokios kitos sistemos galėjo naudoti tuos pačius prisijungimo duomenis. Pakeiskite galimai paveiktas paslaptis, panaikinkite nereikalingas sesijas ir teises, atkūrimą vykdykite tik iš patikimos aplinkos. Atlikus techninius pakeitimus svarbu patvirtinti, kad paslaugos veikimas ir saugumo kontrolės iš tiesų atkurti. Jei savo jėgomis įvertinti rizikos nepavyksta, kreipkitės per BlackCore pagalbos formą.",
+        "BlackCore išvada. Demonstracinė sistema nėra automatiškai mažos rizikos sistema. Jos svarbą lemia ne reklaminis pavadinimas ar paskirtis, o realios teisės, tinklo ryšiai ir pasiekiami duomenys. Šis incidentas rodo, kodėl būtina mažinti privilegijas, fiziškai arba logiškai izoliuoti bandomąją infrastruktūrą bei nepriklausomai saugoti atsargines kopijas. Vienos sistemos kompromitavimas neturėtų atverti kelio prie svarbiausių organizacijos išteklių."
+      ],
+      "sources": [
+        {
+          "name": "Apache Software Foundation – oficialus incidento pranešimas, 2026-12-21",
+          "url": "https://infra.apache.org/blog/security-notice-2026.html"
+        },
+        {
+          "name": "CVE – oficialus CVE-2026-149407 įrašas, 2026-12-21",
+          "url": "https://www.cve.org/CVERecord?id=2026-149407"
+        },
+        {
+          "name": "The Hacker News – incidento ir pataisų apžvalga, 2026-12-30",
+          "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-mistral-vibe-atakos-anatomija",
       "published": "2026-12-30",
       "sourceDate": "2026-12-28",

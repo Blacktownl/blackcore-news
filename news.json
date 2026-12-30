@@ -2,6 +2,68 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-30-linux-bunkerbuster-cve-2026-157642",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-28",
+      "category": "Pažeidžiamumai",
+      "region": "Tarptautinė",
+      "title": "„BunkerBuster“: „Linux“ branduolio spraga gali apeiti IPv6 ugniasienės taisykles",
+      "summary": "Gruodžio 28 d. „Ikotas Labs“ viešai pademonstravo, kaip pažeidžiamame „Linux“ serveryje galima pasiekti ugniasienės blokuojamą paslaugą. Administratoriams svarbu patikrinti CVE-2026-157642 pataisų būklę ir nepasikliauti vien paties serverio ugniasiene.",
+      "body": [
+        "„Ikotas Labs“ tyrėjai gruodžio 28 d. paskelbė apie „BunkerBuster“ vadinamą pažeidžiamumą CVE-2026-157642. Jis susijęs su „Linux“ branduolio tinklo posisteme ir tam tikromis IPv6 srauto apdorojimo sąlygomis gali sutrikdyti ugniasienės atliekamą prieigos kontrolę.",
+        "Tyrėjai problemą atkartojo „Ubuntu“ ir „Arch Linux“ aplinkose. Jų bandymas parodė, kad išorinis klientas gali pasiekti užblokuotą SSH paslaugą. Tai savaime nesuteikia prisijungimo teisių: paslaugos autentifikavimas išlieka būtinas. Viešai patvirtintų realių atakų aptiktuose šaltiniuose nėra.",
+        "Didžiausią dėmesį turėtų skirti įmonės, turinčios viešai pasiekiamų IPv6 serverių, kuriuose administravimo sąsajos ar duomenų bazės apsaugotos tik vietine ugniasiene. Ne kiekviena IPv6 naudojanti sistema yra vienodai pažeidžiama – reikšmės turi branduolio versija ir tinklo konfigūracija.",
+        "Pagrindinio „Linux“ branduolio pataisos įtrauktos į 6.6.166, 6.12.123, 6.18.69, 7.3.10 ir 7.4 versijas. Distribucijos gali perkelti pataisą į senesnes palaikomas versijas, todėl reikia vadovautis konkrečios distribucijos CVE įrašu, o ne vien versijos numeriu. Patikros metu „Ubuntu“ standartinių branduolių pataisos kelioms palaikomoms laidoms dar buvo rengiamos.",
+        "Kol nėra tinkamo atnaujinimo, rekomenduojama apriboti administravimo paslaugų pasiekiamumą nepriklausoma tinklo ar debesijos ugniasiene, naudoti autentifikuotą VPN bei išjungti nereikalingas paslaugas. IPv6 nustatymų nekeiskite neįvertinę sistemos priklausomybių.",
+        "Įdiegę distribucijos pateiktą pataisą ir prireikus perkrovę serverį, patikrinkite veikiančio branduolio versiją ir iš patikimos išorinės vietos įsitikinkite, kad administravimo paslaugos nėra viešai pasiekiamos. Ankstesnės, atskiros IPv6 spragos pataisa nereiškia, kad ši problema taip pat išspręsta."
+      ],
+      "sources": [
+        {
+          "name": "Ikotas Labs – tyrėjų pranešimas, 2026-12-28",
+          "url": "https://ikotaslabs.com/en/news/2026-12-28"
+        },
+        {
+          "name": "Ubuntu – CVE-2026-157642",
+          "url": "https://ubuntu.com/security/CVE-2026-157642"
+        },
+        {
+          "name": "The Hacker News – 2026-12-29",
+          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-ui-tars-cve-2026-81735",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-28",
+      "category": "Pažeidžiamumai",
+      "region": "Tarptautinė",
+      "title": "Aktyviai išnaudojama DI agento „UI-TARS“ spraga: pažeidžiami npm paketai",
+      "summary": "„Pluto Security“ gruodžio 28 d. pranešė apie išnaudojamą kritinę CVE-2026-81735 spragą „UI-TARS“ komponentuose. Tyrėjų patikros metu taisymas dar nebuvo patekęs į paveiktus npm paketus.",
+      "body": [
+        "Kibernetinio saugumo tyrėjai iš „Pluto Security“ paskelbė, kad atvirojo kodo DI agentų projekto „UI-TARS“ komponentuose esantis pažeidžiamumas CVE-2026-81735 jau naudojamas atakose. Apie realų išnaudojimą pranešta remiantis „VulnCheck“ stebėjimais; šios bendrovės išnaudojamų pažeidžiamumų katalogas nėra tas pats, kas JAV CISA KEV.",
+        "Spragai suteiktas maksimalus CVSS įvertinimas – 10,0 iš 10. Rizika kyla tuomet, kai paveikti MCP (Model Context Protocol) serveriai veikia HTTP režimu ir yra pasiekiami per tinklą be būtino autentifikavimo. Tokiu atveju užpuolikas gali vykdyti veiksmus serverį paleidusios paskyros teisėmis.",
+        "Tyrėjai nurodo, kad gruodžio 28 d. vis dar riziką kėlė npm paketai mcp-http-server 1.2.4, @agent-infra/mcp-server-commands 1.2.29 ir @agent-infra/mcp-server-filesystem 1.2.29. Liepos mėnesį į pirminį kodą įtrauktas pakeitimas nebuvo išleistas šių paketų naujinimo forma, o lapkričio 9 d. pati projekto saugykla buvo archyvuota.",
+        "Papildomai tyrėjai aptiko atskirą vietinio HTTP serverio apsaugos problemą. Todėl vien prieigos apribojimas vietiniu adresu nėra visapusiškas sprendimas. Viešai pateiktuose pranešimuose nėra duomenų, kad ir ši antroji problema jau būtų išnaudojama realiose atakose.",
+        "Organizacijoms rekomenduojama inventorizuoti DI agentų komponentus kūrėjų kompiuteriuose bei serveriuose, išjungti paveiktus HTTP serverius, pašalinti nenaudojamus paketus arba pereiti prie prižiūrimo sprendimo. Jei komponentas būtinas, tyrėjai pataria naudoti vietinį stdio režimą, kuriame neatidaroma tinklo paslauga.",
+        "Jeigu paveiktas serveris anksčiau buvo pasiekiamas nepatikimame tinkle, jį reikėtų izoliuoti, išsaugoti įvykių žurnalus, ištirti netikėtus procesus bei prieigas. Po incidento įvertinimo iš patikimo įrenginio pakeiskite galimai pasiekiamus prieigos raktus ir slaptažodžius. Vien paketo versijos numerio nepakanka įsitikinti, kad programinis kodas saugus."
+      ],
+      "sources": [
+        {
+          "name": "Pluto Security – tyrėjų pranešimas, 2026-12-28",
+          "url": "https://pluto.security/blog/cvss-10-in-bytedance/"
+        },
+        {
+          "name": "VulnCheck – CVE-2026-81735",
+          "url": "https://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution"
+        },
+        {
+          "name": "GitHub Advisory Database – CVE-2026-81735",
+          "url": "https://github.com/advisories/GHSA-p68p-fq8j-3639"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-papercut-ng-mf-saugumo-atnaujinimas",
       "published": "2026-12-30",
       "sourceDate": "2026-12-29",

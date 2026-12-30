@@ -2,6 +2,68 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-30-iphone-p7-duomenu-vagyste",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-29",
+      "category": "Kenkėjiškos programos",
+      "region": "Pasaulis / ES",
+      "title": "„P7“ kenkėjiška programa kelia grėsmę „iPhone“ naudotojų duomenims",
+      "summary": "„iVerify“ tyrėjai aptiko aktyvią duomenų vagystės kampaniją, kurios pėdsakų užfiksuota daugiau nei 90 šalių ir teritorijų. „iPhone“ naudotojams rekomenduojama nedelsiant įdiegti naujausią jų modeliui skirtą saugumo atnaujinimą.",
+      "body": [
+        "Gruodžio 29 dieną „iVerify“ paskelbė „P7“ kenkėjiškos programos tyrimą. Tyrėjai, analizuodami duomenų siuntimo serverių srautą ir programos pavyzdžius, nustatė tūkstančiams užkrėstų telefonų būdingą veiklą, įskaitant atvejus Prancūzijoje ir Vokietijoje.",
+        "Programa gali rinkti išsaugotus slaptažodžius, kriptovaliutų piniginių duomenis ir dalį susirašinėjimo informacijos. Duomenis priimančių serverių adresai slepiami įprastai atrodančiuose žinomų prekių ženklų paveikslėliuose, todėl vien tinklo blokavimo sąrašais pasikliauti nepakanka. Tai nereiškia, kad oficialios šių prekių ženklų programėlės yra užkrėstos.",
+        "Tyrėjai aptiko 25 debesijos saugyklas, naudotas kampanijoje. „Amazon Web Services“ išjungė šešias savo platformoje, tačiau paskelbimo metu kitos saugyklos vis dar veikė. Tikslus nukentėjusių Lietuvos gyventojų skaičius viešai nepaskelbtas.",
+        "Nustatymuose atverkite programinės įrangos atnaujinimų skiltį ir įdiekite naujausią įrenginiui prieinamą versiją. „Apple“ saugumo atnaujinimų sąraše nurodoma „iOS 27.3.1“, o kai kuriems senesniems telefonams skirta „iOS 18.7.13“ ar kita jų modeliui palaikoma versija.",
+        "Jeigu įtariate užkrėtimą, svarbiausių paskyrų slaptažodžius keiskite iš kito patikimo įrenginio, atšaukite neatpažįstamas prisijungimo sesijas ir peržiūrėkite finansines operacijas. Vien telefono perkrovimas neatšaukia jau įvykusios duomenų vagystės.",
+        "BlackCore rekomenduoja įmonėms centralizuotai tikrinti darbuotojų telefonų atnaujinimus, išsaugoti įtartinos tinklo veiklos įrašus ir pasitelkti mobiliųjų įrenginių saugumo specialistus, jei aptinkama tyrime aprašytų kompromitacijos požymių."
+      ],
+      "sources": [
+        {
+          "name": "iVerify – pirminis P7 kampanijos tyrimas, 2026-12-29",
+          "url": "https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos"
+        },
+        {
+          "name": "Apple – oficialus saugumo atnaujinimų sąrašas",
+          "url": "https://support.apple.com/en-us/100100"
+        },
+        {
+          "name": "The Hacker News – 2026-12-30 pranešimas",
+          "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html?m=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-linux-glibc-cve-2026-136270",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-29",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis",
+      "title": "„Linux“ glibc spraga CVE-2026-136270 leidžia vietiniams naudotojams įgyti administratoriaus teises",
+      "summary": "„Wakefield“ tyrėjai paskelbė, kad skirtingose „Linux“ distribucijose praktiškai atkūrė aukšto pavojingumo privilegijų didinimo spragą. Administratoriams reikia patikrinti glibc pataisų būklę, ypač bendro naudojimo sistemose.",
+      "body": [
+        "Gruodžio 29 dieną „Wakefield“ paskelbė tyrimą apie CVE-2026-136270 – seniai egzistuojantį GNU C bibliotekos (glibc) pažeidžiamumą. „Ubuntu“ saugumo komanda jam skyrė 7,8 balo pagal CVSS skalę; pirminės pataisos paskelbtos dar gruodžio 8 dieną.",
+        "Spraga gali sudaryti sąlygas ribotas teises turinčiam vietiniam naudotojui įgyti aukščiausias sistemos administratoriaus teises. Tyrėjai atkūrė tokį poveikį įvairiose „Debian“, „Ubuntu“, „Fedora“, RHEL ir kitų distribucijų aplinkose, tačiau pažeidžiamumas priklauso ir nuo konkrečios sistemos konfigūracijos.",
+        "Svarbu atskirti šią spragą nuo nuotolinio įsilaužimo be prisijungimo: užpuolikui pirmiausia reikia galimybės vykdyti veiksmus paveiktoje sistemoje. Peržiūrėti šaltiniai patvirtina laboratorinį išnaudojimą, bet nepatvirtina aktyvaus šios spragos naudojimo realiose atakose.",
+        "Didžiausia praktinė rizika kyla bendro naudojimo serveriams, darbo stotims ir infrastruktūrai, kurioje žemesnio lygio paskyras turi skirtingi naudotojai ar automatizavimo agentai. Pažeidus vieną paskyrą, šis trūkumas gali padidinti viso incidento poveikį.",
+        "Administratoriai turėtų pagal savo distribucijos oficialius saugumo pranešimus patikrinti įdiegtą glibc paketą ir įdiegti gamintojo pataisas. Vien bibliotekos versijos numeris nėra patikimas rodiklis, nes daugelis distribucijų pataisas perkelia į senesnes palaikomas versijas. Reikia suplanuoti sistemos perkrovimą, kad seni bibliotekos egzemplioriai neliktų veikiančiuose procesuose.",
+        "BlackCore rekomenduoja iki pataisymo apriboti nereikalingas vietines paskyras, tikrinti neįprastą administratoriaus teisių naudojimą ir prioritetą skirti bendro naudojimo sistemoms. Jei konkrečiai operacinės sistemos laidai pataisa nepateikta, reikia planuoti perėjimą į palaikomą ir pataisytą aplinką."
+      ],
+      "sources": [
+        {
+          "name": "Wakefield – pirminis tyrimas, atnaujintas 2026-12-29",
+          "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+        },
+        {
+          "name": "Ubuntu – oficiali CVE-2026-136270 informacija",
+          "url": "https://ubuntu.com/security/CVE-2026-136270"
+        },
+        {
+          "name": "BleepingComputer – 2026-12-30 pranešimas",
+          "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-italija-kibernetiniai-incidentai-ketvirtas-ketvirtis",
       "published": "2026-12-30",
       "sourceDate": "2026-12-30",

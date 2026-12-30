@@ -2,6 +2,60 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-30-italija-kibernetiniai-incidentai-ketvirtas-ketvirtis",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-30",
+      "category": "Įsilaužimai",
+      "region": "Italija / ES",
+      "title": "Italijoje daugiau nei dešimteriopai išaugo patvirtinto poveikio kibernetinių incidentų skaičius",
+      "summary": "Italijos vyriausybė pranešė apie 1 422 kibernetinius incidentus, kurių poveikis patvirtintas nuo spalio 1 iki gruodžio 28 dienos. Tarp didžiausią susirūpinimą keliančių taikinių yra bankai, energetikos, telekomunikacijų ir finansų sektoriaus IT paslaugų įmonės.",
+      "body": [
+        "Gruodžio 30 dieną Italijos vyriausybė paskelbė naujus duomenis po pasitarimo su nacionaline kibernetinio saugumo agentūra ir žvalgybos tarnybomis. Per tą patį laikotarpį 2025 metais buvo užregistruoti 137 patvirtinto poveikio incidentai, taigi šių metų rodiklis yra daugiau nei dešimt kartų didesnis.",
+        "Vien gruodžio 23–28 dienomis nustatytas 101 atvejis, kai ataka turėjo patvirtintą poveikį. Pernai tokiu pačiu laikotarpiu jų buvo šeši. Skaičiai apima būtent Italijoje užfiksuotus incidentus ir neleidžia automatiškai daryti išvadų apie padėtį Lietuvoje.",
+        "Paslaugų teikėjų pažeidžiamumas svarbus ir smulkiajam verslui: net jei pati įmonė nėra tiesioginis atakos taikinys, banko, ryšio operatoriaus ar išorinio IT partnerio veiklos sutrikimas gali apsunkinti atsiskaitymus, užsakymų vykdymą ir klientų aptarnavimą.",
+        "Viešai paskelbti duomenys neįrodo, kad visos atakos yra susijusios arba jas vykdo tas pats veikėjas. Incidentų skaičius taip pat nėra nukentėjusių klientų ar nutekintų duomenų įrašų skaičius.",
+        "BlackCore rekomenduoja įmonėms per šventes užtikrinti, kad atsakingas asmuo gautų saugumo įspėjimus, patikrinti svarbiausių sistemų atsarginių kopijų atkūrimą, apsaugoti administratorių paskyras daugiaveiksniu autentifikavimu ir turėti alternatyvius klientų aptarnavimo kanalus.",
+        "Gyventojams svarbu apie bankų paslaugų sutrikimus skaityti tik oficialiose bankų svetainėse arba programėlėse. Nepasitikėkite netikėtomis žinutėmis, kuriose tariamai dėl incidento prašoma patvirtinti prisijungimo duomenis ar pervesti pinigus."
+      ],
+      "sources": [
+        {
+          "name": "Reuters – Italijos vyriausybės paskelbta statistika, 2026-12-30",
+          "url": "https://www.reuters.com/legal/litigation/italy-reports-surge-cyberattacks-banks-energy-it-firms-2026-12-30/"
+        },
+        {
+          "name": "ANSA – Italijos vyriausybės pranešimas po pasitarimo, 2026-12-30",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/p.chigi-quadro-aggravato-degli-attacchi-cyber-101-solo-nella-settimana_1de82307-74c1-4acd-ae99-fed3686307de.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-rs-group-elektronines-prekybos-incidentas",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-30",
+      "category": "Įsilaužimai",
+      "region": "Jungtinė Karalystė / Europa / Pasaulis",
+      "title": "„RS Group“ kibernetinis incidentas gali sumažinti pajamas iki 100 mln. svarų sterlingų",
+      "summary": "Elektronikos ir pramonės komponentų tiekėja „RS Group“ patvirtino kibernetinį incidentą, paveikusį veiklą keliuose pasaulio regionuose. Bendrovės e. prekybos svetainės atkurtos, tačiau dalį kitų paslaugų planuojama atkurti etapais.",
+      "body": [
+        "Gruodžio 30 dieną Didžiosios Britanijos bendrovė „RS Group“ informavo investuotojus apie kibernetinio saugumo incidentą, paveikusį veiklą Europoje, Artimuosiuose Rytuose, Afrikoje ir Azijos bei Ramiojo vandenyno regione.",
+        "Reaguojant į incidentą buvo laikinai išjungtos elektroninės prekybos svetainės. Bendrovė pranešė suvaldžiusi incidentą ir atkūrusi svetaines, tačiau kitų paslaugų atkūrimas užtruks kelias savaites. Paskirstymo centrai tebeveikia, o daliai klientų siūlomi alternatyvūs užsakymų pateikimo būdai.",
+        "Bendrovė įvertino, kad vienkartinis neigiamas poveikis pajamoms greičiausiai neviršys 100 mln. svarų sterlingų. Tai prognozė, o ne jau patvirtintas nuostolis. Pranešimo metu reikšmingas poveikis prekybos rezultatams dar nebuvo nustatytas.",
+        "Viešai prieinamoje informacijoje neatskleista konkreti incidento priežastis, atakos vykdytojas ar patvirtinta pavogtų duomenų apimtis. Todėl nėra pagrindo šio incidento vadinti išpirkos reikalaujančios programos ataka.",
+        "Atvejis aktualus elektroninės prekybos įmonėms ir komponentų tiekimo grandinėms: veikiantis sandėlis negarantuoja, kad klientas gali pateikti užsakymą, jei neveikia pardavimo sistema. Smulkiajam verslui verta dokumentuoti atsarginį užsakymų priėmimo procesą, reguliariai išbandyti duomenų atkūrimą bei atskirti parduotuvės administravimo ir kitų sistemų prieigas.",
+        "Jeigu gaunate pranešimą apie pakeistus tiekėjo mokėjimo rekvizitus ar neįprastą užsakymo pateikimo procedūrą, jos autentiškumą patikrinkite anksčiau žinomu oficialiu kontaktu. Tai bendroji prevencinė rekomendacija, o ne patvirtintas sukčiavimo atvejis, susijęs su šiuo incidentu."
+      ],
+      "sources": [
+        {
+          "name": "Reuters – „RS Group“ paskelbta informacija, 2026-12-30",
+          "url": "https://www.reuters.com/world/uk/uk-industrial-supplier-rs-group-expects-profit-sales-hit-after-cyber-security-2026-12-30/"
+        },
+        {
+          "name": "The Independent / PA – paslaugų atkūrimas ir bendrovės prognozė, 2026-12-30",
+          "url": "https://www.independent.co.uk/news/business/shares-london-africa-middle-east-b3110069.html"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-belgijos-nyderlandu-banku-paslaugu-ribojimai",
       "published": "2026-12-30",
       "sourceDate": "2026-12-30",

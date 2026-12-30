@@ -2,6 +2,74 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-30-mistral-vibe-atakos-anatomija",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-28",
+      "category": "BlackCore analizė",
+      "region": "Prancūzija / ES",
+      "title": "Atakos anatomija: „Mistral Vibe“ incidentas atskleidė debesijos DI agentų prieigos riziką",
+      "summary": "Gruodį paviešintas incidentas paveikė dalį lapkričio pradžioje veikusių „Vibe“ darbo aplinkų. BlackCore nagrinėja, kodėl laikinos DI agentų aplinkos gali kelti ilgalaikį pavojų įmonės kodui ir prisijungimo duomenims.",
+      "body": [
+        "2026 m. gruodžio 27 d. Prancūzijos DI bendrovė „Mistral“ patvirtino saugumo incidentą, susijusį su dalimi debesijos darbo aplinkų. Gruodžio 28 d. „BleepingComputer“ paskelbė papildomą informaciją, gautą iš bendrovės pranešimų klientams ir atstovo. Incidentas įvyko ne gruodžio pabaigoje, o lapkričio pradžioje. Pasak bendrovės, neteisėta prieiga palietė ribotą skaičių lapkričio 3–4 dienomis sukurtų ir incidento metu aktyvių „Vibe“ aplinkų. Paveikti klientai pradėti informuoti gruodžio 24 d.",
+        "Kas yra „sandbox“? Tai atskira laikina skaičiavimo aplinka, kurioje DI agentas gali atlikti pavestą darbą, pavyzdžiui, peržiūrėti projekto failus, analizuoti dokumentus arba parengti programinio kodo pakeitimus. Ji nėra tapati visam kliento kompiuteriui ar visai jo debesijos infrastruktūrai. Vis dėlto joje gali būti labai vertingų duomenų: nukopijuotų projektų, darbo dokumentų, užduočių istorijos arba integracijoms reikalingų prieigos priemonių. Izoliuota aplinka mažina riziką, tačiau nepaverčia joje laikomų duomenų savaime nepasiekiamais.",
+        "Kas patvirtinta ir kas nežinoma? Bendrovė pranešė, kad neteisėta prieiga buvo suvaldyta per kelias valandas, pavogti prisijungimo duomenys atšaukti, o paveiktos aplinkos pašalintos. Tačiau klientų informavimo pranešimuose nenurodyta, kokie konkretūs failai buvo kiekvienoje aplinkoje ir kas tiksliai nukopijuota. Viešai nepaskelbtas pirminės prieigos būdas, išsamus incidento aptikimo mechanizmas ar paveiktų klientų skaičius. Todėl negalima teigti, kad buvo pavogti visi klientų projektai arba kad žinoma, kas surengė ataką.",
+        "Konceptuali incidento schema: nežinomas pirminės prieigos būdas → neteisėta prieiga prie ribotos grupės aktyvių darbo aplinkų → galimas jose esančių duomenų atskleidimas → prieigos apribojimas ir aplinkų pašalinimas → klientų patikros bei galimo poveikio vertinimas. Duomenų atskleidimo etapas čia žymi galimybę, o ne įrodytą kiekvieno kliento failų vagystę. Svarbu atskirti patvirtintą prieigą nuo rizikos, kuri gali kilti vėliau.",
+        "„Mistral“ techninėje dokumentacijoje paaiškinta, kad „Vibe Code Web“ gali dirbti su pasirinktomis „GitHub“ saugyklomis naudodamas integracijos teises. Veiksmų apimtį riboja naudotojo teisės ir pačiai programėlei suteiktos teisės. Tai paaiškina, kodėl įmonės turėtų atsakingai rinktis agentui prieinamus projektus. Tačiau dokumentacija aprašo produkto veikimą apskritai, o ne įrodo, kad konkretaus lapkričio incidento metu buvo pasinaudota būtent „GitHub“ integracija.",
+        "Didžiausia praktinė pamoka susijusi su prieigos priemonių gyvavimo ciklu. Jei projekto aplinkoje buvo naudojamas išorinės paslaugos API raktas, vien laikinos aplinkos pašalinimas to rakto automatiškai neatšaukia. Jo galiojimą lemia jį išdavusi paslauga. Poveikio vertinimas todėl turi apimti ne tik DI platformą, bet ir susijusias kodo saugyklas, svetainių administravimo sistemas, debesijos paslaugas bei kitus integruotus įrankius. Jei įmanoma, reikėtų išsaugoti turimus audito įrašus prieš pasibaigiant jų saugojimo terminui.",
+        "Hipotetinis pavyzdys: nedidelė Lietuvos skaitmeninių paslaugų įmonė pavedė DI agentui parengti elektroninės parduotuvės pataisą. Agentas gavo prieigą tik prie vienos saugyklos, tačiau užduoties failuose buvo įrašytas išorinės testavimo paslaugos raktas. Jei ta aplinka būtų paveikta incidento, įmonė turėtų patikrinti ne tik kodo pakeitimų istoriją, bet ir testavimo paslaugos prieigos žurnalus bei atšaukti rizikingą raktą. Tai iliustracija, o ne teiginys apie konkretų „Mistral“ klientą.",
+        "Kontrolinis sąrašas įmonei: 1) nustatyti, ar gautas oficialus pranešimas apie paveiktas aplinkas; 2) sudaryti jose naudotų projektų, failų ir integracijų sąrašą; 3) pakeisti galimai atskleistus raktus ir slaptažodžius juos išdavusiose sistemose; 4) peržiūrėti paskyrų, saugyklų bei paslaugų audito įrašus; 5) pašalinti nereikalingus DI integracijų leidimus; 6) įvertinti galimą poveikį asmens duomenims; 7) dokumentuoti veiksmus ir atsakingus asmenis. Patikras atlikite tik savo arba teisėtai administruojamose sistemose.",
+        "BlackCore išvada: debesijos DI agentas turi būti valdomas kaip reali programinė integracija, o ne kaip įprastas pokalbis. Suteikite tik užduočiai būtinas teises, atskirkite testavimo ir gamybines sistemas bei nenaudokite ilgalaikių paslapčių užduočių tekstuose. Jeigu nežinote, kokias prieigas esate suteikę ar kaip patikrinti galimo incidento poveikį jūsų įmonei, kreipkitės per BlackCore pagalbos formą."
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer – bendrovės atsakymas ir klientų informavimo detalės, 2026-12-28",
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+        },
+        {
+          "name": "Reuters – bendrovės pareiškimas, 2026-12-27",
+          "url": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/"
+        },
+        {
+          "name": "Mistral – oficiali GitHub integracijos teisių dokumentacija",
+          "url": "https://docs.mistral.ai/vibe/code/web/github-repositories-permissions"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-praktinis-mokymas-exchange-smtp-oauth",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-28",
+      "category": "BlackCore analizė",
+      "region": "Pasaulis / Lietuva",
+      "title": "Praktinis mokymas: kaip pasiruošti „Exchange Online“ SMTP slaptažodžių autentifikavimo išjungimui",
+      "summary": "2027 m. sausio pabaigoje „Microsoft“ planuoja pradėti riboti senąjį SMTP AUTH autentifikavimą. Įmonės gali iš anksto patikrinti, ar jų parduotuvės, skeneriai ir automatiniai pranešimai nepraras galimybės siųsti laiškus.",
+      "body": [
+        "„Microsoft“ paskelbė, kad nuo 2027 m. sausio pabaigos palaipsniui keis „Exchange Online“ SMTP AUTH bazinio autentifikavimo numatytąją būseną. Gruodžio 28 d. apie pasirengimo būtinybę priminė ir „BleepingComputer“. Tai planinis saugumo pakeitimas, o ne pranešimas apie įvykusį įsilaužimą. Jis svarbus įmonėms, kurios savo apskaitos, elektroninės prekybos ar kitose sistemose automatiniams laiškams naudoja „Microsoft 365“ pašto dėžutes.",
+        "Pirmiausia reikia suprasti, kad SMTP yra laiškų perdavimo protokolas, o bazinis autentifikavimas – vienas iš būdų patvirtinti prisijungiančios programos tapatybę. Senasis metodas remiasi naudotojo vardu ir slaptažodžiu. Net naudojant šifruotą TLS ryšį, ilgai galiojančių prisijungimo duomenų vagystės ir pakartotinio panaudojimo rizika išlieka. „OAuth 2.0“ leidžia naudoti konkrečiai prieigai skirtus riboto galiojimo prieigos ženklus. Saugus jų taikymas vis tiek reikalauja tinkamų leidimų, saugaus saugojimo ir stebėsenos.",
+        "1 žingsnis – inventorizacija. Užrašykite visas sistemas, kurios siunčia laiškus jūsų įmonės vardu. Patikrinkite interneto svetainės kontaktų formą, elektroninės parduotuvės užsakymų patvirtinimus, sąskaitų siuntimą, daugiafunkcių spausdintuvų skenavimo į el. paštą funkciją, stebėsenos pranešimus ir vidines programas. Prie kiekvienos sistemos nurodykite atsakingą asmenį, naudojamą pašto paslaugą ir prisijungimo būdą. Slaptažodžių į šį sąrašą neįrašykite.",
+        "2 žingsnis – įvertinkite, ar pokytis jums taikomas. Organizacijos administratorius „Exchange Admin Center“ gali pasinaudoti SMTP AUTH Clients Submission ataskaita. Oficialiose „Microsoft“ gairėse nurodoma, kad ji padeda nustatyti pašto dėžutes, kuriomis programos ir įrenginiai siunčia laiškus naudodami seną autentifikavimą. Rezultatus palyginkite su sudarytu inventoriaus sąrašu. Jei nežinote, iš kokios sistemos siunčiama, kreipkitės į jos administratorių ar tiekėją, o ne spėliokite pagal pašto dėžutės pavadinimą.",
+        "3 žingsnis – parinkite pakeitimo būdą. Jei naudojama programa palaiko šiuolaikinį autentifikavimą, vadovaukitės jos oficialiomis integracijos instrukcijomis. Atnaujinkite pasenusius papildinius arba suderinkite jų pakeitimą. Individualiai kurtoms programoms „Microsoft“ dokumentuoja SMTP su „OAuth 2.0“ ir alternatyvų laiškų siuntimą per „Microsoft Graph“. Nenaudokite visuotinio administratoriaus paskyros vien dėl to, kad reikia siųsti laiškus. Suteikite tik būtinus leidimus ir laikykite paslaptis atskiroje tam skirtoje saugykloje.",
+        "4 žingsnis – ištestuokite darbo procesus. Pirmiausia atlikite pakeitimą atskiroje testavimo aplinkoje arba ne kritinėje integracijoje. Nusiųskite bandomąjį laišką savo organizacijos kontroliuojamam gavėjui, patikrinkite pristatymą, siuntėjo adresą, klaidų žurnalus ir realių darbo scenarijų veikimą. Tik po sėkmingos patikros pakeiskite gamybinę integraciją ir stebėkite, ar laiškai patikimai pasiekia gavėjus. Iš anksto turėkite veiklos tęstinumo planą, jei perėjimas nepavyktų. Neatšaukite visų senų prieigų vienu metu, kol nepatikrintas jų pakeitimas.",
+        "5 žingsnis – nelaukite laikinos išimties pabaigos. „Microsoft“ gruodžio 16 d. pranešime nurodė savitarnos galimybę laikinai pratęsti bazinio SMTP autentifikavimo naudojimą iki 2027 m. kovo 31 d. ne daugiau kaip 50 pašto dėžučių. Tai nėra ilgalaikis sprendimas. Jei tokios išimties prireiktų veiklos tęstinumui užtikrinti, ją turi įvertinti teisėtas administratorius, nustatyti pakeitimo terminą ir stebėti likusias rizikas. Galutinio visiško pašalinimo data dar bus paskelbta, todėl tikrinkite oficialų grafiką.",
+        "Hipotetinis pavyzdys: Lietuvos elektroninė parduotuvė kiekvieną užsakymą patvirtina automatiniu laišku, o apskaitos sistema tuo pačiu adresu siunčia sąskaitas. Jeigu tik parduotuvė pereitų prie OAuth, sąskaitų siuntimo sistema vis tiek galėtų nustoti veikti. Administratorius turi testuoti abu procesus atskirai, patvirtinti, kad veikia ir klaidų pranešimai, o po sėkmingo perėjimo pašalinti nereikalingą senąją prieigą.",
+        "Kontrolinis sąrašas: patikrintos SMTP AUTH ataskaitos; identifikuotos visos laiškus siunčiančios sistemos; numatyti atsakingi asmenys; patikrintos programų palaikomos autentifikavimo technologijos; išbandytas siuntimas; stebimi pristatymo sutrikimai; pašalintos nebereikalingos prieigos. BlackCore išvada: modernizavimą reikia pradėti prieš numatytą pakeitimų diegimą, nes saugumas ir paslaugų tęstinumas priklauso nuo to, ar žinote visas savo integracijas. Jei reikia pagalbos nustatant, kaip jūsų svetainė ar sistema jungiasi prie pašto tarnybos, kreipkitės per BlackCore pagalbos formą."
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer – pasikeitimų apžvalga, 2026-12-28",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
+        },
+        {
+          "name": "Microsoft Exchange Team – oficialus pranešimas, 2026-12-16",
+          "url": "https://techcommunity.microsoft.com/blog/Exchange/reminder-smtp-auth-basic-authentication-will-be-disabled-by-default-soon/4583078"
+        },
+        {
+          "name": "Microsoft Learn – oficiali bazinio autentifikavimo dokumentacija",
+          "url": "https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/deprecation-of-basic-authentication-exchange-online"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-xchanging-italy-finansu-duomenu-nutekejimas",
       "published": "2026-12-30",
       "sourceDate": "2026-12-30",

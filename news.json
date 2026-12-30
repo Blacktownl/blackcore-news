@@ -2,6 +2,54 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-31-mazda-autentifikavimo-serverio-incidentas",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-30",
+      "category": "Duomenų nutekėjimai",
+      "region": "Japonija / pasaulis",
+      "title": "„Mazda“ patvirtino įsilaužimą į autentifikavimo sistemą: galėjo nutekėti iki 10 831 įrašo",
+      "summary": "Automobilių gamintoja gruodžio 30 d. pranešė apie neteisėtą prieigą prie vidinės prisijungimų sistemos. Galimas nutekėjimas apima darbuotojų ir verslo partnerių paskyrų informaciją, tačiau, bendrovės teigimu, ne klientų asmens duomenis.",
+      "body": [
+        "2026 m. gruodžio 30 d. „Mazda Motor Corporation“ paskelbė, kad pašalinis asmuo pasinaudojo sistemos pažeidžiamumu ir neteisėtai pasiekė bendrovės autentifikavimo serverį. Įsilaužimo pėdsakai susiję su gruodžio 24–25 dienomis; bendrovė apie incidentą sužinojo gruodžio 25 d.",
+        "Bendrovės vertinimu, galėjo būti atskleista iki 10 831 paskyrų duomenų įrašo, įskaitant pasikartojančius įrašus. Tai nėra patvirtintas unikalių nukentėjusių asmenų skaičius. Rizika siejama su darbuotojų, grupės įmonių, prekybos atstovų ir verslo partnerių vardais, elektroninio pašto adresais, naudotojų identifikatoriais bei slaptažodžiais. Bendrovės pranešime nenurodyta, kokia forma buvo saugomi slaptažodžiai.",
+        "„Mazda“ apribojo išorinę prieigą prie serverio, atnaujino galimai paveiktų paskyrų slaptažodžius ir, gruodžio 27 d. aptikusi papildomą įtartiną ryšį, blokavo įtariamo serverio komunikaciją. Dalis verslo sistemų prevenciškai sustabdytos. Tyrimas tęsiamas, o duomenų netinkamo panaudojimo bendrovė kol kas nepatvirtino.",
+        "Incidentas primena, kad centralizuota autentifikavimo infrastruktūra yra itin svarbus apsaugos objektas. Jei asmens prisijungimo duomenys tampa prieinami pašaliniams, kyla pavojus ir kitoms paslaugoms, ypač kai naudojami tokie patys slaptažodžiai. Verslo partneriai taip pat turėtų atidžiai vertinti tariamus bendrovės pranešimus apie paskyros atkūrimą.",
+        "BlackCore rekomenduoja paveiktiems naudotojams pakeisti visus kitose paslaugose pakartotinai naudotus slaptažodžius, įjungti daugiafaktorį autentifikavimą ir tikrinti įtartinas prisijungimo sesijas. Įmonėms verta peržiūrėti autentifikavimo sistemų atnaujinimus, prieigos žurnalus ir nereikalingas išorines prieigas. Oficialius įspėjimus tikrinkite nepriklausomai nuo gauto laiško, ypač jei prašoma prisijungti per nuorodą."
+      ],
+      "sources": [
+        {
+          "name": "Mazda Motor Corporation – oficialus pranešimas, 2026-12-30",
+          "url": "https://newsroom.mazda.com/en/publicity/release/2026/202612/261230a.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-basware-saskaitu-sistemos-duomenu-nutekejimas",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-29",
+      "category": "Duomenų nutekėjimai",
+      "region": "Suomija / ES",
+      "title": "„Basware“ duomenų nutekėjimas atskleidžia riziką sąskaitų ir tiekėjų valdymo sistemoms",
+      "summary": "Suomijos organizacijos gruodžio 29 d. paskelbė papildomos informacijos apie sąskaitų apdorojimo paslaugų teikėjo „Basware“ incidentą. Nukentėjo tiekėjų ir užsakymų informacija, o daliai verslo partnerių galėjo vėluoti mokėjimai.",
+      "body": [
+        "Gruodžio 29 d. Suomijos valstybinė miškų ir žemės valdymo organizacija „Metsähallitus“ patvirtino, kad per „Basware“ sistemų saugumo incidentą neteisėtai iškelta ir jos informacija. Remiantis paslaugų teikėjo tyrimu, įsilaužimas prasidėjo 2026 m. gruodžio 15 d.",
+        "Tarp paveiktų informacijos rūšių yra pirkimo sąskaitų ir užsakymų duomenys, tiekėjų kontaktinė bei banko sąskaitų informacija ir sistemos naudotojų asmens duomenys. „Metsähallitus“ teigimu, duomenų paviešinimo ar netinkamo panaudojimo požymių kol kas nenustatyta.",
+        "„Metsähallitus“ pranešė, kad pažeidžiamumas pašalintas, o gruodžio 21 d. sustabdytų paveiktų sistemų veikimas atkurtas gruodžio 28 d. Atskirame pranešime „Metsä Group“ nurodė sustabdžiusi savo ryšius su „Basware“ paslaugomis, kol bus patikrintas jų saugumas. Kitoms šios grupės sistemoms incidentas, jos teigimu, poveikio neturėjo, tačiau mokėjimai galėjo šiek tiek vėluoti.",
+        "Lietuvos įmonėms šis incidentas aktualus dėl elektroninių sąskaitų ir išorinių apskaitos paslaugų priklausomybių. Su tikrais tiekėjų duomenimis susijęs nutekėjimas gali padidinti įtikinamų sukčiavimo laiškų riziką, pavyzdžiui, apsimetant tiekėju ir prašant pakeisti mokėjimo rekvizitus. Tai rizikos scenarijus, o ne patvirtintas šio incidento padarinys.",
+        "BlackCore rekomenduoja visus prašymus keisti tiekėjo banko sąskaitą patvirtinti telefonu, naudojant iš anksto žinomą kontaktą. Didesniems mokėjimams taikykite antro darbuotojo patvirtinimą, reguliariai tikrinkite tiekėjų prieigos teises ir turėkite sąskaitų apdorojimo tęstinumo planą. Konkrečiai „Metsähallitus“ tiekėjams organizacija nurodė, kad dėl šio incidento nereikia papildomų veiksmų ar pakartotinai siųsti sąskaitų."
+      ],
+      "sources": [
+        {
+          "name": "Metsähallitus – oficialus incidento atnaujinimas, 2026-12-29",
+          "url": "https://www.metsa.fi/tiedotteet/baswareen-kohdistunut-tietomurto-ei-edellyta-toimenpiteita-metsahallituksen-toimittajilta/"
+        },
+        {
+          "name": "Metsä Group – oficialus pranešimas apie veiklos poveikį, 2026-12-29",
+          "url": "https://www.metsagroup.com/news-and-publications/news/2026/precautionary-measures-following-baswares-cybersecurity-incident-may-cause-minor-delays-in-payments/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-trellix-hx-atakos-anatomija",
       "published": "2026-12-31",
       "sourceDate": "2026-12-30",

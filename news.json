@@ -2,6 +2,62 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-30-prancuzija-kibernetiniu-ataku-banga",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-30",
+      "category": "Įsilaužimai",
+      "region": "Prancūzija / ES",
+      "title": "Prancūzija stiprina kibernetinę gynybą po atakų prieš valstybines sistemas",
+      "summary": "Gruodžio 30 d. Prancūzijos premjeras Sébastienas Lecornu įspėjo apie neįprasto masto kibernetinių atakų bangą. Vyriausybė ketina spartinti valstybės sistemų apsaugą ir atakų aptikimo automatizavimą.",
+      "body": [
+        "Prancūzijos premjeras Sébastienas Lecornu gruodžio 30 d. viešai pranešė apie išaugusį kibernetinių atakų mastą ir intensyvumą. Pasak jo, dirbtinio intelekto pažanga leidžia atakas organizuoti didesniu mastu ir didina spaudimą šalies kibernetinės gynybos pajėgumams.",
+        "Šią savaitę atakos paveikė Prancūzijos Nacionalinės Asamblėjos svetainę ir mokesčių administratoriaus kadastrinių duomenų peržiūros paslaugą. Parlamento svetainė trečiadienio rytą buvo neprieinama. Vieši pranešimai nepatvirtina, kad visos atakos būtų tarpusavyje susijusios arba kad kiekvienos jų metu būtų naudotas dirbtinis intelektas.",
+        "Kaip praneša „Le Monde“, premjeras pavedė nacionalinei kibernetinio saugumo agentūrai ANSSI stiprinti pagalbą ministerijoms ir paskelbė apie 130 mln. eurų finansavimą automatizuotam atakų aptikimui bei pažeidžiamumų šalinimui pagal „France 2030“ programą. Taip pat numatomas bendradarbiavimas su Europos DI technologijų kūrėjais, įskaitant „Mistral“.",
+        "Lietuvos organizacijoms šie įvykiai primena, kad paslaugų sutrikimas gali tapti rimta veiklos tęstinumo problema net tada, kai duomenų vagystė dar nėra nustatyta. Viešai pasiekiamas interneto svetaines ir nuotolinės prieigos sistemas verta įtraukti į skubiai atnaujinamų ir stebimų sistemų sąrašą.",
+        "BlackCore rekomenduoja patikrinti administratorių paskyrų daugiafaktorę autentifikaciją, pašalinti nereikalingas viešas paslaugas, įdiegti aktualias saugumo pataisas ir išbandyti duomenų atkūrimą iš atsarginių kopijų. Iš anksto numatykite, kas priims sprendimą izoliuoti paveiktą paslaugą, kam praneš apie incidentą ir kaip informuos klientus."
+      ],
+      "sources": [
+        {
+          "name": "Le Monde – Prancūzijos vyriausybės paskelbtos priemonės, 2026-12-30",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/30/pour-lutter-contre-la-vague-de-cyberattaques-sans-precedent-et-les-menaces-de-l-ia-sebastien-lecornu-veut-accelerer-la-securisation-des-systemes-informatiques_6826594_823448.html"
+        },
+        {
+          "name": "Reuters – premjero pareiškimas ir incidentai, 2026-12-30",
+          "url": "https://www.reuters.com/legal/litigation/france-facing-wave-cyberattacks-unprecedented-intensity-pm-lecornu-says-2026-12-30/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-malta-bank-of-valletta-duomenu-incidentas",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-30",
+      "category": "Duomenų nutekėjimai",
+      "region": "Malta / ES",
+      "title": "Maltos „Bank of Valletta“ po duomenų saugumo incidento iš dalies atkuria paslaugas",
+      "summary": "Bankas patvirtino, kad buvo pažeistas dalies klientų informacijos konfidencialumas. Gruodžio 30 d. dalis mokėjimų jau vykdoma, tačiau skaitmeninių paslaugų atkūrimas dar nebaigtas.",
+      "body": [
+        "Maltos bankas „Bank of Valletta“ (BOV) gruodžio 27 d. aptiko įtartiną veiklą ir atsargumo sumetimais sustabdė internetinės bei mobiliosios bankininkystės paslaugas. Apie incidentą bankas oficialiai informavo rinką gruodžio 28 d.",
+        "Oficialiame pranešime patvirtinta, kad buvo pažeistas tam tikros klientų informacijos konfidencialumas. Tyrėjai toliau aiškinasi incidento apimtį. Remiantis iki šiol paskelbta informacija, nenustatyta su šiuo incidentu susijusių neautorizuotų operacijų ar neteisėtų sąskaitų likučių pakeitimų.",
+        "Gruodžio 30 d. „Reuters“ pranešė, kad bankui pavyko apdoroti dalį svarbių mokėjimų, įskaitant atlyginimus bei studentų išmokas. Vis dėlto tą dieną klientai dar susidūrė su mobiliosios bankininkystės neprieinamumu. Bankas taip pat paneigė viešai sklandžiusius teiginius apie išpirkos reikalaujančios programinės įrangos ataką.",
+        "Net ir tuo atveju, kai mokėjimų duomenys ar prisijungimo slaptažodžiai nebuvo pasiekti, atskleista klientų informacija gali padidinti tikslinio sukčiavimo riziką. Paslaugų atkūrimo laikotarpiu nusikaltėliai gali apsimesti banko darbuotojais ir raginti tariamai patvirtinti paskyrą.",
+        "BlackCore rekomenduoja banko klientams informaciją apie paslaugų atkūrimą tikrinti oficialiais kanalais, neatidarinėti netikėtų prisijungimo nuorodų ir niekam neatskleisti PIN ar vienkartinių patvirtinimo kodų. Įmonėms verta iš anksto suplanuoti atsarginį būtinųjų mokėjimų vykdymo būdą ir nebandyti pakartotinai atlikti neaiškios būsenos pavedimų, kol jų būklė nepatikrinta."
+      ],
+      "sources": [
+        {
+          "name": "Reuters – paslaugų atkūrimo informacija, 2026-12-30",
+          "url": "https://www.reuters.com/technology/maltas-biggest-bank-keeps-online-services-suspended-third-day-over-cyber-fears-2026-12-30/"
+        },
+        {
+          "name": "Bank of Valletta – oficialus pranešimas BOV619, 2026-12-28",
+          "url": "https://cdn.borzamalta.com.mt/download/announcements/BOV619.pdf#page=1"
+        },
+        {
+          "name": "The Malta Independent – banko pareiškimas, 2026-12-29",
+          "url": "https://www.independent.com.mt/articles/2026-12-29/local-news/BOV-denies-ransomware-allegations-circulating-on-social-media-6736295823"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-laravel-livewire-ghsa-cj62-77f8-5j8p",
       "published": "2026-12-30",
       "sourceDate": "2026-12-29",

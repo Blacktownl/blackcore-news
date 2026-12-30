@@ -2,6 +2,58 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-30-belgijos-nyderlandu-banku-paslaugu-ribojimai",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-30",
+      "category": "Įsilaužimai",
+      "region": "Belgija / Nyderlandai / ES",
+      "title": "Belgijos ir Nyderlandų bankai dėl kibernetinių grėsmių riboja elektronines paslaugas",
+      "summary": "Gruodžio 30 d. dalis Belgijos ir Nyderlandų bankų vis dar ribojo klientų prieigą prie elektroninių paslaugų. Nyderlandų bankas BNG patvirtino saugumo incidentą, tačiau kitų bankų prevenciniai apribojimai savaime neįrodo įsilaužimų.",
+      "body": [
+        "Gruodžio 30 d. „Reuters“ pranešė, kad Belgijos bankas „Degroof Petercam“ ir Nyderlandų „NIBC“ antrą dieną ribojo elektroninių paslaugų prieinamumą. „Degroof Petercam“ paaiškino, jog laikino sustabdymo tikslas – suteikti specialistams laiko atlikti saugumo patikras.",
+        "Nyderlandų bankas BNG gruodžio 29 d. oficialiai patvirtino atskirą saugumo incidentą. Dėl apsaugos priemonių klientai negalėjo įvesti ar patvirtinti mokėjimų sistemoje „Mijn BNG“. Bankas nurodė, kad sutrikimai paveikė ir savivaldybių mokėjimus, įskaitant kai kurias socialines išmokas.",
+        "Kita Nyderlandų finansų įstaiga „Ayvens“ gruodžio 29 d. vakare pranešė atkūrusi prieigą per interneto svetainę, tačiau programėlės atkūrimo darbai dar tęsėsi. Šie skirtingi atvejai nepatvirtina bendro atakos vykdytojo ar duomenų vagystės visuose minėtuose bankuose.",
+        "Lietuvos įmonėms tai priminimas, kad kibernetinio saugumo incidentai gali trukdyti vykdyti mokėjimus net tada, kai jų finansinės sistemos nėra tiesiogiai pažeistos. Buhalterijai verta numatyti alternatyvų mokėjimo procesą, aiškią atsakomybę už skubius pavedimus ir papildomą gavėjo rekvizitų patvirtinimą.",
+        "BlackCore rekomenduoja apie banko paslaugų atkūrimą informaciją tikrinti tiesiogiai oficialioje svetainėje ar programėlėje. Nepasitikėkite netikėtomis žinutėmis, siūlančiomis apeiti sutrikimus, atkurti prieigą ar skubiai pervesti lėšas. Jei negalite atlikti svarbaus mokėjimo, susisiekite su banku naudodamiesi anksčiau patikrintais kontaktais."
+      ],
+      "sources": [
+        {
+          "name": "Reuters – bankų paslaugų prieinamumo apžvalga, 2026-12-30",
+          "url": "https://www.reuters.com/technology/belgian-dutch-banks-continue-limit-services-due-cyber-threats-2026-12-30/"
+        },
+        {
+          "name": "BNG – oficialus pranešimas apie saugumo incidentą, 2026-12-29",
+          "url": "https://www.bngbank.nl/nieuws/verstoring-bereikbaarheid-mijn-bng-bank"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-ivanti-itsm-debesijos-prisijungimu-incidentas",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-29",
+      "category": "Įsilaužimai",
+      "region": "Pasaulis / ES",
+      "title": "„Ivanti ITSM“ debesijos incidentas: klientai turi pakeisti integracijų prisijungimo duomenis",
+      "summary": "Gruodžio 29 d. „Ivanti“ papildė anksčiau paskelbtą informaciją apie debesijos saugumo incidentą, dėl kurio sustabdė ITSM paslaugas. Klientų integracijoms naudoti prisijungimo duomenys laikomi kompromituotais, o „Microsoft“ patvirtino jų panaudojimą kai kurių organizacijų aplinkose.",
+      "body": [
+        "„Ivanti“ apie IT paslaugų valdymo debesijos incidentą pirmą kartą viešai pranešė gruodžio 21 d., o gruodžio 29 d. atnaujino pranešimą dėl planuojamo paslaugos atkūrimo. Tyrimo metu nustatyta, kad buvo neteisėtai pasiekta duomenų bazė, kurioje saugoti klientų pateikti integracijų prisijungimo duomenys.",
+        "Gamintojas nurodo visiems komerciniams debesijos ITSM klientams pakeisti atitinkamus prisijungimo duomenis. Tai taikoma ir organizacijoms, kurios negavo individualaus pranešimo apie neteisėtą prieigą. „Ivanti“ gavo šimtų klientų pranešimus apie bandymus panaudoti kompromituotus duomenis; tai nėra patvirtintų sėkmingų įsilaužimų skaičius.",
+        "Gruodžio 22 d. „Microsoft“ saugumo komanda paskelbė, kad kai kurių paveiktų organizacijų „Entra ID“ aplinkose stebėjo neteisėtą prisijungimą, prieigą prie pašto dėžučių ir naujų neautorizuotų programų prisijungimo duomenų sukūrimą. Tai rodo, kad incidentas gali turėti pasekmių už pačios ITSM platformos ribų.",
+        "IT administratoriai turėtų inventorizuoti su „Ivanti“ sujungtas pašto, tapatybės valdymo ir kitas sistemas, atšaukti potencialiai kompromituotus programų raktus bei pakeisti slaptažodžius pagal gamintojo rekomendacijas. Patikrinkite paslaugų paskyrų prisijungimų žurnalus, integracijų suteiktas teises ir neseniai atliktus programų konfigūracijos pakeitimus.",
+        "Vien prisijungimo duomenų pakeitimas neįrodo, kad neliko neteisėtos prieigos. Aptikus įtartiną veiklą, išsaugokite audito žurnalus, patikrinkite galimas papildomas neautorizuotas prieigas ir koordinuokite incidento tyrimą su saugumo specialistais. Paslaugos atkūrimo laukimas neturėtų atidėti šių gynybinių veiksmų."
+      ],
+      "sources": [
+        {
+          "name": "Ivanti – oficialus ITSM incidento pranešimas, atnaujintas 2026-12-29",
+          "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+        },
+        {
+          "name": "Microsoft Security – patvirtintos veiklos ir gynybos gairės, 2026-12-22",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-prancuzija-kibernetiniu-ataku-banga",
       "published": "2026-12-30",
       "sourceDate": "2026-12-30",

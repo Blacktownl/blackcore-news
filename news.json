@@ -2,6 +2,66 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-30-halopsa-halo2shell",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-28",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis",
+      "title": "Aktyviai išnaudojama „HaloPSA“ spraga kelia pavojų IT paslaugų teikėjams",
+      "summary": "„Huntress“ patvirtino ir sustabdė ataką prieš organizaciją, naudojusią neatnaujintą „HaloPSA“ serverį. Savarankiškai sistemas administruojantiems klientams būtina įdiegti pataisas ir patikrinti ankstesnės kompromitacijos požymius.",
+      "body": [
+        "Gruodžio 28 d. kibernetinio saugumo bendrovė „Huntress“ pranešė apie realų „Halo2Shell“ spragos išnaudojimo atvejį. „HaloPSA“ naudojama IT paslaugoms, klientų užklausoms ir susijusiems verslo procesams valdyti. Spraga gali suteikti neteisėtą administratoriaus prieigą, o tam tikromis aplinkybėmis leisti vykdyti komandas serveryje.",
+        "Gruodžio 29 d. „The Hacker News“ paskelbė, kad gamintojas taip pat patvirtino pastebėjęs atakas prieš dalį neatnaujintų savarankiškai talpinamų sistemų. Gamintojo talpinamos sistemos buvo atnaujintos; bendrovė nepranešė apie jų kompromitavimo požymius.",
+        "Savarankiškai talpinamų sistemų administratoriai turėtų patikrinti ir gamybines, ir testavimo aplinkas. „Huntress“ nurodo pataisytas versijas: Stable 2.250.115 ir Beta 2.264.9. Būtina vadovautis naujausiais gamintojo nurodymais ir pasirinkti atitinkamą pataisytą leidimą.",
+        "Prieš atnaujinant rekomenduojama išsaugoti IIS bei programos žurnalus, svarbius serverio failus ir duomenų bazės kopiją. Patikrinkite, ar neatsirado neautorizuotų API integracijų, netikėtų administratorių paskyrų ar konfigūracijos pakeitimų. Vien atnaujinimas nepašalina jau įsitvirtinusio užpuoliko.",
+        "Pastebėję įtartiną veiklą izoliuokite paveiktą serverį, išsaugokite įrodymus ir kreipkitės į saugumo specialistus. Iš patikimo įrenginio pakeiskite sistemoje laikytus slaptažodžius, API raktus ir integracijų paslaptis. IT paslaugų klientams verta pasiteirauti savo tiekėjo, ar jis naudoja „HaloPSA“ ir ar atliko šias patikras."
+      ],
+      "sources": [
+        {
+          "name": "Huntress – incidento pranešimas, 2026-12-28",
+          "url": "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA"
+        },
+        {
+          "name": "Halo – oficialios kompromitacijos patikros gairės",
+          "url": "https://www.usehalo.com/checking-for-a-halo2shell-exploit"
+        },
+        {
+          "name": "The Hacker News – 2026-12-29",
+          "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html?hl=en&m=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-google-gemini-kodo-vagyste",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-29",
+      "category": "Įsilaužimai",
+      "region": "JAV / Pasaulis",
+      "title": "„Google“ patvirtino dviejų „Gemini“ DI modelių programinio kodo vagystę",
+      "summary": "Užpuolikas gruodžio 24–25 d. neteisėtai pateko į atskirą „Google“ testavimo aplinką ir nukopijavo dviejų DI modelių kodą. Bendrovė kol kas nerado požymių, kad būtų neteisėtai pasiekti klientų duomenys.",
+      "body": [
+        "Gruodžio 29 d. „Google“ paskelbė, kad per Kalėdas įvykusio incidento metu iš debesijos testavimo aplinkos buvo nukopijuotas „Gemini 4 Hydrogen“ ir „Gemini 4 Carbon“ modelių versijų kodas. Bendrovės teigimu, užpuolikas pasinaudojo su darbuotojo prisijungimo duomenimis susijusia saugumo spraga.",
+        "„Google“ saugumo komanda užblokavo neteisėtą prieigą, o bendrovė bendradarbiauja su teisėsauga. Pagal jos paskelbtus duomenis, produktai tebeveikia įprastai. Šiuo metu nenustatyta modelių pakeitimo, neteisėtos prieigos prie naudotojų, klientų ar mokymo duomenų požymių.",
+        "Svarbu atskirti patvirtintą kodo vagystę nuo kitų galimų scenarijų. Nei išsami pavogtos medžiagos apimtis, nei tai, ar buvo nukopijuoti išmokyti modelių parametrai, viešame pranešime nepatikslinta. Nežinoma informacija neturėtų būti pateikiama kaip nustatytas faktas.",
+        "Įvykis aktualus ne tik DI kūrėjams: net nedidelėje programavimo įmonėje testavimo aplinka gali turėti prieigą prie vertingo kodo ar konfidencialių integracijų. Tokias sistemas verta atskirti nuo gamybinių, suteikti tik būtinas prieigos teises ir periodiškai peržiūrėti darbuotojų bei automatinių sistemų paskyras.",
+        "Organizacijoms rekomenduojama svarbioms paskyroms taikyti sukčiavimui atsparų daugiaveiksnį autentifikavimą, stebėti neįprastą prisijungimų ir duomenų persiuntimo veiklą, reguliariai peržiūrėti prieigos raktus. Remiantis dabar paskelbtais duomenimis, nėra pagrindo teigti, kad šis konkretus incidentas atskleidė eilinių „Gemini“ naudotojų slaptažodžius."
+      ],
+      "sources": [
+        {
+          "name": "Google – oficialus pranešimas, 2026-12-29",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        },
+        {
+          "name": "SEC – Alphabet pranešimas apie kibernetinį incidentą",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+        },
+        {
+          "name": "Reuters – 2026-12-29",
+          "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-linux-bunkerbuster-cve-2026-157642",
       "published": "2026-12-30",
       "sourceDate": "2026-12-28",

@@ -2,6 +2,64 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-30-laravel-livewire-ghsa-cj62-77f8-5j8p",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-29",
+      "category": "Pažeidžiamumai",
+      "region": "Tarptautinė",
+      "title": "Kritinė „Laravel Livewire“ spraga kelia pavojų interneto aplikacijoms",
+      "summary": "Gruodžio 29 d. „Livewire“ kūrėjai paskelbė apie kritinį pažeidžiamumą, galintį leisti vykdyti kodą serveryje. Svetainių administratoriams rekomenduojama nedelsiant atnaujinti paveiktą PHP paketą.",
+      "body": [
+        "Oficialiame saugumo biuletenyje GHSA-cj62-77f8-5j8p nurodoma, kad paveiktos „Livewire“ versijos nuo 4.3.2 iki 4.4.13 imtinai. Pataisa įdiegta 4.4.14 leidime. 3.x ir 4.0.0–4.3.1 versijų ši konkreti spraga nepaveikia.",
+        "Pažeidžiamumas susijęs su netinkamu aplikacijos komponentų duomenų apdorojimu. Rizika kyla, jei piktavalis gali pasiekti komponentą, kuriame naudojama „WithPagination“ funkcija, įskaitant atvejį, kai prieiga suteikiama po viešos registracijos. Spraga gali kelti pavojų ir gamybinėje aplinkoje veikiančioms aplikacijoms.",
+        "Sėkmingai išnaudojus pažeidžiamumą, gali būti atskleistas aplikacijos šifravimo raktas, konfigūracija ir duomenų bazėje saugoma informacija arba įvykdytas savavališkas PHP kodas. Oficialus biuletenis nepatvirtina atakų realiose sistemose ir kol kas nenurodo CVE numerio.",
+        "Įmonėms, naudojančioms „Laravel“, pirmiausia verta patikrinti faktiškai įdiegtą „livewire/livewire“ paketo versiją gamybiniuose serveriuose. Paveiktas sistemas būtina atnaujinti bent iki 4.4.14, patikrinti priklausomybių suderinamumą ir išbandyti svarbiausias svetainės funkcijas.",
+        "Jeigu yra įtarimų, kad iki atnaujinimo į sistemą buvo įsilaužta, išsaugokite serverio ir aplikacijos žurnalus, įvertinkite netikėtus failų ar konfigūracijos pakeitimus ir koordinuotai pakeiskite galimai paveiktus prieigos duomenis. Aplikacijos šifravimo rakto keitimas turi būti suplanuotas, nes jis gali paveikti sesijas ir jau užšifruotų duomenų prieinamumą.",
+        "Kūrėjai nenurodo alternatyvaus būdo visiškai pašalinti šią spragą be atnaujinimo. BlackCore rekomenduoja interneto svetainių ir individualių verslo sistemų savininkams šią užduotį perduoti atsakingam techniniam specialistui nelaukiant kito įprasto priežiūros ciklo."
+      ],
+      "sources": [
+        {
+          "name": "Livewire – oficialus saugumo biuletenis GHSA-cj62-77f8-5j8p",
+          "url": "https://github.com/livewire/livewire/security/advisories/GHSA-cj62-77f8-5j8p"
+        },
+        {
+          "name": "Laravel News – versijų ir pataisos apžvalga, 2026-12-29",
+          "url": "https://laravel-news.com/livewire-rce-vulnerability"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-ansible-galaxy-saugumo-incidentas",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-28",
+      "category": "Įsilaužimai",
+      "region": "Tarptautinė",
+      "title": "„Ansible Galaxy“ saugumo incidentas: įmonėms reikia patikrinti automatizavimo komponentus",
+      "summary": "Gruodžio 28 d. „Ansible“ bendruomenė patvirtino viešo programinės įrangos registro saugumo incidentą. Tyrėjai rekomenduoja patikrinti atsisiųstų komponentų vientisumą ir atšaukti galimai paveiktas prieigos teises.",
+      "body": [
+        "„Ansible Galaxy“ yra IT infrastruktūros automatizavimo komponentų registras, kuriuo naudojasi serverių, tinklų ir debesijos aplinkų administratoriai. Gruodžio 28 d. projekto komanda patvirtino incidentą, pranešė apie paslaugos atjungimą, prisijungimo duomenų pakeitimą ir aktyvių sesijų nutraukimą.",
+        "Incidentą aptikusi saugumo bendrovė „Lava“ nurodo, kad gruodžio 26 d. apie pažeistą infrastruktūrą pranešė „Red Hat“. Tyrėjų vertinimu, pirmieji atakos požymiai siekia gruodžio 7 d. Paskelbtas tyrimas rodo pavojų, susijusį su registro infrastruktūroje saugotais prieigos duomenimis.",
+        "„StepSecurity“ specialistai patikrino 1 026 nagrinėjamu laikotarpiu paskelbtas komponentų versijas ir savo turimose kopijose nenustatė kenkėjiškų pakeitimų. Vis dėlto jų tyrimas neapima visų registro duomenų, todėl šie rezultatai nėra garantija, kad kiekvienas atsisiuntimas buvo saugus. Visas incidento mastas dar nėra nustatytas.",
+        "Administratoriams rekomenduojama inventorizuoti nuo gruodžio 7 d. atsisiųstus komponentus, įskaitant automatinio diegimo sistemas ir vidines paketų saugyklas. Turimas kopijas reikėtų palyginti su patikimomis projekto leidimų kopijomis, o diegimo žurnalus ir archyvus išsaugoti tolesnei analizei.",
+        "Naudotojai, kurie prisijungdavo prie „Galaxy“ per „GitHub“, turėtų peržiūrėti autorizuotų programų sąrašą ir atšaukti „Ansible Galaxy“ suteiktą prieigą. Komponentų leidėjams patariama pakeisti savo „Galaxy“ API prieigos žetonus. Vien įtarimas dėl registro incidento dar nereiškia, kad konkretaus naudotojo paskyra buvo perimta.",
+        "Šis atvejis aktualus ir mažoms IT paslaugų įmonėms: automatizavimui dažnai suteikiamos plačios teisės valdomose sistemose. BlackCore rekomenduoja dokumentuoti naudojamų komponentų kilmę, saugoti patikrintas jų kopijas ir riboti automatinių diegimų teises iki būtiniausių."
+      ],
+      "sources": [
+        {
+          "name": "Ansible Community – oficialus incidento pranešimas, 2026-12-28",
+          "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041/31"
+        },
+        {
+          "name": "Lava – incidento tyrimas, 2026-12-28, papildytas 2026-12-29",
+          "url": "https://lava.security/blog/ansible-galaxy-compromise"
+        },
+        {
+          "name": "StepSecurity – komponentų vientisumo tyrimas, 2026-12-28",
+          "url": "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-glpi-cve-2026-52728-cve-2020-15175",
       "published": "2026-12-30",
       "sourceDate": "2026-12-29",

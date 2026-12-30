@@ -2,6 +2,68 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-30-papercut-ng-mf-saugumo-atnaujinimas",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-29",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis",
+      "title": "„PaperCut“ išleido skubius pataisymus: septynios spragos ir patvirtintos atakos",
+      "summary": "Gruodžio 29 d. „PaperCut“ paskelbė apie septynių saugumo spragų pataisymą spausdinimo valdymo sistemose. Gamintojas praneša apie realias atakas prieš viešai pasiekiamus serverius ir ragina skubiai atnaujinti programinę įrangą.",
+      "body": [
+        "„PaperCut NG“ ir „PaperCut MF“ naudojamos organizacijų spausdinimo infrastruktūrai valdyti. Gruodžio 29 d. paskelbtame saugumo biuletenyje gamintojas patvirtino, kad užfiksuotose atakose prieš internetu pasiekiamus serverius kelių pažeidžiamumų derinys leido užpuolikams nuotoliniu būdu vykdyti kodą.",
+        "Atnaujinimuose ištaisytos septynios spragos. Dvi iš jų – CVE-2026-160619 ir CVE-2026-160620 – gamintojo įvertintos 9,2 balo pagal CVSS 4.0. „PaperCut“ nenurodė, kad visos septynios spragos jau buvo išnaudotos atakose.",
+        "Organizacijoms, naudojančioms 26.x versiją, reikia įdiegti 26.0.8, o likusioms prie 25.x – 25.0.15. 24.x ir ankstesnių versijų pataisymų nėra, todėl reikia suplanuoti perėjimą prie 26.0.8. „PaperCut Hive“, „Pocket“, „Mobility Print“ ir „Print Deploy“ šis biuletenis netaikomas.",
+        "Pirmiausia inventorizuokite spausdinimo serverius, patikrinkite, ar jų administravimo ir programinės įrangos sąsajos pasiekiamos iš interneto, ir apribokite išorinę prieigą. Atsižvelkite į gamintojo atnaujinimo kontrolinį sąrašą, patikrinkite atsargines kopijas ir po diegimo patvirtinkite versiją bei svarbiausių funkcijų veikimą.",
+        "Papildomai peržiūrėkite paskyrų ir administravimo teisių pasikeitimus, neįprastus papildinius, serverio žurnalų vientisumą ir netikėtus išeinančius tinklo ryšius. Įtariant įsilaužimą, išsaugokite įrodymus, izoliuokite sistemą ir pradėkite incidento valdymą; vien pataisymas jau įvykusio kompromitavimo nepašalina.",
+        "BlackCore rekomenduoja į prioritetinį sąrašą įtraukti ir vidiniame tinkle veikiančius serverius. Viešos prieigos nebuvimas sumažina riziką, tačiau nepakeičia saugumo atnaujinimų."
+      ],
+      "sources": [
+        {
+          "name": "PaperCut – 2026 m. gruodžio 29 d. saugumo biuletenis",
+          "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+        },
+        {
+          "name": "PaperCut – atnaujinimo kontrolinis sąrašas",
+          "url": "https://www.papercut.com/kb/Main/26-0-8-upgrade-checklist/"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-sonicwall-sma1000-cve-2026-152654",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-29",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis",
+      "title": "Aktyviai išnaudojama kritinė „SonicWall SMA1000“ nuotolinės prieigos spraga",
+      "summary": "Gruodžio 28 d. JAV kibernetinio saugumo agentūra CISA įtraukė CVE-2026-152654 į realiai išnaudojamų pažeidžiamumų katalogą. „SonicWall“ įrenginių administratoriams rekomenduojama nedelsiant patikrinti programinės įrangos versijas ir apriboti administravimo prieigą.",
+      "body": [
+        "Gruodžio 29 d. saugumo žiniasklaida pranešė apie CISA gruodžio 28 d. sprendimą įtraukti „SonicWall SMA1000“ pažeidžiamumą į KEV katalogą. Tai reiškia, kad agentūra turi duomenų apie realų spragos išnaudojimą, tačiau viešai nepaskelbta, kiek konkrečių organizacijų nukentėjo.",
+        "CVE-2026-152654 gamintojas pirmą kartą paskelbė gruodžio 17 d. ir įvertino 9,8 balo pagal CVSS 3.0. Pažeidžiamumas susijęs su administravimo sąsajos autentifikavimu: neteisėta prieiga gali sudaryti sąlygas perskaityti ir pakeisti saugumo konfigūraciją, o tam tikromis aplinkybėmis perimti įrenginio operacinės sistemos kontrolę.",
+        "Paveikti SMA1000 modeliai 6210, 7210 ir 8200v, kurių programinė įranga yra 12.4.3-03670 arba senesnė 12.4.x versija. Gamintojas nurodo pataisytą 12.4.3-04052 versiją arba naujesnę suderinamą laidą. Ši konkreti spraga nepaveikia SMA 100 serijos ar „SonicWall“ ugniasienių SSL-VPN funkcijos.",
+        "IT administratoriai turėtų patikrinti, ar įrenginio administravimo sąsaja nėra viešai prieinama, ir riboti jos pasiekiamumą nepriklausomoje ugniasienėje, leidžiant jungtis tik patikimiems administravimo tinklams. Kol įdiegiami atnaujinimai, prieigą prie SSH taip pat reikėtų apriboti pagal gamintojo rekomendacijas.",
+        "Jeigu įrenginys buvo pasiekiamas iš nepatikimų tinklų, peržiūrėkite administravimo žurnalus, konfigūracijos pakeitimus, nežinomas paskyras ir neįprastus prisijungimus. Aptikus kompromitavimo požymių, pradėkite incidento tyrimą, o ne vien atnaujinkite įrenginį.",
+        "BlackCore rekomenduoja įmonėms šią spragą vertinti kaip svarbų nuotolinės prieigos infrastruktūros prioritetą. CISA nustatyti privalomi terminai taikomi JAV federalinėms institucijoms, tačiau grėsmė aktuali ir Europos įmonėms, naudojančioms paveiktus įrenginius."
+      ],
+      "sources": [
+        {
+          "name": "SonicWall – oficialus saugumo biuletenis SNWLID-2026-0024",
+          "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024"
+        },
+        {
+          "name": "BleepingComputer – 2026 m. gruodžio 29 d. pranešimas",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+        },
+        {
+          "name": "SC Media – CISA katalogo atnaujinimas",
+          "url": "https://www.scworld.com/news/cisa-adds-critical-sonicwall-flaw-to-list-of-exploited-vulnerabilities"
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-citrix-cem-duomenu-incidentas",
       "published": "2026-12-29",
       "sourceDate": "2026-12-28",

@@ -2,6 +2,63 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-30-glpi-cve-2026-52728-cve-2020-15175",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-29",
+      "category": "Pažeidžiamumai",
+      "region": "Tarptautinė",
+      "title": "CISA patvirtino dviejų „GLPI“ spragų išnaudojimą: būtina tikrinti ir senas sistemas",
+      "summary": "Gruodžio 29 d. CISA įtraukė dvi IT turto ir pagalbos tarnybų sistemos „GLPI“ spragas į realiai išnaudojamų pažeidžiamumų katalogą. Neatnaujintose sistemose gali kilti neteisėtos prieigos prie duomenų ir programinio kodo vykdymo rizika.",
+      "body": [
+        "JAV kibernetinio saugumo agentūros CISA gruodžio 29 d. atnaujintame KEV kataloge atsirado CVE-2026-52728 ir CVE-2020-15175. Tai svarbu organizacijoms, kurios naudoja atvirojo kodo „GLPI“ įrangos inventorizacijai, darbuotojų užklausoms ir IT paslaugoms valdyti. Abiejų spragų išnaudojimas patvirtintas, tačiau nukentėjusių organizacijų skaičius nenurodytas.",
+        "2026 m. spraga susijusi su „GenericObject“ papildiniu, skirtu papildomiems turto tipams aprašyti GLPI 10 aplinkoje. CISA nurodo pastebėjusi, kad ši spraga buvo išnaudota kartu su atskiru prieigos teisių trūkumu, todėl atakos metu kodą buvo galima vykdyti neprisijungus. Agentūra viešai neįvardijo, kuri konkreti papildoma spraga buvo panaudota.",
+        "Kitas pažeidžiamumas žinomas dar nuo 2020 m. Neatnaujintoje sistemoje jis gali atverti prieigą prie saugomų žurnalų ir sesijų duomenų. Pirmoji pataisyta GLPI versija buvo 9.5.2, tačiau šiandien reikėtų rinktis aktualų palaikomą leidimą, o ne grįžti prie senos versijos.",
+        "Administratoriai turėtų atskirai inventorizuoti pagrindinės sistemos ir papildinių versijas bei įvertinti, kurios instancijos pasiekiamos iš interneto. „GenericObject“ 2.14.15 pašalino CVE-2026-52728, tačiau dėl vėliau aprašytų papildomų problemų GLPI 10 aplinkose rekomenduojama įdiegti bent 2.14.16 arba naujesnį suderinamą palaikomą leidimą. Nenaudojamus papildinius verta pašalinti.",
+        "Jei sistema buvo viešai pasiekiama iki pataisymo, peržiūrėkite prisijungimų istoriją, administratorių paskyras, serverio žurnalus ir netikėtus failų ar konfigūracijos pakeitimus. Esant kompromitacijos požymiams, izoliuokite sistemą, išsaugokite įrodymus, atšaukite galimai paveiktas sesijas ir iš patikimos aplinkos pakeiskite integracijų prisijungimo duomenis.",
+        "CISA federalinėms civilinėms JAV institucijoms nustatė 2027 m. sausio 1 d. terminą. Lietuvos įmonėms tai nėra savaime privalomas terminas, tačiau patvirtintas išnaudojimas yra rimtas pagrindas neatidėlioti pataisymų. Ryšys su išpirkos reikalaujančių programų kampanijomis kataloge nenurodytas kaip žinomas."
+      ],
+      "sources": [
+        {
+          "name": "CISA – oficialus KEV katalogas, 2026-12-29",
+          "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+        },
+        {
+          "name": "GLPI – oficialus CVE-2020-15175 saugumo pranešimas",
+          "url": "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp"
+        },
+        {
+          "name": "TMC Insight – abiejų spragų ir pataisų apžvalga, 2026-12-29",
+          "url": "https://insight.tmcnet.com/insight/attackers-exploit-two-glpi-flaws-cisa-warns-bf1fa1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-microsoft-defender-ios27-web-protection",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-29",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis",
+      "title": "„Microsoft Defender“ apsauga „iOS 27“ įrenginiuose gali neblokuoti žalingų svetainių",
+      "summary": "„Microsoft“ įspėjo, kad tam tikromis sąlygomis „iPhone“ naršyklėje gali atsidaryti net ir įmonės saugumo politikos blokuojamos svetainės. Kol nėra nuolatinio pataisymo, rekomenduojama išjungti „Connectivity Assist“ funkciją, paliekant „Defender“ apsaugą įjungtą.",
+      "body": [
+        "Gruodžio 29 d. „BleepingComputer“ paskelbė apie „Microsoft 365“ administratorių informavimo centre pateiktą įspėjimą MC1603750. Pranešimo viešo archyvo duomenimis, jis pirmą kartą paskelbtas gruodžio 23 d. ir atnaujintas gruodžio 24 d. Problema susijusi su mobiliesiems įrenginiams skirta „Microsoft Defender for Endpoint Web Protection“ funkcija.",
+        "Pagal gamintojo pranešimą rizika aktuali įrenginiams, kuriuose veikia „iOS 27“ ar naujesnė versija, įjungta „Defender“ interneto apsauga, aktyvus belaidis bei mobilusis ryšys ir naudojama „Connectivity Assist“. Ši „Apple“ funkcija padeda palaikyti ryšį, kai belaidžio tinklo kokybė nepakankama, tačiau gali sutrikdyti numatytą svetainių blokavimą.",
+        "Įmonėms svarbu tai, kad saugumo sistemoje užregistruotas blokavimo pranešimas nebūtinai reiškia, jog konkreti svetainė naudotojui liko nepasiekiama. Tai gali padidinti sukčiavimo nuorodų ir netikrų prisijungimo puslapių keliamą riziką. Pranešime nėra patvirtinimo, kad dėl šios problemos jau nutekėjo klientų duomenys.",
+        "Laikina apsaugos priemonė: paveiktuose telefonuose atverkite Nustatymus, pasirinkite „Wi-Fi“ ir išjunkite „Connectivity Assist“. Tuomet atverkite atskirų naudojamų belaidžių tinklų informacijos nustatymus ir išjunkite šią funkciją kiekviename atitinkamame tinkle. Pačios „Defender Web Protection“ funkcijos neišjunkite.",
+        "IT administratoriams rekomenduojama informuoti darbuotojus, patikrinti, kuriems įrenginiams taikomos minėtos sąlygos, ir stebėti gamintojo biuletenio atnaujinimus. Jei darbuotojas atidarė įtartiną nuorodą, verta patikrinti, ar jis neįvedė prisijungimo duomenų, bei peržiūrėti paskyros saugumo įvykius. Gruodžio 29 d. viešame pranešime nuolatinio pataisymo išleidimo data dar nebuvo paskelbta."
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer – 2026-12-29 pranešimas",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/"
+        },
+        {
+          "name": "Microsoft 365 Message Center pranešimo MC1603750 viešas archyvas",
+          "url": "https://mc.merill.net/message/MC1603750"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-halopsa-halo2shell",
       "published": "2026-12-30",
       "sourceDate": "2026-12-28",

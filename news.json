@@ -2,6 +2,59 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-30-xchanging-italy-finansu-duomenu-nutekejimas",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-30",
+      "category": "Duomenų nutekėjimai",
+      "region": "Italija / ES",
+      "title": "„Xchanging Italy“ duomenų nutekėjimas atskleidė bendrų IT tiekėjų riziką finansų sektoriuje",
+      "summary": "Gruodžio 30 d. „Reuters“ atskleidė platesnį rudenį įvykusio Italijos IT paslaugų teikėjo incidento mastą. Finansų tarpininkas „Saxo SIM“ patvirtino, kad buvo neteisėtai nukopijuoti asmens duomenų turintys failai.",
+      "body": [
+        "2026 m. gruodžio 30 d. „Reuters“, remdamasi įmonių dokumentais ir su incidentu susipažinusiais šaltiniais, pranešė apie rugsėjo pabaigoje ir spalio pradžioje įvykusios atakos prieš „Xchanging Italy“ pasekmes. Vieno agentūros šaltinio vertinimu, ji galėjo paliesti apie 30 finansų sektoriaus bendrovių. Galutinis paveiktų įmonių skaičius oficialiai nepatvirtintas.",
+        "Gruodžio 21 d. paskelbtame pranešime „Saxo SIM“ nurodė, kad rugsėjo 30–spalio 2 d. iš tiekėjo dokumentų mainų aplinkos buvo neteisėtai nukopijuoti failai. Juose, priklausomai nuo asmens, galėjo būti vardai, pavardės, gimimo datos, mokesčių mokėtojo identifikavimo kodai, gyvenamosios vietos adresai bei asmens dokumentų duomenys.",
+        "Pasak „Saxo SIM“, incidentas tiesiogiai nepaveikė klientų paskyrų ar prisijungimo duomenų. Gruodžio 21 d. bendrovė neturėjo įrodymų, kad nukopijuoti duomenys buvo paviešinti arba panaudoti sukčiavimui. Italijos duomenų apsaugos institucija „Reuters“ patvirtino, kad gavo pranešimą ir tiria incidentą.",
+        "Net nepavogus slaptažodžių, nutekėję asmens duomenys gali padėti sukčiams įtikinamai apsimesti banko ar investavimo platformos darbuotojais. Gavus netikėtą prašymą patikslinti asmens duomenis, pervesti lėšas arba patvirtinti operaciją, reikėtų susisiekti su finansų įstaiga savarankiškai, naudojant jos oficialią svetainę ar žinomą telefono numerį.",
+        "Lietuvos verslui šis įvykis primena būtinybę valdyti išorinių paslaugų teikėjų prieigą. Verta inventorizuoti tiekėjams perduodamus duomenis, riboti jų apimtį, reguliariai tikrinti suteiktas prieigos teises ir iš anksto sutarti dėl operatyvaus pranešimo apie incidentus.",
+        "BlackCore rekomenduoja net vertinant gerai apsaugotą vidinę infrastruktūrą nepamiršti, kas saugo klientų duomenų kopijas už organizacijos ribų. Tiekėjo incidento planas turi apimti ne tik paslaugų atkūrimą, bet ir klientų informavimą bei tolesnio sukčiavimo prevenciją."
+      ],
+      "sources": [
+        {
+          "name": "Reuters – 2026-12-30 pranešimas apie incidento mastą",
+          "url": "https://www.reuters.com/world/cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-2026-12-30/"
+        },
+        {
+          "name": "Saxo Italia – oficialus pranešimas klientams, 2026-12-21",
+          "url": "https://www.home.saxo/it-it/legal/privacy-policy/notices"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-slovakijos-vyriausybes-kanceliarijos-kibernetinis-incidentas",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-29",
+      "category": "Įsilaužimai",
+      "region": "Slovakija / ES",
+      "title": "Slovakijos vyriausybės kanceliarija patvirtino kibernetinę ataką",
+      "summary": "Gruodžio 29 d. Slovakijos vyriausybės kanceliarija pranešė apie jos sistemų aptiktą kibernetinę ataką. Institucijos teigimu, pagrindinės gyventojams skirtos paslaugos veikia be apribojimų.",
+      "body": [
+        "Slovakijos vyriausybės kanceliarija gruodžio 29 d. patvirtino kibernetinę ataką, kurią aptiko jos informacinės sistemos. Apie institucijos pareiškimą gruodžio 29 d. paskelbė visuomeninis transliuotojas STVR, o gruodžio 30 d. informaciją anglų kalba pateikė Slovakijos naujienų agentūra TASR.",
+        "Institucija nurodė, kad kai kurios paslaugos dar anksčiau buvo apribotos prevenciniais tikslais. Esminės viešosios paslaugos gyventojams, jos teigimu, liko prieinamos. Reaguojant į incidentą sustiprinta tinklo stebėsena ir įdiegtos priemonės, skirtos neleisti įsibrovimui plisti.",
+        "Kanceliarijos vertinimu, atakos požymiai primena stebimas kampanijas prieš viešąjį administravimą ir kritinės infrastruktūros organizacijas. Tačiau paskelbtuose pranešimuose konkretus užpuolikas neįvardytas, taip pat nepateikta patvirtinimo apie pavogtus asmens duomenis ar tikslų pažeistų sistemų skaičių.",
+        "Šis incidentas aktualus ir Lietuvos viešojo sektoriaus bei verslo organizacijoms. Net jeigu pagrindinės paslaugos lieka veikiančios, būtina gebėti izoliuoti atskiras sistemas neparalyžiuojant visos veiklos. Tam padeda tinklo segmentavimas, išbandytos atsarginės kopijos ir aiškus reagavimo į incidentus planas.",
+        "BlackCore rekomenduoja administratoriams patikrinti iš interneto pasiekiamas administravimo paslaugas, pritaikyti gamintojų saugumo pataisas, peržiūrėti privilegijuotų paskyrų veiklą ir užtikrinti, kad saugumo įspėjimus kas nors stebėtų ir ne darbo dienomis."
+      ],
+      "sources": [
+        {
+          "name": "STVR – kanceliarijos pareiškimas, 2026-12-29",
+          "url": "https://spravy.stvr.sk/2026/12/urad-vlady-sr-sa-stal-tercom-kybernetickeho-utoku/"
+        },
+        {
+          "name": "TASR – pranešimas, 2026-12-30",
+          "url": "https://www.tasr.sk/tasr-clanok/TASR:2026123000000191"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-claude-desktop-umber-finch-privatumas",
       "published": "2026-12-30",
       "sourceDate": "2026-12-29",

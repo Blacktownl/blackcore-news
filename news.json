@@ -2,6 +2,63 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-30-claude-desktop-umber-finch-privatumas",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-29",
+      "category": "Privatumas",
+      "region": "Pasaulis / ES",
+      "title": "„Anthropic“ nutraukė „Claude Desktop“ įrenginių duomenų rinkimo bandymą",
+      "summary": "Bendrovė patvirtino, kad bandymo metu rinko dalies naudotojų įrenginių ir tinklo informaciją. Naudotojams rekomenduojama atnaujinti programėlę, kad būtų pašalintas nebeaktyvus kodas.",
+      "body": [
+        "„Anthropic“ gruodžio 29 d. atnaujintame pagalbos centro pranešime paaiškino, kad gruodžio 15–27 d. vykdė sukčiavimo prevencijos bandymą. Jo tikslas, bendrovės teigimu, buvo aptikti masiškai kuriamas ir perparduodamas paskyras. Bandymas apėmė mažiau nei 10 proc. asmeninių „Free“, „Pro“, „Max“ ir „Ultra“ planų paskyrų, naudojusių kompiuterinę programėlę.",
+        "Nepriklausomas tyrėjas aptiko „Umber Finch“ komponentą, kurio galimybės apėmė išsamų įrenginio charakteristikų tikrinimą. Bendrovė patvirtino, kad rinkta informacija apie aparatinę įrangą, operacinę sistemą, disko šifravimo bei antivirusinės apsaugos būseną ir tinklo konfigūraciją, įskaitant VPN naudojimą. Ji pripažino, kad programinis kodas buvo platesnės apimties, nei reikėjo bandymui.",
+        "Pasak „Anthropic“, pokalbių, dokumentų turinio ir įvedamo teksto šis bandymas neskaitė. Bendrovė taip pat nurodė, kad bandymas nebuvo vykdomas „Team“, „Enterprise“, API paskyrose ar terminalo „Claude Code“ aplinkoje. Tačiau asmeninė paskyra darbo kompiuteryje galėjo patekti į bandymą. Vien komponento failo buvimas įrenginyje neįrodo, kad jo duomenys buvo surinkti.",
+        "„Anthropic“ praneša sustabdžiusi bandymą ir šalinanti surinktą informaciją, išskyrus atvejus, kai ją išlaikyti įpareigoja teisės aktai. Panašus mobiliųjų programėlių kodas taip pat išjungtas. Kompiuterinės programėlės naudotojai turėtų įdiegti naujausią oficialų atnaujinimą; mobiliuosiuose įrenginiuose reikėtų įjungti automatinius programėlių atnaujinimus.",
+        "BlackCore rekomenduoja įmonėms peržiūrėti darbuotojų naudojamų DI programėlių sąrašą, atskirti darbo bei asmenines paskyras ir prieš diegiant naujus įrankius įvertinti jų duomenų rinkimo praktiką. Šis atvejis primena, kad programėlės prieiga prie įrenginio ir jos duomenų tvarkymo sąlygos yra atskira rizika nuo pokalbiuose pateikiamos informacijos."
+      ],
+      "sources": [
+        {
+          "name": "Claude Help Center – oficialus pranešimas, atnaujintas 2026-12-29",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        },
+        {
+          "name": "The Verge – tyrimo ir bendrovės reakcijos apžvalga, 2026-12-29",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+        },
+        {
+          "name": "Axios – programinio kodo analizė ir privatumo klausimai, 2026-12-30",
+          "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-mailcow-sogo-pasto-saugumo-spraga",
+      "published": "2026-12-30",
+      "sourceDate": "2026-12-28",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis / ES",
+      "title": "„mailcow“ įspėja apie išnaudojamą „SOGo“ spragą, keliančią pavojų visoms serverio pašto dėžutėms",
+      "summary": "El. pašto serverių platforma išleido skubų atnaujinimą 2026-12b po pranešimų apie spragos išnaudojimą. Įmonėms, naudojančioms šią sistemą, svarbu nedelsiant patikrinti pašto serverio versiją.",
+      "body": [
+        "Gruodžio 28 d. „mailcow“ kūrėjai paskelbė atnaujinimą 2026-12b, ištaisantį kritinį „SOGo“ internetinio pašto ir kalendoriaus komponento pažeidžiamumą. Projekto komanda nurodė gavusi pranešimų apie jau vykstantį spragos išnaudojimą.",
+        "Spraga leidžia be prisijungimo perskaityti tam tikrus „SOGo“ konteinerio failus. Remiantis kūrėjų įspėjimu, juose esanti informacija gali suteikti prieigą prie visų atitinkamo serverio pašto dėžučių. Paveiktos nepakoreguotos „mailcow“ sistemos, kuriose įjungtas „SOGo“; tai numatytoji konfigūracija.",
+        "Smulkiajam verslui tokia rizika itin aktuali, nes el. paštu siunčiamos sąskaitos, sutartys ir paskyrų atkūrimo pranešimai. Pažeista dėžutė gali vėliau tapti priemone apgaulingiems laiškams siųsti. Tačiau viešai nepaskelbta, kiek serverių ar pašto dėžučių iš tikrųjų buvo pažeista.",
+        "Administratoriams rekomenduojama išsaugoti turimus incidentų žurnalus, patikrinti atsargines kopijas ir nedelsiant įdiegti 2026-12b arba naujesnę versiją su pataisa. Ankstesni gruodžio atnaujinimai 2026-12 ir 2026-12a šios spragos neištaiso. Jei buvo nustatytas individualus vidinis „Dovecot“ pagrindinis slaptažodis, kūrėjai nurodo jį pakeisti po atnaujinimo.",
+        "Jei pataisos negalima įdiegti iš karto, projekto dokumentacijoje pateiktos laikinos apsaugos priemonės, įskaitant „SOGo“ išjungimą. Šis sprendimas laikinai sutrikdytų internetinio pašto, kalendoriaus ir kontaktų sinchronizavimo funkcijas, todėl jo poveikį būtina suderinti su organizacijos administratoriumi.",
+        "BlackCore rekomenduoja verslui, kuris pašto paslaugą gauna iš išorinio tiekėjo, išsiaiškinti, ar naudojama „mailcow“ ir ar įdiegta pataisa. Aptikus įtartiną prieigą, būtina pradėti incidento tyrimą, atšaukti galimai pažeistus prisijungimus bei patikrinti neįprastą laiškų persiuntimą. Vien atnaujinimas nepašalina jau įvykusio incidento pasekmių."
+      ],
+      "sources": [
+        {
+          "name": "mailcow – oficialus 2026-12b saugumo atnaujinimas, 2026-12-28",
+          "url": "https://mailcow.email/posts/2026/release-2026-12/"
+        },
+        {
+          "name": "The Hacker News – spragos ir pataisos apžvalga, 2026-12-29",
+          "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-iphone-p7-duomenu-vagyste",
       "published": "2026-12-30",
       "sourceDate": "2026-12-29",

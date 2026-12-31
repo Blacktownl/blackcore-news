@@ -2,6 +2,64 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-31-oscar-health-sveikatos-duomenu-incidentai",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-30",
+      "category": "Duomenų nutekėjimai",
+      "region": "JAV",
+      "title": "„Oscar Health“ atskleidė tris saugumo incidentus, susijusius su sveikatos draudimo duomenimis",
+      "summary": "JAV sveikatos draudiko klientų informacija buvo pasiekta per tris atskirus incidentus. Tarp paveiktų duomenų galėjo būti medicininė informacija ir asmens identifikavimo duomenys.",
+      "body": [
+        "Gruodžio 30 d. kibernetinio saugumo leidinys „SecurityWeek“ pranešė apie tris „Oscar Health“ grupės administravimo bendrovės „Oscar Management Corporation“ atskleistus incidentus, nustatytus lapkritį ir gruodį. Teksaso institucijos pranešimą indeksuojantys šaltiniai nurodo 1 584 789 paveiktus šios valstijos gyventojus. Žiniasklaidoje minimas didesnis bendras skaičius, tačiau BlackCore negalėjo jo nepriklausomai patvirtinti iš pirminio dokumento.",
+        "Remiantis bendrovės pranešimą apžvelgusiu „SecurityWeek“, vienu atveju neteisėtai pasinaudota darbuotojo paskyra. Kitu atveju nustatytos apgaulingai sukurtos sveikatos paslaugų teikėjų paskyros; dalis gautos informacijos buvo panaudota netikroms draudimo išmokų paraiškoms. Trečiasis incidentas susijęs su kompromituotais kai kurių paslaugų teikėjų, tarpininkų ir klientų prisijungimais.",
+        "Paveiktų duomenų apimtis skiriasi priklausomai nuo asmens. Pranešama apie vardus, kontaktinius duomenis, gimimo datas, socialinio draudimo numerius, klinikinę informaciją bei draudimo duomenis. Tai nereiškia, kad visi išvardyti duomenys nutekėjo apie kiekvieną nukentėjusį žmogų.",
+        "Bendrovė pranešė apsaugojusi paveiktas paskyras ir pakeitusi kompromituotus slaptažodžius, o nukentėjusiuosius pradėjo informuoti gruodžio 23 d. Pasak paskelbto pranešimo apžvalgų, incidentai nesutrikdė draudiko gebėjimo aptarnauti klientus.",
+        "Lietuvos organizacijoms, ypač klinikoms bei draudimo tarpininkams, verta patikrinti darbuotojų ir partnerių paskyrų teises, įjungti atsparų sukčiavimui kelių veiksnių autentifikavimą, tikrinti naujų partnerių tapatybę ir stebėti neįprastai didelius duomenų atsisiuntimus.",
+        "Žmonėms, gavusiems pranešimą apie sveikatos duomenų nutekėjimą, rekomenduojame susisiekti su paslaugos teikėju savarankiškai surastu oficialiu kanalu, peržiūrėti paskyros veiklą ir nespausti netikėtų laiškų nuorodų. Medicininės informacijos žinojimas savaime neįrodo skambinančiojo ar laiško siuntėjo teisėtumo."
+      ],
+      "sources": [
+        {
+          "name": "SecurityWeek – incidentų apžvalga, 2026-12-30",
+          "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+        },
+        {
+          "name": "BreachTally – Teksaso institucijai pateikto pranešimo duomenys, 2026-12-28",
+          "url": "https://breachtally.com/notice/tx-ag/BR-0005676"
+        },
+        {
+          "name": "ForeThreat – pranešimo ir duomenų apimties patikra, 2026-12-30",
+          "url": "https://forethreat.com/news/oscar-health-three-data-breaches-member-information-dec-2026/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-carel-boss-cve-2026-149358-saldymo-sistemos",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-29",
+      "category": "Pažeidžiamumai",
+      "region": "Tarptautinis / ES",
+      "title": "Aktyviai išnaudojama „CAREL boss“ spraga kelia pavojų šaldymo ir pastatų valdymo sistemoms",
+      "summary": "CISA gruodžio 29 d. įtraukė CVE-2026-149358 į realiai išnaudojamų spragų katalogą. Verslui, naudojančiam paveiktas valdymo sistemas, būtina patikrinti jų atnaujinimus ir tinklo apsaugą.",
+      "body": [
+        "Italijos gamintojas CAREL gruodžio 21 d. paskelbė kritinį saugumo biuletenį, atnaujintą gruodžio 22 d. Jame patvirtinama, kad CVE-2026-149358 buvo išnaudojama jau lapkritį. Gruodžio 29 d. JAV kibernetinio saugumo agentūra CISA įtraukė šią spragą į KEV katalogą.",
+        "Pažeidžiamumas susijęs su nepakankamai saugia integruotos privilegijuotos paskyros autentifikacija. Asmuo, turintis tinklo prieigą prie pažeidžiamos valdymo sąsajos, gali neteisėtai įgyti administravimo teises. Gamintojas riziką vertina 9,3 balo pagal CVSS 4.0 bazinius ir grėsmės rodiklius.",
+        "Tokia prieiga gali lemti neleistiną stebėsenos duomenų peržiūrą, temperatūros nuostatų, tvarkaraščių ir perspėjimų pakeitimus. Tai aktualu prekybos vietoms, restoranams, šaldymo sandėliams ir pastatų administravimo įmonėms. Konkrečių nukentėjusių Lietuvos objektų šaltiniai neįvardija.",
+        "Gamintojas nurodo atnaujinti boss, boss one ir boss micro į Service Pack 1.15.0 arba naujesnę versiją, o boss mini – į Service Pack 1.15.0 hotfix 20260501 arba naujesnę. Pataisos prieinamos gamintojo KSA portale. Versijos ir atnaujinimo planas turėtų būti derinami su įrangą prižiūrinčiu specialistu.",
+        "Jei atnaujinti iš karto negalima, būtina apriboti nuotolinę administravimo prieigą: neleisti tiesioginio pasiekiamumo iš interneto, naudoti apsaugotą VPN tik įgaliotiems administratoriams ir atskirti įrangos tinklą nuo biuro bei svečių tinklų. Pakeitimus reikia suderinti su technologinių procesų priežiūra, kad nenukentėtų įrangos veikimas.",
+        "Prieš atnaujinant verta išsaugoti diagnostikos žurnalus, jei tai neužvilkina skubaus saugumo pataisymo. Neatpažįstami administratorių prisijungimai, pasikeitę nustatymai ar netikėtos programos gali rodyti kompromitaciją. Aptikus įtartiną veiklą, išsaugokite įrodymus, ribokite tinklo prieigą ir kreipkitės į gamintoją ar techninės priežiūros specialistus; vien atnaujinimas ankstesnio įsilaužimo padarinių nepašalina."
+      ],
+      "sources": [
+        {
+          "name": "CISA – KEV katalogas, CVE-2026-149358 įtraukta 2026-12-29",
+          "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+        },
+        {
+          "name": "CAREL – oficialus saugumo biuletenis 26073, atnaujintas 2026-12-22",
+          "url": "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-lantern-vpn-programu-pasirasymo-raktai",
       "published": "2026-12-31",
       "sourceDate": "2026-12-29",

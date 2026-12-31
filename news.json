@@ -2,6 +2,37 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-31-systancia-cyberelements-cve-2026-145722-145723",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-30",
+      "category": "Pažeidžiamumai",
+      "region": "Prancūzija / ES / pasaulis",
+      "title": "CERT-FR perspėja apie aktyviai išnaudojamas „Systancia“ nuotolinės prieigos spragas",
+      "summary": "Prancūzijos CERT-FR gruodžio 30 d. paskelbė perspėjimą dėl dviejų išnaudojamų „CyberElements“ pažeidžiamumų. Įmonėms, naudojančioms šias sistemas nuotolinei prieigai valdyti, būtina skubiai įdiegti gamintojo pataisas.",
+      "body": [
+        "2026 m. gruodžio 30 d. Prancūzijos reagavimo į kibernetinius incidentus centras CERT-FR paskelbė saugumo biuletenį CERTFR-2026-AVI-1757. Jame nurodytos spragos CVE-2026-145722 ir CVE-2026-145723, o jų išnaudojimo faktas pažymėtas kaip patvirtintas gruodžio 28 d.",
+        "Pažeidžiami „Systancia CyberElements Gate“ (anksčiau vadinti IPdiva) iki 8.9.1 versijos imtinai ir „CyberElements Cleanroom“ iki 4.6.1 versijos imtinai. Šios sistemos padeda valdyti nuotolinius prisijungimus bei prieigą prie įmonės vidinių išteklių, todėl jų kompromitavimas gali paveikti daugiau negu vieną serverį.",
+        "Pirmoji spraga gali suteikti užpuolikui galimybę nuotoliniu būdu vykdyti kodą, o antroji – išplėsti turimas sistemos teises. CERT-FR biuletenyje pirmosios spragos CVSS įvertis yra 10, antrosios – 8,5. Viešame perspėjime nepateikiamas nukentėjusių organizacijų skaičius, todėl negalima teigti, kad visos pažeidžiamos sistemos jau užvaldytos.",
+        "Prancūzijos skaitmeninės sveikatos agentūra nurodo, kad 8.9.1 ir 4.6.1 versijoms skirtos pataisos prieinamos gamintojo klientų portale. Ankstesnės, nebepalaikomos versijos turi būti perkeltos į palaikomą versiją ir pataisytos. Vien versijos numerio nepakanka – administratorius turi įsitikinti, kad įdiegta ir konkreti saugumo pataisa.",
+        "BlackCore rekomenduoja pirmiausia inventorizuoti nuotolinės prieigos sistemas, patikrinti jų atnaujinimų būklę ir apriboti nereikalingą išorinį pasiekiamumą. Peržiūrėkite prisijungimų bei administravimo žurnalus, neįprastus teisių pakeitimus ir netikėtas paskyras. Aptikus galimo įsilaužimo požymių, izoliuokite paveiktą sistemą, išsaugokite tyrimui reikalingus žurnalus ir kreipkitės į incidentų valdymo specialistus.",
+        "Saugumo pataisa užkerta kelią žinomų spragų išnaudojimui, tačiau savaime nepašalina ankstesnio įsilaužimo pasekmių. Lietuvos įmonėms, kurių nuotolinę prieigą administruoja išorinis IT partneris, verta paprašyti konkretaus patvirtinimo, kada pataisos įdiegtos ir ar atlikta galimo kompromitavimo patikra."
+      ],
+      "sources": [
+        {
+          "name": "CERT-FR – oficialus CERTFR-2026-AVI-1757 biuletenis, 2026-12-30",
+          "url": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/"
+        },
+        {
+          "name": "Prancūzijos skaitmeninės sveikatos agentūra – atnaujinimo rekomendacijos, 2026-12-29",
+          "url": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/systancia-cyberelements-cve-2026-145722-2026-12-29"
+        },
+        {
+          "name": "CVE – CVE-2026-145722 įrašas, 2026-12-28",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-145722"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-virdzinijos-nepaprastoji-padetis-kibernetines-gresmes",
       "published": "2026-12-31",
       "sourceDate": "2026-12-31",

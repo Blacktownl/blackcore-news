@@ -2,6 +2,72 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-31-nsa-postkvantine-kriptografija",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-30",
+      "category": "Pažeidžiamumai",
+      "region": "JAV / pasaulis",
+      "title": "JAV saugumo institucijos ragina spartinti kriptografijos atnaujinimą: įvardyti rizikingi algoritmai",
+      "summary": "Gruodžio 30 d. penkios JAV institucijos įvardijo tradicinės viešojo rakto kriptografijos algoritmus, kuriems riziką kelia nauji DI padedami matematiniai atradimai. Jos rekomenduoja prioritetinį perėjimą prie postkvantinių standartų, tačiau nepraneša apie visuotinį šifravimo palaužimą.",
+      "body": [
+        "2026 m. gruodžio 30 d. NSA, CISA, NIST, ODNI ir ONCD paskelbė bendrą pareiškimą, kuriuo patikslino ankstesnį gruodžio 2 d. perspėjimą dėl naujausių kriptografijos tyrimų. Institucijų vertinimas nuo pirmojo pranešimo nepasikeitė, tačiau organizacijos raginamos sparčiau planuoti ir vykdyti technologinį perėjimą.",
+        "Didžiausio skubumo reikalauja DSA skaitmeninių parašų algoritmas, pasenusios Diffie–Hellman grupės (tarp jų IKE 22, 23 ir 24) ir elipsinių kreivių poravimu pagrįsta kriptografija. Rekomendacijos taip pat apima P-256 ir Ed25519 naudojančius sprendimus. P-256 dažnai sutinkama interneto ryšio apsaugoje, o Ed25519 – SSH raktų ir skaitmeninių parašų sistemose.",
+        "Oficialiame pareiškime nėra paskelbta, kad visi šiais algoritmais apsaugoti ryšiai jau pažeisti. Tyrimų praktinio pritaikomumo detalės ir galimo išnaudojimo mastas viešai neatskleisti. Todėl teigti, kad interneto bankininkystė ar HTTPS apskritai tapo nesaugūs, būtų nepagrįsta.",
+        "Lietuvos verslui svarbiausias pirmasis žingsnis – kartu su IT specialistu inventorizuoti VPN, SSH, TLS sertifikatus, skaitmeninių parašų ir kitas sistemas, kuriose naudojami viešieji bei privatūs raktai. Pirmiausia vertinti internetu pasiekiamas sistemas, jautrius ilgai saugomus duomenis ir infrastruktūrą, nuo kurios priklauso kitų sistemų patikimumas.",
+        "Sistemų tiekėjų reikėtų prašyti oficialių migracijos gairių ir patikrinti jų atnaujinimų planus. Kur postkvantiniai standartai dar nepalaikomi, JAV institucijos rekomenduoja laikinai rinktis pagal atnaujintas NIST gaires leidžiamus algoritmus ar kitas riziką mažinančias priemones. Kriptografijos nustatymus keisti išbandytoje aplinkoje, kad nebūtų sutrikdytas paslaugų veikimas.",
+        "BlackCore rekomendacija: neatsisakyti šifravimo ir nesivadovauti sensacingais teiginiais apie jo pabaigą. Parengti kriptografijos migracijos planą, diegti tiekėjų saugumo pataisas ir sekti oficialias gaires. Tai ilgalaikio atsparumo užduotis, kurios pradėti nereikėtų atidėlioti."
+      ],
+      "sources": [
+        {
+          "name": "NSA, CISA, NIST, ODNI ir ONCD – bendras oficialus pareiškimas, 2026-12-30",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+        },
+        {
+          "name": "Reuters – perspėjimo kontekstas, 2026-12-30",
+          "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/"
+        },
+        {
+          "name": "BleepingComputer – technologinio poveikio apžvalga, 2026-12-30",
+          "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-synkloader-netikros-it-pagalbos-atakos-anatomija",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-29",
+      "category": "BlackCore analizė",
+      "region": "Pasaulis",
+      "title": "Atakos anatomija: netikra IT pagalba ir „SynkLoader“ – kaip iš įmonės nutekėjo 43,8 GB duomenų",
+      "summary": "„Unit 42“ tyrėjai dokumentavo kampaniją, kurioje nusikaltėliai apsimetė IT pagalbos darbuotojais ir pasinaudojo darbuotojų pasitikėjimu. Vieno incidento metu į debesijos saugyklą per maždaug 80 minučių buvo perduota 43,8 GB duomenų.",
+      "body": [
+        "2026 m. gruodžio 29 d. „Palo Alto Networks“ tyrimų padalinys „Unit 42“ paskelbė informaciją apie lapkričio 20–gruodžio 10 d. stebėtą kampaniją. Vienoje organizacijoje tyrėjai patvirtino tris įsibrovimus, o dar dviejose pastebėjo ryšius arba užklausas, susijusias su atakos infrastruktūra. Tai nereiškia, kad visos trys organizacijos patyrė vienodą žalą; bendras nukentėjusių įmonių skaičius nežinomas.",
+        "Pirminė prieiga rėmėsi socialine inžinerija. Nusikaltėliai per išorinius pokalbius ir balso skambučius apsimesdavo techninės pagalbos darbuotojais. Užuot pirmiausia ieškoję pažeidžiamos viešos paslaugos, jie įtikindavo patį darbuotoją atlikti veiksmus savo kompiuteryje. Nuotolinė pagalba yra įprasta ir teisėta verslo praktika, todėl vien pažįstamas programos pavadinimas ar profesionaliai atrodantis pašnekovas nėra patikimas jo tapatybės įrodymas.",
+        "Po pirminio kontakto stebėtais atvejais į kompiuterius pateko „SynkLoader“ variantai. Ši kenkėjiška programinė įranga sudaryta iš funkcinių komponentų ir gali sudaryti sąlygas nuotolinei neteisėtai veiklai. „Unit 42“ tyrime atkreiptas dėmesys į neįprastų programų vykdymą darbuotojų įrenginiuose, suplanuotas užduotis ir ryšį su debesijoje veikiančia infrastruktūra. Gynybai svarbu vertinti šių įvykių visumą, o ne vien pavienės programos pavadinimą.",
+        "Dar 2026 m. rugpjūtį saugumo bendrovė „Expel“ aprašė ankstesnį „SynkLoader“ variantą, platinamą per „Microsoft Teams“. Tyrėjai nustatė galimybę apgaule surinkti naudotojo prisijungimo duomenis, pasitelkiant imituotą kompiuterio užrakinimo ekraną. Tai yra atskiro ankstesnio tyrimo išvada: nėra pagrindo manyti, kad identiškas mechanizmas buvo panaudotas kiekviename gruodį aprašytame incidente.",
+        "Konceptuali incidento schema gynybos požiūriu: nepatvirtintas techninės pagalbos kontaktas → darbuotojo įtikintas veiksmas → kenkėjiška veikla įrenginyje → neteisėta prieiga prie įmonės informacijos → duomenų nutekėjimas. Kiekvienoje grandyje įmonė gali įrengti bent vieną nepriklausomą apsaugos barjerą: patikrinti pašnekovo tapatybę, riboti programų diegimą, stebėti įrenginius, sumažinti prieigos teises ir kontroliuoti neįprastus duomenų srautus.",
+        "Didžiausias dokumentuotas poveikis – lapkričio 27 d. incidentas, kai į debesijos saugyklą perduota apie 43,8 GB duomenų. Tyrėjai identifikavo, kad tarp nusikaltėlius dominusių informacijos rūšių buvo biuro dokumentai, pašto archyvai, duomenų bazių kopijos ir apskaitos failai. Tam panaudota teisėta debesijos duomenų perdavimo priemonė. Šis faktas parodo, kodėl apsaugos sistema turi vertinti veiksmų kontekstą, apimtį ir paskirties vietą. Viešas tyrimas neatskleidžia, kurių konkrečių žmonių informacija nutekėjo, nei galutinės incidento suvaldymo baigties.",
+        "Kaip tai gali atrodyti Lietuvos smulkiajame versle? Hipotetinis pavyzdys: parduotuvės darbuotojui paskambina asmuo, prisistatantis įmonės IT specialistu. Jis tvirtina, kad būtina nedelsiant spręsti pašto ar užsakymų sistemos sutrikimą. Darbuotojo kompiuteryje pasiekiamos sąskaitos, klientų kontaktai ir bendras įmonės katalogas. Jei pašnekovas nepatikrinamas, o kompiuteryje leidžiama laisvai diegti programas, vieno įrenginio incidentas gali turėti poveikį visai organizacijai. Tai iliustracija, o ne tyrime aprašytos konkrečios aukos istorija.",
+        "Praktinis prevencijos kontrolinis sąrašas: patvirtinkite vieną oficialų IT pagalbos telefono numerį ir kreipinių kanalą; darbuotojams paaiškinkite, kad netikėtą skambutį būtina patikrinti savarankiškai; leiskite tik patvirtintas nuotolinės pagalbos priemones; kasdieniam darbui naudokite paskyras be administratoriaus teisių; įjunkite daugiafaktorį autentifikavimą; registruokite programų diegimą ir didelės apimties duomenų perdavimą. Atskirai patikrinkite, ar kiekvienas darbuotojas tikrai turi prieigą tik prie jam reikalingų dokumentų.",
+        "Jeigu darbuotojas jau vykdė nepatvirtinto pagalbos teikėjo nurodymus, pirmiausia informuokite atsakingą IT specialistą ir izoliuokite įtartiną įrenginį nuo tinklo. Neištrinkite žurnalų ir aklai neperinstaliuokite operacinės sistemos, kol neįvertinta, kokių duomenų reikės tyrimui. Iš patikimo įrenginio, specialistui koordinuojant veiksmus, atšaukite įtartinas sesijas, pakeiskite galimai paveiktus prisijungimo duomenis ir patikrinkite prieigą prie įmonės debesijos paslaugų. Įvertinkite asmens duomenų saugumo pažeidimo riziką ir pranešimo pareigas pagal taikomas taisykles.",
+        "BlackCore išvada: šio incidento pamoka nėra drausti visus nuotolinės pagalbos įrankius. Reikia aiškios, patikrinamos techninės pagalbos tvarkos ir galimybės greitai pastebėti neįprastą veiklą. Jei įtariate, kad jūsų įmonėje jau įvyko panašus incidentas, vertėtų pasinaudoti BlackCore centralizuota pagalbos forma ir pradėti nuo situacijos įvertinimo, o ne nuo atsitiktinių taisymo veiksmų."
+      ],
+      "sources": [
+        {
+          "name": "Palo Alto Networks Unit 42 – pirminis incidentų tyrimas, 2026-12-29",
+          "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-IT-Support-Campaign-Delivers-SynkLoader-Variants-and-28-Extension-Cloud-Exfiltration.txt"
+        },
+        {
+          "name": "Expel – ankstesnis SynkLoader tyrimas, 2026-08-20",
+          "url": "https://expel.com/blog/synkloader-when-you-throw-in-everything-but-the-kitchen-sink/"
+        },
+        {
+          "name": "BleepingComputer – incidentų apžvalga, 2026-12-30",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-mazda-autentifikavimo-serverio-incidentas",
       "published": "2026-12-31",
       "sourceDate": "2026-12-30",

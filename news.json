@@ -2,6 +2,56 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-31-amazon-q-business-cve-2026-156608",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-30",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis",
+      "title": "„Amazon Q Business“ naršyklės plėtinio spraga kelia įmonių DI paskyrų saugumo riziką",
+      "summary": "AWS paskelbė apie „Chrome“ ir „Firefox“ plėtinio spragą CVE-2026-156608, dėl kurios naudotojas gali būti nukreiptas į nepatikimą prisijungimo puslapį. Vien atnaujinti plėtinį ne visada pakanka – gali tekti iš naujo nustatyti išsaugotą adresą.",
+      "body": [
+        "2026 m. gruodžio 30 d. AWS paskelbė saugumo biuletenį 2026-240-AWS dėl įmonėms skirto dirbtinio intelekto asistento „Amazon Q Business“ naršyklės plėtinio. Problema paveikia senesnes nei 1.0.2003.0 plėtinio versijas, naudojamas „Chrome“ ir „Firefox“ naršyklėse.",
+        "Plėtinio automatinio paslaugos adreso aptikimo funkcija nepakankamai tikrino, ar aptiktas puslapis priklauso AWS domenui. Jei naudotojas pasirinktų klaidinančiai pateiktą puslapį ir jame prisijungtų, pašalinis asmuo galėtų gauti jo „Amazon Q Business“ sesijai skirtus autentifikavimo duomenis.",
+        "Tai aktualu organizacijoms, kurios DI asistentui suteikia prieigą prie vidinių dokumentų ir žinių bazių. Galimo poveikio apimtis priklausytų nuo konkrečiam darbuotojui suteiktų teisių. AWS biuletenyje nepateikta patvirtinimo, kad ši spraga jau panaudota realioms atakoms, todėl galimos duomenų vagystės negalima laikyti įvykusiu incidentu.",
+        "AWS rekomenduoja atnaujinti plėtinį bent iki 1.0.2003.0 versijos. Jeigu darbuotojas anksčiau prisijungė pasirinkdamas automatiškai pasiūlytą adresą, reikia atsijungti nuo plėtinio ir prisijungimo lange iš naujo įvesti patikrintą savo organizacijos „Amazon Q“ adresą. Atnaujinimas savaime neištrina anksčiau išsaugoto adreso.",
+        "Jeigu įtariamas neteisėtas prisijungimas, administratorius turėtų peržiūrėti autentifikavimo bei paslaugos prieigos žurnalus, nutraukti įtartinas sesijas ir kreiptis į AWS pagalbą dėl incidento apimties nustatymo. Kol plėtinio atnaujinti nepavyksta, gamintojas rekomenduoja nesinaudoti jo pasiūlytomis prisijungimo nuorodomis ir patikimą adresą įvesti savarankiškai.",
+        "BlackCore rekomenduoja įmonėms įtraukti DI naršyklės plėtinius į prižiūrimos programinės įrangos sąrašą. Svarbu tikrinti ne tik naršyklės, bet ir plėtinių versijas, jų prieigos teises bei darbuotojams pateikiamų prisijungimo adresų patikimumą."
+      ],
+      "sources": [
+        {
+          "name": "AWS – oficialus 2026-240-AWS saugumo biuletenis, 2026-12-30",
+          "url": "https://aws.amazon.com/security/security-bulletins/2026-240-aws/"
+        },
+        {
+          "name": "CVE – gamintojo pateiktas CVE-2026-156608 įrašas",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-156608"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-opensearch-cve-2026-156607-duomenu-prieiga",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-30",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis",
+      "title": "„OpenSearch“ saugumo spraga gali suteikti prieigą prie ribojamų dokumentų",
+      "summary": "AWS paskelbė CVE-2026-156607, veikiančią „OpenSearch Security Plugin“ ir valdomą „Amazon OpenSearch Service“. Administratoriams rekomenduojama atnaujinti sistemas ir iki pataisos apriboti prieigą prie jautrių duomenų indeksų.",
+      "body": [
+        "2026 m. gruodžio 30 d. AWS paskelbė saugumo biuletenį 2026-241-AWS apie netinkamai veikiančią „OpenSearch“ dokumentų lygmens prieigos kontrolę. Ši technologija naudojama siekiant užtikrinti, kad naudotojas paieškos sistemoje matytų tik jam leidžiamus dokumentus.",
+        "CVE-2026-156607 gali paveikti autentifikuotų naudotojų, kurių teisės apribotos dokumentų lygmens taisyklėmis, prieigą prie informacijos. Tam tikros paieškos užklausos gali leisti perskaityti net ir visą ribojamų dokumentų turinį tame pačiame indekse. Gamintojo teigimu, spraga nesuteikia galimybės keisti dokumentų.",
+        "Rizika svarbi įmonėms, naudojančioms „OpenSearch“ bendroms duomenų bazėms, paieškai arba žurnalų analizei, kai skirtingiems darbuotojams ar sistemoms suteikiamos nevienodos skaitymo teisės. Oficialus biuletenis patvirtina pažeidžiamumą, tačiau jame nepateikta duomenų apie realiai įvykusias atakas.",
+        "Paveikiamos „OpenSearch Security Plugin“ versijos nuo 1.0.0.0 iki 2.19.8.0 (pastaroji versija neįskaitoma) ir nuo 3.0.0.0 iki 3.10.0.0 (pastaroji neįskaitoma). AWS rekomenduoja naudoti 3.10.0.0 arba naujesnę versiją, o 2.19 serijos naudotojams – 2.19.8.0. Valdomos „Amazon OpenSearch Service“ paslaugos klientai turėtų įdiegti paslaugos programinės įrangos leidimą R20260720-P1 arba naujesnį.",
+        "AWS nenurodo konfigūracijos pakeitimo, kuris visiškai pašalintų problemą. Iki atnaujinimo rekomenduojama suteikti skaitymo prieigą prie dokumentų lygmens taisyklėmis apsaugotų indeksų tik tiems naudotojams, kuriems leidžiama matyti visus jų dokumentus. Jei tokios prieigos suteikti negalima, ją reikėtų laikinai apriboti.",
+        "BlackCore rekomendacija: po atnaujinimo kontroliuojamoje testavimo aplinkoje patikrinkite, ar skirtingoms naudotojų rolėms prieinami tik joms skirti įrašai. Peržiūrėkite turimus prieigos žurnalus, o ypač jautrius skirtingų klientų duomenis, kur įmanoma, atskirkite į atskirus indeksus ir taikykite minimalių teisių principą."
+      ],
+      "sources": [
+        {
+          "name": "AWS – oficialus 2026-241-AWS saugumo biuletenis, 2026-12-30",
+          "url": "https://aws.amazon.com/security/security-bulletins/2026-241-aws/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-csg-mokejimu-paslaugu-atkurimas",
       "published": "2026-12-31",
       "sourceDate": "2026-12-30",

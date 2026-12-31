@@ -2,6 +2,67 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-31-cse-italijos-banku-paslaugu-sustabdymas",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-31",
+      "category": "Įsilaužimai",
+      "region": "Italija / ES",
+      "title": "Italijos bankų IT tiekėjas CSE per Naujuosius metus sustabdo internetines paslaugas dėl kibernetinio saugumo",
+      "summary": "Italijos finansų sektoriaus technologijų tiekėjas CSE paskelbė apie daugiau nei tris paras truksiantį prevencinį internetinių paslaugų sustabdymą. Šis sprendimas priimtas po kalėdiniu laikotarpiu surengtos kibernetinės atakos ir siekiant sustiprinti sistemų apsaugą.",
+      "body": [
+        "2026 m. gruodžio 31 d. Reuters ir Italijos finansų naujienų agentūra Radiocor paskelbė, kad Consorzio Servizi Bancari (CSE) laikinai uždarys internetu pasiekiamas paslaugas. Remiantis tiekėjo pranešimu, darbai suplanuoti nuo gruodžio 31 d. 18 val. iki 2027 m. sausio 4 d. 7 val. Italijos laiku.",
+        "CSE infrastruktūra per Kalėdas tapo kibernetinės atakos taikiniu. Bendrovės vadovas Vittorio Lombardi Italijos žiniasklaidai paaiškino, kad laikinas paslaugų apribojimas padės mažinti šventiniu laikotarpiu kylančią riziką ir taisyti sistemų pažeidžiamumus.",
+        "Tarp CSE aptarnaujamų bankų minimi „Banca Generali“ ir „Banca Popolare Pugliese“. Tačiau tai savaime nereiškia, kad kiekvieno tiekėjo kliento duomenys buvo pavogti arba kad visos bankinės paslaugos nustojo veikti. Viešai patikrinti pranešimai neatskleidžia išsamaus įsilaužimo masto.",
+        "Incidentas parodo finansų sektoriaus priklausomybę nuo bendrų technologijų tiekėjų. Vieno tiekėjo suplanuotas paslaugų išjungimas gali paveikti daugelio organizacijų klientų galimybes tvarkyti finansus, net jei pačios organizacijos nepatyrė atskiro įsilaužimo.",
+        "Lietuvos įmonėms verta turėti atsarginį būdą vykdyti skubius mokėjimus, aiškiai sutarti su IT partneriais dėl pranešimų apie incidentus ir iš anksto dokumentuoti veiklos tęstinumo procedūras. Bankų klientams rekomenduojama vadovautis savo banko oficialiais pranešimais ir nespausti netikėtų nuorodų, siūlančių atkurti prieigą prie sąskaitos."
+      ],
+      "sources": [
+        {
+          "name": "Reuters – CSE pranešimo apžvalga, 2026-12-31",
+          "url": "https://www.reuters.com/legal/litigation/italian-banking-it-provider-cse-suspend-online-services-2026-12-31/"
+        },
+        {
+          "name": "Radiocor / Borsa Italiana – CSE pranešimas, 2026-12-31",
+          "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/prima-pagina/dettaglio/consorzio-servizi-bancaricse-sospesi-servizi-online-per-manutenzione-straordinaria-nRC_31122026_1012_116347678.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-praktinis-mokymas-api-raktu-saugumo-patikra",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-31",
+      "category": "BlackCore analizė",
+      "region": "Tarptautinė / Lietuva",
+      "title": "Praktinis mokymas: kaip patikrinti įmonės API raktų saugumą ir apriboti nutekėjimo žalą",
+      "summary": "Programų integracijų raktai gali suteikti prieigą prie verslo informacijos net tada, kai darbuotojų paskyros apsaugotos. BlackCore pateikia praktinę savo sistemų patikros, raktų keitimo ir prieigos apribojimo metodiką.",
+      "body": [
+        "Gruodžio 31 d. Reuters, remdamasi „The Information“ perskaitytu „Datadog“ pranešimu partneriui, pranešė apie neteisėtą prieigą prie partnerio informacijos, įskaitant API raktus ir konfigūraciją. Publikavimo metu viešo tiesioginio „Datadog“ incidento paaiškinimo patikrinti nepavyko, todėl negalima teigti, kad nukentėjo visi platformos klientai ar kad žinomas visas atakos mastas. Tačiau pats integracijų saugumo klausimas aktualus ir nuo šio incidento nepriklausomai.",
+        "API raktas arba prieigos žetonas yra programinės įrangos naudojamas autentifikavimo duomuo. Jį gali naudoti internetinė parduotuvė, sandėlio valdymo sistema, sąskaitų išrašymo įrankis, stebėsenos platforma ar automatizuota užduotis. Skirtingų paslaugų raktų galimybės nevienodos: vieni leidžia tik perduoti duomenis, kiti suteikia teisę juos skaityti arba keisti. Todėl riziką reikia vertinti pagal realias kiekvienos integracijos teises, o ne vien pagal rakto pavadinimą.",
+        "Pirmas žingsnis – inventorizacija. Peržiūrėkite savo administruojamų sistemų integracijų, paslaugų paskyrų ir API raktų skiltis. Sudarykite lentelę, kurioje registruojate rakto paskirtį, atsakingą asmenį, susietą sistemą, suteiktas teises, galiojimo terminą ir paskutinį naudojimą, jeigu paslauga šią informaciją pateikia. Pačių slaptųjų reikšmių į lentelę neįrašykite. Jei rakto savininkas nežinomas, pirmiausia išsiaiškinkite jo paskirtį, kad netyčia nesustabdytumėte svarbios veiklos.",
+        "Antras žingsnis – mažiausių būtinų teisių principas. Pavyzdžiui, integracijai, kuri tik rengia pardavimo ataskaitas, nereikėtų suteikti administratoriaus galimybių keisti klientų įrašus. Oficialioje „Datadog“ dokumentacijoje paaiškinta, kad programos raktas be konkrečiai apribotų teisių gali paveldėti jį sukūrusio naudotojo teises. Skirkite atskirą tarnybinę paskyrą kiekvienai svarbiai automatizacijai, kai paslauga tai palaiko, ir nustatykite tik reikalingą prieigą.",
+        "Trečias žingsnis – saugus saugojimas. Patikrinkite, ar slaptieji raktai nepateko į viešas kodo saugyklas, svetainės lankytojo naršyklėje vykdomą kodą, bendrinamus dokumentus ar sistemų žurnalus. Naudokite prieigą ribojančią paslapčių saugyklą arba platformos saugų konfigūracijos mechanizmą. Jei raktas buvo viešai atskleistas, vien jo pašalinimas iš failo nepadaro jo saugaus – reikia panaikinti jo galiojimą.",
+        "Ketvirtas žingsnis – planuotas keitimas. Įprastos profilaktikos metu sukurkite naują ribotų teisių raktą, atnaujinkite integracijos saugius nustatymus, patikrinkite, ar veikia įprastos verslo funkcijos, ir išjunkite seną raktą. Įsitikinkite, kad paslaugos valdymo skiltyje jis nebegalioja. Jei įtariate aktyvų piktnaudžiavimą, nedelskite atšaukti kompromituoto rakto, atitverti paveiktos integracijos ir suderinti saugų veiklos atkūrimą su sistemos administratoriumi.",
+        "Penktas žingsnis – aptikimas. Jeigu platforma turi audito žurnalus, stebėkite netikėtą API naudojimo padidėjimą, neįprastus administravimo veiksmus, naujas prieigos teises ir nepažįstamų integracijų atsiradimą. „Datadog“ saugumo valdymo dokumentacijoje pateikiamos atskleistų, nebenaudojamų ir neribotų programų raktų patikros galimybės. Svarbu nusistatyti atsakingą darbuotoją, kuris realiai reaguotų į perspėjimus, o ne tik juos gautų.",
+        "Hipotetinis pavyzdys: nedidelė Lietuvos e. parduotuvė naudoja vieną bendrą raktą sandėlio likučiams ir užsakymų duomenims sinchronizuoti. Senas papildinys nebeveikia, tačiau jo raktas liko aktyvus. Saugus pakeitimas būtų atskirti integracijas, apriboti kiekvienos teises, išjungti nebereikalingą papildinį ir atšaukti seną raktą. Tada bandomuoju užsakymu patikrinti, ar sandėlio ir parduotuvės duomenys toliau sinchronizuojami. Tai iliustracija, o ne dokumentuotas atakos atvejis.",
+        "Kontrolinis sąrašas įmonei: ar visi aktyvūs raktai turi savininką; ar nereikalingi raktai atšaukti; ar administratoriaus teisės nėra suteikiamos be būtinybės; ar raktai laikomi ne viešame kode; ar nustatytas keitimo procesas; ar saugomi auditavimo įrašai; ar numatyti incidento sustabdymo ir paslaugų atkūrimo veiksmai? Jei bent į kelis klausimus atsakymas neigiamas, pradėkite nuo svarbiausių mokėjimų, e. prekybos ir klientų informacijos integracijų.",
+        "BlackCore išvada: stiprus darbuotojo slaptažodis ir daugiafaktorė autentifikacija yra svarbūs, tačiau nepašalina visų automatizuotų prieigų rizikos. Integracijos turi būti valdomos kaip savarankiški prieigos kanalai, kurių teisės, galiojimas ir naudojimas reguliariai tikrinami. Jei nežinote, kokius raktus naudoja jūsų svetainė ar verslo sistema, kreipkitės per BlackCore pagalbos formą."
+      ],
+      "sources": [
+        {
+          "name": "Reuters – pranešimas apie „Datadog“ partnerio incidentą, 2026-12-31",
+          "url": "https://www.reuters.com/technology/hackers-breached-datadog-system-accessed-partner-data-information-reports-2026-12-31/"
+        },
+        {
+          "name": "Datadog – oficiali API ir programų raktų dokumentacija",
+          "url": "https://docs.datadoghq.com/account_management/api-app-keys/"
+        },
+        {
+          "name": "Datadog – oficialios saugumo kontrolės priemonės",
+          "url": "https://docs.datadoghq.com/account_management/governance_console/controls/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-sodra-gyventoju-paskyru-duomenu-incidentas",
       "published": "2026-12-31",
       "sourceDate": "2026-12-31",

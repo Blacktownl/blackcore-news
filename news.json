@@ -2,6 +2,59 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-31-sodra-gyventoju-paskyru-duomenu-incidentas",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-31",
+      "category": "Duomenų nutekėjimai",
+      "region": "Lietuva",
+      "title": "„Sodros“ kibernetinis incidentas: neteisėtai pasiekta 5 550 gyventojų paskyrų, nutekinta 1 450 suvestinių",
+      "summary": "Gruodžio 31 d. „Sodra“ patvirtino neteisėtą prieigą prie gyventojų portalo ir dalies duomenų nutekinimą. Spraga pašalinta, tačiau tyrimas dėl konkrečių nukentėjusių asmenų ir atskleistos informacijos tęsiamas.",
+      "body": [
+        "Gruodžio 31 d. „Sodra“ paskelbė, kad gruodžio 29–30 dienomis įvyko kibernetinis incidentas. Neteisėta prieiga sustabdyta gruodžio 30 d., o institucija praneša pašalinusi saugumo spragą. Išsamios techninės incidento priežastys kol kas viešai neatskleistos.",
+        "Pirminiais tyrimo duomenimis, pašaliniai asmenys pasiekė 5 550 gyventojų paskyrų pradinius puslapius. Juose pateikiami pensijų stažo, apskaitos vienetų ir antrosios pakopos kaupimo duomenys, tačiau ne gyventojų vardai ir pavardės.",
+        "Institucija taip pat nustatė 1 450 nutekintų duomenų suvestinių. Jose, priklausomai nuo dokumento rūšies, gali būti asmens tapatybės, draudimo laikotarpių, įmokų ir draudžiamųjų pajamų informacija. Suvestinių skaičius nėra tapatus nukentėjusių gyventojų skaičiui, nes vienas asmuo gali turėti kelias suvestines.",
+        "Apie incidentą informuoti NKSC, Valstybinė duomenų apsaugos inspekcija ir policija. „Sodra“ žada asmeniškai pranešti nukentėjusiems gyventojams. Pasak institucijos, pensijų ir kitų socialinio draudimo išmokų mokėjimas nesutriks.",
+        "BlackCore rekomenduoja saugotis galimų suklastotų pranešimų, kuriuose sukčiai gali apsimesti „Sodros“ atstovais ir remtis viešai žinomu incidentu. Nesuteikite nepažįstamiems skambintojams prisijungimo duomenų, nepatvirtinkite netikėtų autentifikavimo užklausų ir tikrinkite informaciją savarankiškai atsidarę oficialią institucijos svetainę.",
+        "Organizacijoms šis atvejis primena, kad asmens identifikavimas ir teisės matyti konkretaus žmogaus dokumentus turi būti tikrinami atskirai kiekvienos užklausos metu. Tai bendroji gynybos pamoka, o ne išvada apie konkrečią „Sodros“ spragą. BlackCore stebės oficialius tyrimo atnaujinimus."
+      ],
+      "sources": [
+        {
+          "name": "„Sodra“ – oficialus pranešimas, 2026-12-31",
+          "url": "https://sodra.lt/naujienos/sodra-nustate-ir-sustabde-neteiseta-prieiga-prie-gyventoju-duomenu?kam=draudejams"
+        },
+        {
+          "name": "LRT – incidento ir ministerijos reakcijos apžvalga, 2026-12-31",
+          "url": "https://archyvai.lrt.lt/naujienos/verslas/4/3161257/sodra-patyre-kibernetine-ataka-nutekejo-dalis-gyventoju-duomenu"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-evehr-personalo-duomenu-nutekejimas",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-31",
+      "category": "Duomenų nutekėjimai",
+      "region": "Vietnamas / Švedija",
+      "title": "„EveHR“ personalo valdymo platformos incidentas: pavogta įmonių darbuotojų informacija",
+      "summary": "Švedijos investicijų bendrovė „Fram Skandinavien“ patvirtino neteisėtą prieigą prie Vietname veikiančios „EveHR“ sistemos. Incidentas paveikė dalį įmonių klientų darbuotojų duomenų, tačiau tikslus mastas dar neatskleistas.",
+      "body": [
+        "Gruodžio 31 d. „Fram Skandinavien AB“ reguliaciniame pranešime patvirtino, kad jos portfelio bendrovė „EveHR“ patyrė įsilaužimą. Pažeista viena platformos aplikacija, o pašalinis asmuo parsisiuntė dalį klientų informacijos.",
+        "Tarp paveiktų duomenų gali būti darbuotojų vardai, pavardės, darbo kontaktai, informacija apie darbo santykius, naudas ir kuponus. Atskirose įmonėse atskleistos informacijos apimtis skiriasi. Nukentėjusių asmenų skaičiaus bendrovė neskelbia.",
+        "„EveHR“ atkūrė platformos veikimą, pakeitė prisijungimo duomenis, sustiprino prieigos kontrolę ir stebėseną. Apie nustatytą poveikį informuojami klientai, o tyrime dalyvauja išorės IT ir teisės specialistai. Tikslios pirminės prieigos aplinkybės neatskleistos.",
+        "Lietuvos įmonėms aktuali šio incidento pamoka – personalo duomenų saugumas priklauso ne vien nuo vidinės IT infrastruktūros, bet ir nuo išorinių paslaugų teikėjų. Net turint sertifikuotą tiekėją būtina riboti jam perduodamus duomenis ir žinoti, kas juos gali pasiekti.",
+        "BlackCore rekomenduoja įmonėms sudaryti personalo sistemų ir jų integracijų sąrašą, peržiūrėti naudotojų teises, išjungti nebereikalingas paskyras ir su tiekėjais suderinti incidentų pranešimo bei duomenų atkūrimo tvarką. Darbuotojus verta perspėti apie galimus tikslinius laiškus, apsimetančius personalo skyriumi."
+      ],
+      "sources": [
+        {
+          "name": "„Fram Skandinavien AB“ – oficialus reguliacinis pranešimas, 2026-12-31",
+          "url": "https://storage.mfn.se/27e43cd8-a3ba-4f71-8c73-29b522205e44/security-incident-at-portfolio-company-evehr.pdf#page=1"
+        },
+        {
+          "name": "Inderes – bendrovės reguliacinio pranešimo publikacija",
+          "url": "https://www.inderes.se/en/releases/security-incident-at-portfolio-company-evehr"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-github-actions-saugumo-spragos-pataisymas",
       "published": "2026-12-31",
       "sourceDate": "2026-12-31",

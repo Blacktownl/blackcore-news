@@ -2,6 +2,60 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-31-ns-ubeeo-darbo-kandidatu-duomenu-incidentas",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-30",
+      "category": "Duomenų nutekėjimai",
+      "region": "Nyderlandai / ES",
+      "title": "Nyderlandų geležinkelių darbuotojų atrankos sistema: incidentas paveikė dešimtis tūkstančių kandidatų",
+      "summary": "Nyderlandų geležinkelių bendrovė NS pranešė apie duomenų saugumo incidentą pas atrankos sistemų tiekėją „Ubeeo“. Pašaliniai asmenys galėjo peržiūrėti kandidatų duomenis, tačiau tolesnis jų panaudojimas kol kas nežinomas.",
+      "body": [
+        "2026 m. gruodžio 30 d. Nyderlandų geležinkelių bendrovė NS oficialiai paskelbė, kad išorinio technologijų tiekėjo „Ubeeo“ duomenų saugumo incidentas paveikė dešimtis tūkstančių žmonių, kurie kandidatavo į darbo vietas arba domėjosi įsidarbinimu bendrovėje. Apie incidentą nukentėjusieji informuojami elektroniniu paštu.",
+        "„Ubeeo“ sistema naudojama ne vien gyvenimo aprašymams administruoti: ji padeda valdyti atrankos testus, sutartis, pranešimus apie darbo vietas ir atrankos rezultatus. NS patvirtino, kad pašaliniai asmenys galėjo peržiūrėti duomenis, tačiau nepaskelbė, kokie konkretūs duomenų laukai buvo pasiekti ar ar informacija buvo toliau platinama.",
+        "Sužinojusi apie incidentą, NS atjungė savo sistemas nuo tiekėjo platformos ir ėmėsi jų apsaugos. Tiekėjas pranešė Nyderlandų duomenų apsaugos institucijai, o bendrovė pareikalavo ištirti incidento priežastis. Viešame pranešime atakos techninis metodas neatskleistas.",
+        "Žmonėms, kurie ieško darbo, pagrindinė papildoma rizika yra įtikinamesni apgaulingi darbo pasiūlymai. Jei nusikaltėliai disponuotų atrankos informacija, jie galėtų apsimesti darbdaviu, prašyti pateikti dokumentus ar sumokėti už tariamą įdarbinimo procedūrą. Tai galimas scenarijus, o ne patvirtintas šio incidento padarinys.",
+        "Gavus netikėtą laišką apie kandidatūrą, reikėtų savarankiškai atverti darbdavio oficialią svetainę ir susisiekti joje nurodytais kontaktais. Nesiųskite asmens dokumentų ar finansinės informacijos vien dėl laiške išreikšto skubumo.",
+        "Lietuvos įmonėms incidentas primena, kad darbuotojų atrankos paslaugas teikiantis partneris taip pat valdo jautrią informaciją. Verta peržiūrėti, kiek laiko saugomi neatrinktų kandidatų duomenys, kokias prieigas turi tiekėjas ir kaip būtų nutraukta integracija kilus incidentui."
+      ],
+      "sources": [
+        {
+          "name": "NS – oficialus pranešimas",
+          "url": "https://nieuws.ns.nl/ns-informeert-over-datalek-leverancier/"
+        },
+        {
+          "name": "NOS – nepriklausomas pranešimas",
+          "url": "https://nos.nl/artikel/2645915-hackers-zien-gegevens-van-tienduizenden-ns-sollicitanten-en-geinteresseerden-in"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-cekijos-pastas-balikovna-tiekejo-incidentas",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-30",
+      "category": "Įsilaužimai",
+      "region": "Čekija / ES",
+      "title": "Čekijos paštas po atakos prieš IT tiekėją atkūrė siuntų programėlės veikimą",
+      "summary": "Po kibernetinės atakos prieš išorinį tiekėją Čekijos paštas laikinai išjungė mobiliąją siuntų programėlę „Balíkovna“. Paslauga atkurta, o naudotojams būtina įdiegti 1.18.1 versiją.",
+      "body": [
+        "2026 m. gruodžio 28 d. Čekijos paštas prevenciškai sustabdė mobiliosios siuntų programėlės „Balíkovna“ veikimą. Priežastis – kibernetinė ataka prieš įmonę, teikiančią šios mobiliosios platformos technologinį sprendimą.",
+        "Gruodžio 30 d. paskelbta apie paslaugos atkūrimą. Oficialioje informacijoje paštas teigia, kad klientų asmens duomenys nebuvo pavogti. Internetinė „Balíkovna“ sistemos versija nebuvo paveikta, o mokėjimų sistemos sutrikimas truko kelias dešimtis minučių. Pasak pašto, mokėjimo duomenų nutekėjimo taip pat nebuvo.",
+        "Norint vėl naudotis mobiliąja programėle, reikia įdiegti 1.18.1 versiją iš oficialios „Google Play“ arba „App Store“ parduotuvės. Po atnaujinimo kai kuriems naudotojams gali tekti prisijungti iš naujo. Tiekėjo pavadinimas ir techninės atakos aplinkybės oficialiame pranešime nenurodyti.",
+        "Sutrikus siuntų paslaugoms atsiranda palanki terpė sukčiavimui: klientai gali būti mažiau atsargūs gavę pranešimą apie tariamai būtiną programėlės atnaujinimą ar papildomą siuntos mokestį. Šiame incidente tokia sukčiavimo kampanija nepatvirtinta, tačiau naujinius saugiausia diegti tik per oficialią programėlių parduotuvę, o siuntą tikrinti įprastoje vežėjo svetainėje.",
+        "Elektroninės prekybos įmonėms Lietuvoje verta pasiruošti alternatyvų siuntų registravimo ir klientų informavimo būdą. Sutrikus vienai integracijai, darbuotojai turėtų žinoti, kaip laikinai tęsti užsakymų vykdymą, išsaugoti užsakymų duomenis ir laiku informuoti pirkėjus.",
+        "Šis atvejis parodo, kad tiekėjo saugumo incidentas gali sustabdyti klientams skirtą paslaugą net ir nepatvirtinus duomenų vagystės. Atsparumą stiprina ne tik prevencija, bet ir iš anksto suplanuotas paslaugų atkūrimas."
+      ],
+      "sources": [
+        {
+          "name": "Balíkovna – oficialus paslaugos atkūrimo pranešimas",
+          "url": "https://www.balikovna.cz/cs/blog/-/blogs/mobilni-aplikace-opet-v-provozu"
+        },
+        {
+          "name": "E15 – 2026 m. gruodžio 30 d. pranešimas",
+          "url": "https://www.e15.cz/finexpert/servis/aplikace-balikovna-opet-funguje-po-kyberutoku-si-ji-ale-musite-aktualizovat-1438473"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-brunello-cucinelli-duomenu-nutekejimas",
       "published": "2026-12-31",
       "sourceDate": "2026-12-31",

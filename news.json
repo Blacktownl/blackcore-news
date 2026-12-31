@@ -2,6 +2,67 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-31-ubiquiti-unifi-os-kritines-spragos",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-30",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis / Lietuva",
+      "title": "Kritinės „Ubiquiti UniFi OS“ spragos: būtina atnaujinti tinklo ir vaizdo stebėjimo įrangą",
+      "summary": "Gruodžio 30 d. Kanados kibernetinio saugumo centras paskelbė perspėjimą dėl „UniFi OS“ pažeidžiamumų. Pataisos skirtos ir smulkiose įmonėse bei namuose naudojamiems tinklo įrenginiams.",
+      "body": [
+        "Kanados kibernetinio saugumo centras gruodžio 30 d. paskelbė biuletenį AV26-1309, kuriame rekomenduoja įdiegti „Ubiquiti“ saugumo pataisas. Problema aktuali ne tik maršrutizatorių savininkams: paveiktos ir tam tikros centralizuoto tinklo valdymo konsolės, vaizdo įrašymo bei duomenų saugojimo sistemos.",
+        "Gamintojo pateiktame CVE-2026-162355 įraše nurodytas 9,6 iš 10 kritiškumo balas. Spraga gali leisti ribotas teises turinčiam ir tinklą pasiekiančiam asmeniui gauti jautrios informacijos, kurią galima panaudoti neteisėtai keičiant išorinio katalogo paskyras. Kita spraga, CVE-2026-162357 (9,0 iš 10), tam tikromis sąlygomis gali pažeisti autentifikavimo apsaugą ir atverti neteisėtą prieigą prie įrenginio. Patikrintuose šaltiniuose nėra patvirtinimo, kad šios konkrečios spragos jau būtų išnaudojamos realiose atakose.",
+        "Pagal Kanados institucijos sąrašą „Cloud Gateway“, „Dream Machine“, „Dream Router“, „Cloud Key“, „Enterprise Firewall“ bei išvardytoms įrašymo ir saugojimo sistemoms reikia bent 6.1.13 versijos; „Express 7“ – bent 5.2.18, o savarankiškai diegiamam „UniFi OS Server“ – bent 6.0.27. Kiekvienam modeliui taikykite būtent jo oficialią palaikomą versiją; atskirų „UniFi“ programų versijos nėra operacinės sistemos atnaujinimo pakaitalas.",
+        "Smulkiojo verslo administratoriams verta nedelsiant sudaryti visų savo objektų įrangos sąrašą, patikrinti esamas operacinės sistemos versijas, išsaugoti konfigūracijos atsargines kopijas ir suplanuoti atnaujinimą. Kol tai atliekama, administravimo sąsajas rekomenduojama apriboti patikimais tinklais, neįjungiant papildomos viešos prieigos.",
+        "Po atnaujinimo patikrinkite faktinę įdiegtą versiją, ryšio veikimą, įrašymo sistemų būklę ir administratorių paskyras. Jeigu aptinkate nepažįstamų administratorių, nepaaiškinamų konfigūracijos pokyčių ar kitų incidento požymių, išsaugokite žurnalus ir kreipkitės į saugumo specialistą. Vien pataisos įdiegimas neįrodo, kad ankstesnio įsilaužimo nebuvo."
+      ],
+      "sources": [
+        {
+          "name": "Kanados kibernetinio saugumo centras – AV26-1309, 2026-12-30",
+          "url": "https://www.cyber.gc.ca/en/alerts-advisories/ubiquiti-security-advisory-av26-1309"
+        },
+        {
+          "name": "CVE – gamintojo pateiktas CVE-2026-162355 įrašas",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-162355"
+        },
+        {
+          "name": "CVE – gamintojo pateiktas CVE-2026-162357 įrašas",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-162357"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-vail-resorts-duomenu-nutekejimo-mastas",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-30",
+      "category": "Duomenų nutekėjimai",
+      "region": "JAV / tarptautinė",
+      "title": "„Vail Resorts“ duomenų incidentas: nustatyta apie 8,9 mln. unikalių el. pašto adresų",
+      "summary": "Gruodžio 30 d. duomenų nutekėjimų stebėsenos tarnyba „Have I Been Pwned“ papildė savo katalogą informacija apie „Vail Resorts“ incidentą. Nutekėję duomenys gali padidinti tikslinio sukčiavimo riziką buvusiems klientams ir darbuotojams.",
+      "body": [
+        "Slidinėjimo kurortų operatorius „Vail Resorts“ gruodį patvirtino neteisėtą prieigą prie dalies bendrovės kompiuterinių sistemų. Bendrovės atstovo teigimu, veikla buvo suvaldyta, apie ją informuota teisėsauga, o pagrindinės paslaugos ir kurortų darbas nenutrūko. Nauja informacija apie šio anksčiau įvykusio incidento mastą paskelbta gruodžio 30 d.",
+        "Gruodžio 30 d. „Have I Been Pwned“ savo kataloge nurodė apie 8,9 mln. skirtingų el. pašto adresų. Šis rodiklis nėra tapatus nukentėjusių žmonių skaičiui ir nėra pačios bendrovės patvirtintas galutinis incidento mastas. Vienas žmogus gali naudoti kelias pašto dėžutes.",
+        "Stebėsenos tarnybos duomenimis, atskiruose įrašuose aptikta kontaktų, gimimo datų, kelionių ir abonementų pirkimo informacijos, dalinių mokėjimo kortelių duomenų bei su darbuotojų pareigomis ir atlygiu susijusių duomenų. Ne visiems asmenims atskleistos tos pačios informacijos kategorijos; nėra pagrindo teigti, kad nutekėjo pilni kortelių numeriai ar visų klientų slaptažodžiai.",
+        "Pagrindinė praktinė rizika – apgaulinga komunikacija, kurios siuntėjas gali žinoti tikro užsakymo, abonemento ar darbo santykių detales. Tokia informacija gali suteikti melagingai žinutei patikimumo, nors pati žinutė neturi jokio ryšio su teisėta bendrove.",
+        "Jei anksčiau naudojotės „Vail Resorts“ paslaugomis, pranešimus apie rezervacijas, kompensacijas ir mokėjimus tikrinkite tiesiogiai prisijungę prie oficialios paskyros. Jei slaptažodį naudojote keliose paslaugose, pakeiskite jį į unikalų, įjunkite papildomą autentifikavimą, jei jis galimas, bei stebėkite neįprastas finansines operacijas.",
+        "Lietuvos įmonėms šis incidentas primena, kad paslaugų prieinamumas ir duomenų konfidencialumas yra du skirtingi saugumo klausimai. Net veikiančioje užsakymų sistemoje gali būti atskleista klientų informacija. Svarbu riboti prieigą prie istorinių klientų duomenų, tikrinti didelės apimties duomenų eksportus ir turėti darbuotojams aiškias taisykles, kaip nepriklausomai patvirtinti neįprastus mokėjimo prašymus."
+      ],
+      "sources": [
+        {
+          "name": "Have I Been Pwned – incidento įrašas, pridėtas 2026-12-30",
+          "url": "https://haveibeenpwned.com/Breach/Vail"
+        },
+        {
+          "name": "PlanetSKI – bendrovės incidento patvirtinimo apžvalga, 2026-12-28",
+          "url": "https://planetski.eu/2026/12/28/vail-resorts-is-latest-snowsport-company-to-confirm-hack/"
+        },
+        {
+          "name": "TMC Insight – duomenų apimties ir patvirtinimo ribų apžvalga, 2026-12-30",
+          "url": "https://insight.tmcnet.com/insight/vail-resorts-data-breach-exposes-8945406-emails-59d6ab"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-vajomingo-kibernetines-atakos-paslaugu-atkurimas",
       "published": "2026-12-31",
       "sourceDate": "2026-12-30",

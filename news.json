@@ -2,6 +2,64 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-31-vajomingo-kibernetines-atakos-paslaugu-atkurimas",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-30",
+      "category": "Įsilaužimai",
+      "region": "JAV",
+      "title": "Vajominge paskelbta nepaprastoji padėtis dėl kibernetinių atakų: pradėtas etapinis sistemų atkūrimas",
+      "summary": "Po gruodžio kibernetinių incidentų JAV Vajomingo valstija dalį elektroninių paslaugų išjungė saugumo sumetimais. Gruodžio 30 d. institucijos pranešė apie trijų patikrintų programų veikimo atkūrimą.",
+      "body": [
+        "Gruodžio 28 d. Vajomingo gubernatorius Markas Gordonas paskelbė nepaprastąją padėtį, kad valstija galėtų sutelkti papildomus išteklius reaguodama į kibernetinius incidentus. Viešai prieinamų valstijos serverių ir interneto programų saugumo incidentai gruodį sutrikdė kelių institucijų darbą.",
+        "Gruodžio 29 d. „BleepingComputer“, remdamasis valstijos pareigūnų spaudos konferencija, pranešė, kad per vieną iš incidentų buvo pavogta dalies valstybės darbuotojų ir gyventojų asmeninė informacija. Tikslus paveiktų asmenų skaičius šiuose šaltiniuose nepatvirtintas.",
+        "Gruodžio 30 d. valstijos technologijų tarnyba ETS paskelbė, kad po patikrų atkurtas trijų transporto bei pajamų administravimo programų veikimas. Tarnyba nurodė nenustačiusi šių konkrečių sistemų kompromitavimo. Kitų sistemų tyrimas bei atkūrimas tęsiamas kartu su federalinėmis institucijomis ir Nacionalinės gvardijos specialistais.",
+        "Incidentas parodo skirtumą tarp pažeistos ir atsargumo sumetimais išjungtos sistemos. Viešos paslaugos neprieinamumas savaime neįrodo duomenų vagystės. Vajominge paveiktos sistemos atkuriamos švarioje infrastruktūroje, o prieš grąžinant jas į darbą atliekamos saugumo patikros ir keičiami prisijungimo duomenys.",
+        "Lietuvos įmonėms verta turėti aktualų viešai pasiekiamų svetainių bei programų sąrašą, skubaus atnaujinimo planą ir dokumentuotą alternatyvų klientų aptarnavimo kanalą. Incidento metu išsaugokite tyrimui reikalingus žurnalus, apribokite pažeistų sistemų prieigą ir atkūrimą pradėkite tik įvertinę grėsmės pašalinimą.",
+        "Gyventojams, kuriuos gali paliesti duomenų nutekėjimas, rekomenduojama sekti oficialius pranešimus, stebėti neįprastą paskyrų aktyvumą ir saugotis apgaulingų laiškų, žadančių atkurti prieigą prie valstybinių paslaugų. Jei slaptažodis naudojamas keliose paskyrose, jį pakeiskite į unikalius slaptažodžius ir naudokite daugiafaktorį autentifikavimą."
+      ],
+      "sources": [
+        {
+          "name": "Vajomingo ETS – oficialūs incidento atnaujinimai, 2026-12-30",
+          "url": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"
+        },
+        {
+          "name": "BleepingComputer – spaudos konferencijos apžvalga, 2026-12-29",
+          "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-springer-nature-leidybos-sistemu-incidentas",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-27",
+      "category": "Įsilaužimai",
+      "region": "Vokietija / pasaulis",
+      "title": "„Springer Nature“ kibernetinis incidentas sutrikdė mokslinių publikacijų prieinamumą",
+      "summary": "Tarptautinė mokslinės leidybos bendrovė po gruodžio 24 d. aptikto saugumo incidento išjungė dalį svetainių ir leidybos sistemų. Oficialiai paskelbtas etapinio atkūrimo planas, tačiau visa incidento apimtis dar nėra aiški.",
+      "body": [
+        "Gruodžio 27 d. oficialiame pranešime investuotojams „Springer Nature“ patvirtino gruodžio 24 d. aptikusi kibernetinio saugumo incidento požymių. Siekdama apsaugoti duomenis bendrovė prevenciškai sustabdė kelių skaitmeninių platformų ir sistemų veikimą.",
+        "Gruodžio 28 d. „BleepingComputer“ pranešė, kad sutrikimai paveikė prieigą prie „Nature“, „Springer Nature Link“, „BioMed Central“ bei mokslinių straipsnių administravimo platformos SNAPP. Bendrovės klientų pagalbos puslapyje tą pačią dieną taip pat buvo perspėta, kad dalis funkcijų laikinai neveikia.",
+        "Oficialiame gruodžio 27 d. pareiškime leidėjas teigė neturintis įrodymų, kad nukentėjo mokslinių tyrimų įrašai. Ši informacija nėra absoliuti garantija, kad incidentas nepaveikė kitų duomenų. Viešai prieinami šaltiniai nepatvirtina konkretaus pirminės prieigos būdo ar išpirkos reikalavimo.",
+        "Bendrovė paskelbė planuojanti etapais atkurti prieigą po saugumo tyrimo, kuriame dalyvauja ir išoriniai specialistai. Tiksli visų paslaugų atkūrimo data nebuvo paskelbta nurodytuose pranešimuose.",
+        "Lietuvos universitetams, mokslininkams ir medicinos specialistams šis incidentas primena, kad svarbių žinių prieinamumas gali priklausyti nuo vieno išorinio tiekėjo. Dingus prieigai prie publikacijų, verta naudoti bibliotekų katalogus, teisėtas institucines saugyklas ir oficialiai prieinamas atvirojo mokslo publikacijų versijas.",
+        "Organizacijoms rekomenduojame iš anksto numatyti alternatyvius darbo procesus sutrikus kritinėms debesijos ir informacijos paslaugoms, reguliariai tikrinti duomenų atkūrimo galimybes, o apie paslaugos veikimą spręsti pagal oficialius tiekėjo pranešimus. Nesinaudokite nepatikimomis svetainėmis, kurios incidento metu siūlo prisijungti prie tariamų atsarginių platformų."
+      ],
+      "sources": [
+        {
+          "name": "Springer Nature – oficialus pranešimas investuotojams, 2026-12-27",
+          "url": "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592"
+        },
+        {
+          "name": "Springer Nature – klientų pagalba, atnaujinta 2026-12-28",
+          "url": "https://support.springernature.com/en/support/solutions/articles/6000206179-contact-customer-support"
+        },
+        {
+          "name": "BleepingComputer – sutrikimų apžvalga, 2026-12-28",
+          "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-ns-ubeeo-darbo-kandidatu-duomenu-incidentas",
       "published": "2026-12-31",
       "sourceDate": "2026-12-30",

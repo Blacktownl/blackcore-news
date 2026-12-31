@@ -2,6 +2,56 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-31-zoho-klientu-duomenu-nutekejimas",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-30",
+      "category": "Duomenų nutekėjimai",
+      "region": "Pasaulis",
+      "title": "„Zoho“ patvirtino klientų duomenų vagystę: kyla apgaulingų sąskaitų rizika",
+      "summary": "Gruodžio 30 d. „Zoho“ pranešė apie dviejų darbuotojų paskyrų kompromitavimą ir klientų įrašų kopijavimą. Bendrovės teigimu, klientų prisijungimo duomenys ir jos aplikacijose laikomi verslo duomenys nenukentėjo.",
+      "body": [
+        "Debesijos verslo programų tiekėja „Zoho“ gruodžio 30 d. paskelbė, kad du jos darbuotojai tapo socialinės inžinerijos aukomis. Pasinaudojus viena iš perimtų darbo paskyrų buvo nukopijuota informacija iš sistemos, kurioje bendrovė tvarko savo klientų įrašus. Neteisėta prieiga, pasak tiekėjos, jau nutraukta.",
+        "Tarp galimai atskleistų duomenų yra kontaktinė informacija, klientų įmonių rekvizitai, prenumeratų ir sutarčių informacija, atsiskaitymų bei bendravimo su pardavimo ar pagalbos specialistais įrašai. Bendrovė nenurodė, kiek klientų paveikta.",
+        "„Zoho“ pabrėžia, kad incidentas neapėmė klientų savo aplikacijose saugomų duomenų, autentifikavimo duomenų, mokėjimo kortelių ir banko sąskaitų numerių. Šiuo metu tai yra bendrovės paskelbta tyrimo informacija, o tyrimas dar tęsiamas.",
+        "Pagrindinė grėsmė smulkiajam verslui – tikslinga mokėjimų apgaulė. Tikro sąskaitos numerio ar prenumeratos atnaujinimo datos žinojimas savaime neįrodo, kad laišką siunčia teisėtas tiekėjas. Finansų darbuotojai turėtų nepatvirtinti netikėtų mokėjimo rekvizitų pakeitimų, kol jų nepatikrino nepriklausomu, anksčiau žinomu ryšio kanalu.",
+        "Apie incidentą verta informuoti buhalteriją ir „Zoho“ paskyrų administratorius. Į paslaugų paskyrą junkitės tiesiogiai per įprastą svetainę, o ne per netikėtame pranešime atsiųstą nuorodą. Neatskleiskite vienkartinių kodų ir netvirtinkite prisijungimų, kurių patys neinicijavote.",
+        "BlackCore rekomenduoja įmonėms taikyti dvigubą pakeistų mokėjimo rekvizitų patikrinimą ir apriboti darbuotojų teises masiškai eksportuoti klientų duomenis. Tai svarbu ne tik „Zoho“ klientams: panašūs kontrolės principai tinka ir kitoms klientų valdymo bei apskaitos sistemoms."
+      ],
+      "sources": [
+        {
+          "name": "Zoho – oficialus pranešimas, 2026-12-30",
+          "url": "https://blog.zoho.com/general/security-notice.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-ispanijos-dgt-kibernetines-atakos-tyrimas",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-30",
+      "category": "Įsilaužimai",
+      "region": "Ispanija, ES",
+      "title": "Ispanijos eismo tarnybos atakos tyrimas: pareigūnai aptiko galimo DI panaudojimo požymių",
+      "summary": "Ispanijos vidaus reikalų ministerija gruodžio 30 d. pranešė apie sulaikytą įtariamąjį tiriant eismo tarnybos DGT kibernetinį incidentą. Dėl sutrikimų apribotos transporto priemonių registracijos ir kitos elektroninės paslaugos.",
+      "body": [
+        "Apie Ispanijos generalinio eismo direktorato (DGT) kibernetinį incidentą viešai pranešta gruodžio 21 d. Gruodžio 30 d. šalies vidaus reikalų ministerija paskelbė naują tyrimo informaciją: policija sulaikė įtariamąjį, kurio galimas dalyvavimas incidente toliau tiriamas.",
+        "Saugumo priemonės apribojo DGT elektroninio portalo ir mobiliosios programėlės „miDGT“ funkcijas. Nukentėjo transporto priemonių registravimo, nuosavybės perleidimo ir kitos administracinės procedūros. Tarnybai teko pratęsti dalį administracinių terminų, kad paslaugų sutrikimai nesukeltų papildomų nepatogumų gyventojams ir verslui.",
+        "Tyrėjai nurodo aptikę požymių, kad galėjo būti pasitelkta dirbtinio intelekto priemonė, automatizuojanti dalį kibernetinės atakos veiksmų. Tai tyrimo išvada apie galimą technologijos panaudojimą, o ne galutinis įtariamojo kaltės įrodymas. Konkrečių pirminės prieigos spragų ar paveiktų duomenų apimties ministerija nepaskelbė.",
+        "Pasak ministerijos, svarbią reikšmę tyrimui turėjo tarnybos greitai pateikta techninė informacija ir bendradarbiavimas su nacionaliniu incidentų valdymo centru CCN-CERT. Gruodžio 30 d., kaip pranešė „Reuters“, dalis elektroninių paslaugų vis dar buvo ribojamos, kol tikrinamas jų saugumas.",
+        "Lietuvos organizacijoms šis incidentas primena, kad reikia pasiruošti ne vien duomenų vagystei, bet ir svarbiausių paslaugų neprieinamumui. Verta dokumentuoti kritines sistemas, turėti nepriklausomas atsargines kopijas, nuolat stebėti neįprastą aktyvumą ir iš anksto susitarti, kaip paslaugos bus teikiamos sutrikus įprastiems procesams.",
+        "BlackCore rekomenduoja incidento metu išsaugoti turimus įvykių žurnalus, užfiksuoti sutrikimus, saugiai izoliuoti paveiktas sistemas ir kreiptis į kompetentingus incidentų valdymo specialistus. Prieš atkuriant viešą prieigą svarbu patikrinti, kad incidento priežastis pašalinta, o ne vien techninė paslauga vėl veikia."
+      ],
+      "sources": [
+        {
+          "name": "Ispanijos vidaus reikalų ministerija – oficialus pranešimas, 2026-12-30",
+          "url": "https://www.interior.gob.es/opencms/en/detail-pages/article/La-Guardia-Civil-detiene-en-Barcelona-al-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-DGT/"
+        },
+        {
+          "name": "Reuters – tyrimo ir paslaugų apribojimų apžvalga, 2026-12-30",
+          "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-rodo-salos-teismu-kibernetinis-incidentas",
       "published": "2026-12-31",
       "sourceDate": "2026-12-30",

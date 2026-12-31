@@ -2,6 +2,71 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-31-nu-html-checker-cve-2026-161211",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-29",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis / Lietuva",
+      "title": "Aktyviai išnaudojama „Nu HTML Checker“ spraga kelia pavojų svetainių tikrinimo serveriams",
+      "summary": "Gruodžio 29 d. CISA įtraukė CVE-2026-161211 į patvirtintų išnaudojamų pažeidžiamumų katalogą. Internetu pasiekiamų HTML tikrinimo paslaugų administratoriai turėtų skubiai atnaujinti programinę įrangą ir patikrinti galimo įsilaužimo požymius.",
+      "body": [
+        "„Nu HTML Checker“ (vnu) naudojamas HTML, CSS ir SVG dokumentų atitikčiai standartams vertinti. Kritinis pažeidžiamumas CVE-2026-161211 kelia riziką organizacijoms, kurios šį įrankį yra įdiegusios kaip tinklo paslaugą. Projekto kūrėjai apie spragą paskelbė gruodžio 22 d., o CISA gruodžio 29 d. patvirtino jos išnaudojimą realiose atakose.",
+        "Projekto saugumo biuletenyje spraga įvertinta 9,8 balo iš 10 pagal CVSS 3.1. Problemos esmė – nepakankamai apribotas iš nepatikimų šaltinių gaunamų tikrinimo schemų apdorojimas. Tam tikrose serverio konfigūracijose užpuolikas gali vykdyti komandas be prisijungimo, pasinaudodamas tos paskyros, kurios vardu paleista paslauga, teisėmis.",
+        "Rizika priklauso nuo diegimo būdo. Paveiktos iki 26.12.22 versijos, įskaitant atitinkamus žiniatinklio paslaugos ir konteinerio variantus. Įprastas vietinis komandų eilutės įrankio naudojimas, kai tikrinimo schemas parenka patikimas operatorius, savaime nėra paveiktas. Kai kuriuose bibliotekos diegimuose pavojus apsiriboja neleistinu vietinių failų nuskaitymu.",
+        "Tai aktualu svetainių kūrėjams, automatizuotų kokybės patikrų sistemų administratoriams ir paslaugų teikėjams. Jei tikrinimo serveriui suteikta prieiga prie konfigūracijos failų, prisijungimo duomenų ar vidinių sistemų, jo kompromitavimo pasekmės gali būti platesnės nei pačios tikrinimo paslaugos sutrikimas. Tai galimas scenarijus, o ne patvirtintas konkrečios Lietuvos įmonės incidentas.",
+        "Kūrėjai išleido pataisytą 26.12.22 versiją. Administratoriams rekomenduojama patikrinti faktiškai veikiančią versiją, įskaitant konteinerius ir automatizavimo infrastruktūrą, bei atnaujinti pagal oficialų projekto biuletenį. Kol atnaujinimas neįdiegtas, saugiausia apriboti nepatikimų naudotojų prieigą prie tikrinimo paslaugos.",
+        "Jeigu pažeidžiama paslauga anksčiau buvo viešai pasiekiama, vien atnaujinimo neužtenka. Išsaugokite ir patikrinkite paslaugos bei serverio žurnalus, įvertinkite netikėtus procesus ir ryšius, o galimai pasiekiamus prisijungimo duomenis pakeiskite iš patikimos aplinkos. CISA katalogas nepatvirtina šios spragos naudojimo išpirkos reikalaujančiose kampanijose. BlackCore rekomenduoja prioritetą skirti viešoms sistemoms ir apriboti pagalbinių įrankių prieigą prie vidinių tinklų."
+      ],
+      "sources": [
+        {
+          "name": "Nu HTML Checker – oficialus kūrėjų biuletenis, 2026-12-22",
+          "url": "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr"
+        },
+        {
+          "name": "CISA – KEV katalogas, CVE-2026-161211 pridėta 2026-12-29",
+          "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+        },
+        {
+          "name": "Nu HTML Checker – pataisyta 26.12.22 versija",
+          "url": "https://github.com/validator/validator/releases/tag/26.12.22"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-praktinis-mokymas-e-parduotuves-atsarginiu-kopiju-atkurimas",
+      "published": "2026-12-31",
+      "sourceDate": "2025-04-30",
+      "category": "BlackCore analizė",
+      "region": "Lietuva / pasaulis",
+      "title": "Praktinis mokymas: kaip patikrinti, ar po kibernetinės atakos tikrai atkurtumėte savo e. parduotuvę",
+      "summary": "Žalia atsarginių kopijų sistemos būsena dar neįrodo, kad po incidento galėsite atkurti pardavimus. BlackCore pateikia saugų atkūrimo bandymo planą Lietuvos smulkiajam verslui, paremtą NKSC ir tarptautinėmis kibernetinio saugumo rekomendacijomis.",
+      "body": [
+        "Įsivaizduokite įmonę, kuri kiekvieną naktį automatiškai kopijuoja svetainės failus, tačiau niekada nėra bandžiusi jų atkurti. Po incidento paaiškėja, kad duomenų bazės kopija neįtraukta, o programinės įrangos licencijoms reikalingų duomenų nebėra. Net jei didžioji dalis failų išliko, parduotuvė negali priimti užsakymų. Tai viena svarbiausių atsarginių kopijų valdymo problemų: kopijavimo operacijos sėkmė ir veiklos atkūrimo sėkmė yra du skirtingi dalykai. Šis mokymas nėra pranešimas apie naują incidentą; tai prevencinis planas savininkams ir jų administratoriams.",
+        "Kodėl problema aktuali? NKSC interneto svetainių saugumo rekomendacijose pabrėžia tiek saugų duomenų ir konfigūracijos kopijų laikymą, tiek periodinį jų atkūrimo patikrinimą. CISA, FTB ir MS-ISAC bendrame 2025 m. balandžio 30 d. atnaujintame perspėjime dėl „Rhysida“ išpirkos reikalaujančios programos rekomenduoja saugoti atskirtas kopijas, jas šifruoti ir reguliariai tikrinti atkūrimą. Tai svarbu ne tik dėl šifravimo atakų. Duomenis gali sunaikinti klaidingas atnaujinimas, įrangos gedimas arba netinkamas administratoriaus veiksmas.",
+        "1. Susidarykite atkūrimui būtinų duomenų sąrašą. E. parduotuvei tai ne vien svetainės katalogas: reikalinga duomenų bazė su užsakymų ir prekių informacija, medijos failai, programinės įrangos konfigūracijos, naudojamų papildinių sąrašas ir prieigos atkūrimo tvarka. Jeigu sąskaitos saugomos atskiroje buhalterinėje sistemoje, įtraukite ir jos atkūrimo atsakomybę. Atskirai užrašykite, kas valdo domeną, hostingą, mokėjimų integraciją ir atsarginių kopijų paskyrą. Prisijungimo paslapčių neįrašykite į nešifruotą dokumentą.",
+        "2. Atskirkite pagrindinę sistemą nuo kopijų. BlackCore siūlo laikytis trijų duomenų egzempliorių principo: pagrindinis egzempliorius, atskira atsarginė kopija ir dar viena kopija, kuri nepriklauso nuo tos pačios administratoriaus paskyros ar įrenginio. Bent viena kopija turėtų būti neprisijungusi prie įprastos sistemos arba apsaugota nuo pakeitimo ir ištrynimo. Patikrinkite, ar praradę hostingo paskyrą neprarastumėte ir visų atsarginių kopijų. Šifravimo raktus ir atkūrimo kodus saugokite atskirai, kad galėtumėte jais pasinaudoti nelaimės atveju.",
+        "3. Atkurkite kopiją atskiroje bandomojoje aplinkoje, ne veikiančioje parduotuvėje. Susitarkite su hostingo teikėju arba administratoriumi dėl izoliuotos testavimo vietos, neprieinamos viešiems lankytojams. Išjungę realių mokėjimų, klientų laiškų, pristatymo ir kitų išorinių integracijų siuntimą, atkurkite duomenų bazę bei programos failus. Įsitikinkite, kad testavimo kopija nepateko į paieškos sistemų indeksą ir kad prie jos gali prisijungti tik įgalioti darbuotojai. Jei naudojami tikri klientų duomenys, užtikrinkite jų apsaugą ir po bandymo saugiai pašalinkite testinę kopiją.",
+        "4. Patikrinkite ne tik tai, ar atsidaro pagrindinis puslapis. Peržiūrėkite kelias prekes su nuotraukomis, palyginkite paskutinius užsakymus, patikrinkite administravimo sąsają ir atlikite bandomąjį užsakymą be tikro apmokėjimo. Užrašykite klaidas, trūkstamus failus, duomenų nuoseklumo problemas ir faktinę atkūrimo trukmę. Iš anksto nuspręskite, kiek naujų užsakymų galite sau leisti prarasti ir kiek laiko verslas gali neveikti. Šie du rodikliai padeda nustatyti, kaip dažnai daryti kopijas ir kokio pajėgumo atkūrimo aplinka reikalinga.",
+        "Hipotetinis pavyzdys. Nedidelė Lietuvos elektronikos parduotuvė pasirinkusi kopijas kas 24 valandas teoriškai gali prarasti beveik paros užsakymus, jei incidentas įvyktų prieš pat kitą kopijavimą ir paskutinė kopija būtų tinkama. Bandomasis atkūrimas trunka keturias valandas, tačiau paaiškėja, kad trūksta medijos failų. Parduotuvės vadovas nusprendžia dažniau kopijuoti būtent užsakymų duomenis, papildyti failų kopijavimo apimtį ir pakartoti bandymą. Tai išgalvotas mokomasis scenarijus, o ne statistika ar tikras incidentas.",
+        "5. Įtraukite incidento aplinkybes į atkūrimo planą. Esant įsilaužimo požymiams, negrąžinkite galimai užkrėstų failų į gamybinę sistemą aklai. Pirmiausia sustabdykite neteisėtą prieigą, išsaugokite reikalingus tyrimo duomenis, nustatykite patikimą atkūrimo tašką ir atkurkite sistemą švarioje, atnaujintoje aplinkoje. Iš patikimo įrenginio pakeiskite galimai paveiktus prieigos duomenis. Atsarginės kopijos leidžia grįžti prie veiklos, bet savaime nepašalina neteisėtai nukopijuotų klientų duomenų rizikos.",
+        "Kontrolinis sąrašas šiai savaitei: patvirtinkite, kurios sistemos kopijuojamos; patikrinkite paskutinės sėkmingos kopijos laiką; patikrinkite atskirtos kopijos prieinamumą; atkurkite vieną kopiją izoliuotoje vietoje; atlikite bandomąjį užsakymą; užrašykite rezultatą ir atsakingą asmenį; suplanuokite pakartotinį bandymą po reikšmingų pakeitimų. BlackCore išvada: jeigu dar neturite patvirtinto sėkmingo atkūrimo bandymo, nelaikykite atsarginių kopijų veiklos tęstinumo garantija. Jei neturite saugios testavimo aplinkos arba įtariate įsilaužimą, kreipkitės per BlackCore pagalbos formą dėl tolesnių gynybinių veiksmų."
+      ],
+      "sources": [
+        {
+          "name": "CISA, FTB ir MS-ISAC – AA23-319A, atnaujinta 2025-04-30",
+          "url": "https://www.cisa.gov/sites/default/files/2025-04/aa23-319a-stopransomware-rhysida-ransomware_2.pdf"
+        },
+        {
+          "name": "NKSC – interneto svetainių saugumo rekomendacijos",
+          "url": "https://www.nksc.lt/rekomendacijos/interneto_svetainiu_apsauga.html"
+        },
+        {
+          "name": "NKSC – kibernetinio saugumo vadovas verslui (2020)",
+          "url": "https://www.nksc.lt/doc/Kibernetinio_saugumo_vadovas_verslui_2020.pdf"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-ubiquiti-unifi-os-kritines-spragos",
       "published": "2026-12-31",
       "sourceDate": "2026-12-30",

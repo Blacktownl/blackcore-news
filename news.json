@@ -2,6 +2,62 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-31-rfef-fenix-futbolo-licenciju-incidentas",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-30",
+      "category": "Įsilaužimai",
+      "region": "Ispanija / ES",
+      "title": "Ispanijos futbolo federacija patvirtino kibernetinę ataką prieš licencijų sistemą",
+      "summary": "Gruodžio 30 d. Ispanijos futbolo federacija pranešė apie incidentą, paveikusį licencijų valdymo platformą „Fénix“. Federacija pradėjo skaitmeninį tyrimą ir įspėja apie galimus laikinus paslaugų apribojimus.",
+      "body": [
+        "Ispanijos karališkoji futbolo federacija (RFEF) 2026 m. gruodžio 30 d. oficialiai paskelbė, kad apie kibernetinę ataką informavo Ispanijos duomenų apsaugos agentūrą ir kitas kompetentingas institucijas.",
+        "Incidentas paveikė „Fénix“ – platformą, skirtą futbolo licencijoms ir su federacija susijusioms registracijoms administruoti. Federacija numato, kad artimiausiomis dienomis sistemos funkcijos gali būti apribotos, o paslaugos atkuriamos palaipsniui.",
+        "RFEF pavedė atlikti skaitmeninį ekspertinį tyrimą ir imasi papildomų techninių bei organizacinių apsaugos priemonių. Pirminiame oficialiame pranešime nenurodyta nei atakos techninė priežastis, nei galimai paveiktų asmenų skaičius. Pranešimas duomenų apsaugos institucijai savaime nepatvirtina duomenų vagystės.",
+        "Lietuvos sporto klubams, federacijoms ir asociacijoms šis įvykis primena, kad narių registravimo bei licencijų sistemos yra ne mažiau svarbios nei viešos interneto svetainės. Jų sutrikimas gali sustabdyti administracinius procesus net tada, kai viešasis puslapis veikia normaliai.",
+        "Organizacijų administratoriams rekomenduojame įjungti daugiafaktorį autentifikavimą privilegijuotoms paskyroms, reguliariai peržiūrėti prieigos teises, saugoti atskiras atsargines kopijas ir išbandyti duomenų atkūrimą. Iš anksto numatykite alternatyvią registravimo tvarką, kuri veiktų sutrikus pagrindinei sistemai.",
+        "Sporto bendruomenių nariai informaciją apie paslaugų atkūrimą turėtų tikrinti oficialiuose organizacijos kanaluose. Incidento metu gavę netikėtą prašymą dar kartą pateikti prisijungimo ar asmens duomenis, pirmiausia susisiekite su organizacija savarankiškai, naudodamiesi jums jau žinomais kontaktais."
+      ],
+      "sources": [
+        {
+          "name": "RFEF – oficialus pranešimas, 2026-12-30",
+          "url": "https://rfef.es/es/noticias/la-rfef-pone-en-conocimiento-de-la-agencia-de-proteccion-de-datos-un-incidente-de"
+        },
+        {
+          "name": "Reuters – incidento apžvalga, 2026-12-30",
+          "url": "https://www.reuters.com/legal/litigation/spains-football-federation-says-it-suffered-cyberattack-2026-12-30/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-maybank-autentifikavimo-atakos-anatomija",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-30",
+      "category": "BlackCore analizė",
+      "region": "Singapūras / Pasaulis",
+      "title": "Atakos anatomija: kodėl „Maybank Singapore“ autentifikavimo apsauga nesustabdė neteisėtų pavedimų",
+      "summary": "Singapūro institucijos gruodžio 30 d. paaiškino, kad dvi internetinės bankininkystės autentifikavimo silpnybės leido atlikti neteisėtus pavedimus. Incidentas parodo, kodėl vien daugiafaktorės autentifikacijos įdiegimo nepakanka.",
+      "body": [
+        "Kas nutiko? 2026 m. gruodžio 24 d. „Maybank Singapore“ aptiko neįprastą veiklą klientų sąskaitose. Banko gruodžio 27 d. pateiktais duomenimis, incidentas paveikė apie 1 160 klientų, iš kurių 138 patyrė neteisėtus pavedimus, kurių bendra suma siekė 227 000 Singapūro dolerių. Gruodžio 30 d. Singapūro pinigų institucija (MAS) ir Kibernetinio saugumo agentūra (CSA) paskelbė tyrimo išvadas, jas perdavė Reuters ir CNA. Tai konkretus pavyzdys, kai finansinį incidentą lemia ne vien klientų elgesys, bet ir pačios paslaugos apsaugos trūkumai.",
+        "Ką nustatė tyrėjai? Institucijos nustatė banko internetinės bankininkystės autentifikavimo proceso silpnybes. Vienas trūkumas leido inicijuoti operacijas, kita apsaugos spraga neleido patikimai užtikrinti antrojo autentifikavimo veiksnio. Viešoje institucijų informacijoje nėra konkretaus CVE identifikatoriaus, išsamaus techninio pažeidžiamumo aprašymo ar patvirtintos pirminės prieigos metodo. Todėl negalima teigti, kad klientai patys atskleidė slaptažodžius, kad buvo nulaužtas telefonas arba kad konkrečios atakos priemonės buvo panaudotos.",
+        "Saugumo principas. Autentifikavimas nustato, kas naudojasi sistema, o autorizavimas nustato, kokią konkrečią operaciją tam naudotojui leidžiama atlikti. Finansinėms operacijoms šie procesai turi veikti kartu. Jeigu papildomas tapatybės patvirtinimas nepatikimai susiejamas su konkrečiu pavedimu, vien jo buvimas sistemoje nesuteikia pakankamos apsaugos. Konceptuali saugaus pavedimo schema: patikrinta tapatybė → patikrintos operacijos teisės → patvirtinti gavėjas ir suma → banko serverio patikra → įvykdyta ir užregistruota operacija. Tai gynybinis modelis, o ne banko techninės architektūros ar įsilaužimo būdo atkūrimas.",
+        "Kaip suvaldytas incidentas? Bankas apribojo internetinės bankininkystės prieigą, pašalino nustatytas silpnybes ir kartu su kibernetinio saugumo specialistais papildomai tikrino sistemas prieš atnaujindamas paslaugas. Institucijų teigimu, bankas kompensavo nukentėjusių klientų nuostolius, o jų prisijungimo duomenų atkūrimas buvo organizuotas banko padaliniuose. Kiti didieji Singapūro bankai atliko patikras; institucijos nurodė, kad analogiškų pažeidžiamumų tose patikrintose internetinės ir mobiliosios bankininkystės sistemose nenustatyta. Tai nėra garantija, kad visos finansinės sistemos apsaugotos nuo kitų atakų.",
+        "Pamoka smulkiajam verslui. Panašus saugumo principas svarbus elektroninėms parduotuvėms, apskaitos sistemoms ir klientų portalams. Hipotetinis pavyzdys: įmonės darbuotojas jungiasi prie užsakymų administravimo sistemos su daugiafaktorės autentifikacijos apsauga. Tačiau ypatingai jautri operacija – grąžinimo sąskaitos numerio pakeitimas – turėtų turėti atskirą serverio teisių patikrą ir papildomą patvirtinimą. Jei tokios kontrolės nėra, stiprus prisijungimo mechanizmas vienas pats negali užtikrinti operacijos teisėtumo. Tai iliustracija, o ne teiginys apie konkretų „Maybank“ sistemos įgyvendinimą.",
+        "Ką patikrinti savo organizacijoje? Sudarykite jautrių veiksmų sąrašą: mokėjimai, pinigų grąžinimai, gavėjų keitimas, administratorių paskyrų kūrimas ir duomenų eksportas. Patikrinkite, ar serveris savarankiškai tikrina kiekvieno veiksmo leidimus, ar didelės vertės pakeitimams taikomas papildomas patvirtinimas ir ar yra registruojami sėkmingi bei atmesti veiksmai. Testavimą atlikite tik savo sistemose arba turėdami aiškų savininko leidimą, naudodami testines paskyras ir nedarydami realių finansinių operacijų. Įvertinkite, ar žurnalai prieinami incidento metu ir laikomi atskirai nuo tikrinamos aplikacijos.",
+        "Ką daryti gyventojams? Įjunkite banko pranešimus apie operacijas, reguliariai tikrinkite išrašus, nustatykite poreikius atitinkančius pavedimų limitus ir pastebėję nepažįstamą operaciją nedelsdami kreipkitės į banką oficialiais kontaktais. Niekam neatskleiskite autentifikavimo kodų ar PIN ir netvirtinkite veiksmų, kurių patys neinicijavote. Nors šios priemonės nepataiso banko programinės įrangos klaidų, jos gali padėti greičiau pastebėti incidentą ir sumažinti jo pasekmes. Paslaugų sutrikimui taip pat naudinga turėti alternatyvų atsiskaitymo būdą.",
+        "BlackCore kontrolinis sąrašas ir išvada. Ar įjungtas MFA privilegijuotoms paskyroms? Ar serveris tikrina atskirų operacijų teises? Ar jautrūs pakeitimai patvirtinami nepriklausomai? Ar neįprasti veiksmai sukelia perspėjimą? Ar incidento metu galima atšaukti sesijas, išsaugoti įrodymus ir saugiai atkurti paslaugą? Atsakymus dokumentuokite ir patikrinkite testinėje aplinkoje po reikšmingų sistemos pakeitimų. Jei trūksta galimybių savarankiškai įvertinti šias kontrolės priemones, galite kreiptis per BlackCore pagalbos formą. Esminė išvada: daugiafaktoris autentifikavimas išlieka svarbi gynybos priemonė, tačiau jo veiksmingumą lemia visos sistemos kontrolės kokybė, o ne vien matoma papildomo kodo įvedimo funkcija."
+      ],
+      "sources": [
+        {
+          "name": "Reuters – MAS ir CSA bendro pareiškimo apžvalga, 2026-12-30",
+          "url": "https://www.reuters.com/legal/government/maybank-singapore-cyberattack-caused-by-authentication-flaws-central-bank-says-2026-12-30/"
+        },
+        {
+          "name": "CNA – institucijų išvados ir incidento suvaldymas, 2026-12-30",
+          "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-nsa-postkvantine-kriptografija",
       "published": "2026-12-31",
       "sourceDate": "2026-12-30",

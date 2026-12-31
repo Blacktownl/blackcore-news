@@ -2,6 +2,66 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-31-csg-mokejimu-paslaugu-atkurimas",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-30",
+      "category": "Įsilaužimai",
+      "region": "JAV / tarptautinės paslaugos",
+      "title": "Po kibernetinio incidento CSG vis dar atkuria sąskaitų ir mokėjimų paslaugas",
+      "summary": "Gruodžio 30 d. technologijų tiekėjas CSG patvirtino, kad po kibernetinio incidento klientų aptarnavimo sistemų atkūrimas tebevyksta. Sutrikimas atskleidžia riziką įmonėms, kurių mokėjimų infrastruktūra priklauso nuo vieno išorinio tiekėjo.",
+      "body": [
+        "Gruodžio 30 d. vakare JAV laiku paskelbtame CSG būklės atnaujinime bendrovė nurodė, kad dalis klientų jau atgavo prieigą prie paslaugų. Atkūrimo trukmė priklauso nuo konkrečios platformos ir kliento, o incidentas paveikė ne visus CSG klientus. Atkuriant sistemas pasitelkiami išoriniai kibernetinio saugumo specialistai.",
+        "Leidinio „The Desk“ duomenimis, tarp sutrikusių funkcijų buvo su telekomunikacijų bendrovių sąskaitomis susiję mokėjimai ir galimybė keisti mokėjimo informaciją. Incidentas pirmiausia susijęs su IT paslaugų tiekėju, o ne su patvirtintais įsilaužimais į kiekvieno jo kliento sistemas.",
+        "Viešas CSG pranešimas neatskleidžia tikslaus incidento techninio mechanizmo, visų nukentėjusių organizacijų sąrašo ar galimo duomenų nutekėjimo masto. Todėl negalima teigti, kad vartotojų kortelių duomenys buvo pavogti. Žiniasklaidos teiginius apie dirbtinio intelekto vaidmenį taip pat reikėtų vertinti atsargiai, kol nepaskelbti techniniai tyrimo rezultatai.",
+        "Lietuvos įmonėms šis atvejis primena, kad saugus nuosavas tinklas neužtikrina nepertraukiamo verslo veikimo. Įvertinkite mokėjimų ir sąskaitų išrašymo tiekėjų priklausomybes, iš anksto sutarkite dėl oficialaus incidentų informavimo kanalo bei alternatyvaus atsiskaitymo proceso ir periodiškai jį išbandykite.",
+        "Jeigu mokėjimas už paslaugą nepavyksta, prieš jį kartodami patikrinkite banko sąskaitos operacijas ir paslaugos teikėjo oficialų pranešimą. Nesinaudokite nepažįstamais mokėjimo puslapiais, atsiųstais SMS ar el. paštu, net jei žinutėje teisingai nurodyta, kad vyksta paslaugos sutrikimas."
+      ],
+      "sources": [
+        {
+          "name": "CSG – oficialus paslaugų būklės atnaujinimas",
+          "url": "https://www.csgi.com/csg-service-update"
+        },
+        {
+          "name": "The Desk",
+          "url": "https://thedesk.net/2026/12/csg-systems-ai-cyberattack-comcast-dish/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-caravancrawler-di-agentu-atakos-anatomija",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-28",
+      "category": "BlackCore analizė",
+      "region": "Uzbekistanas / pasaulis",
+      "title": "Atakos anatomija: „CaravanCrawler“ tyrimas atskleidžia automatizuotų DI atakų greitį ir senų spragų riziką",
+      "summary": "Gruodžio 28 d. „Group-IB“ paskelbė tyrimą apie spalį Uzbekistane fiksuotą automatizuotą kibernetinę kampaniją. Atvejis rodo, kodėl viešai prieinamų sistemų inventorizacija ir žinomų spragų šalinimas tampa dar svarbesni.",
+      "body": [
+        "Kas nutiko? 2026 m. spalio 12–13 d. Uzbekistane veikė automatizuota kibernetinė kampanija, kurią grėsmių tyrėjai pavadino „CaravanCrawler“. Gruodžio 28 d. paskelbta „Group-IB“ analizė paremta vykdytojo serveryje rastais veiklos įrašais. Per maždaug 16 valandų agentų žurnaluose pažymėti 9 378 tinklo mazgai ir prieiga prie 37 sistemų, iš kurių viena buvo apsauginė imitacinė sistema, skirta įsibrovimams stebėti. Tai nėra nepriklausomai patvirtintas 37 nukentėjusių organizacijų skaičius: tyrėjai analizavo pačių agentų užfiksuotus rezultatus.",
+        "Techninė esmė. Pirminiam patekimui buvo naudojamos anksčiau paviešintos programinės įrangos spragos, nesaugios numatytosios paskyros ir nepakankamai apsaugotos paslaugos. Tyrime minimos pašto, tinklo apsaugos bei programinės įrangos kūrimo sistemos, tarp jų „Microsoft Exchange“, „Check Point“, „Jenkins“, „Zimbra“ ir „GitLab“. Šio atvejo išskirtinumas nėra naujas pažeidžiamumas. Svarbu tai, kad automatizacija leido greitai vertinti daug skirtingų sistemų, įskaitant seniai žinomus, bet nepašalintus saugumo trūkumus.",
+        "Konceptuali schema gynybai: viešai prieinama paslauga → automatizuotas saugumo trūkumų aptikimas → nepakankamai apsaugotos sistemos pažeidimas → galimas poveikis duomenų konfidencialumui. Gynybos kontrolės taškai: išorinių paslaugų apskaita, prieigos apribojimas, skubus pažeidžiamumų šalinimas ir neįprasto aktyvumo aptikimas. Tai apibendrinta rizikos schema, o ne detalus atakos vykdymo aprašymas ar patvirtinimas, kad visi etapai sėkmingai įvyko kiekvienoje sistemoje.",
+        "Įdomus tyrėjų atradimas – automatizuotos priemonės ne visais atvejais vykdė neteisėtus operatoriaus nurodymus. Vis dėlto tam tikrų veiksmų atsisakymas nesustabdė visos kampanijos. BlackCore vertinimu, įmonės negali pagrįsti savo saugumo vien tik prielaida, kad išorinių DI sistemų apsauginės funkcijos užkirs kelią piktnaudžiavimui. Patikimą apsaugą turi užtikrinti pačios organizacijos prieigos kontrolė ir techniniai saugumo sluoksniai.",
+        "Pasekmių ribos. „Group-IB“ atskleidė veiklą išanalizavusi neuždarą vykdytojo serveryje esančią informaciją, tačiau viešas tyrimas nenustato visų nukentėjusių organizacijų ar jų finansinių nuostolių. Gruodžio 30 d. „The Record“ taip pat pranešė, kad iki publikacijos Uzbekistano kibernetinio saugumo institucijų komentaras nebuvo gautas. Nežinoma, kaip kiekviena galimai paveikta organizacija suvaldė incidentą. Todėl ši analizė negali būti laikoma oficialia visų nukentėjusių sistemų incidentų ataskaita.",
+        "Kodėl tai aktualu Lietuvos smulkiajam verslui? Nedidelė įmonė gali turėti ne tik pagrindinę svetainę, bet ir seną bandomąją svetainės kopiją, nuotolinio administravimo sistemą, tinklo įrangą bei išorines integracijas. Kiekviena papildoma paslauga gali būti atskiras rizikos šaltinis. Net jei pagrindinė elektroninė parduotuvė atnaujinama reguliariai, apleistas pagalbinis serveris gali likti nepastebėtas. Už saugumą atsakingas asmuo turi žinoti ne tik įmonės įrenginius, bet ir prie interneto prijungtas paslaugas.",
+        "Hipotetinis pavyzdys. Įmonė prieš dvejus metus užbaigė svetainės atnaujinimo projektą, tačiau seną testavimo serverį paliko veikiantį. Naujajame puslapyje įdiegti atnaujinimai ir kelių faktorių autentifikacija, o senoji sistema nebepatenka į reguliarios priežiūros sąrašą. BlackCore rekomendacija tokioje situacijoje: nustatyti, ar testavimo serveris dar reikalingas, nereikalingą paslaugą išjungti, o būtiną – atnaujinti ir apriboti prieigą. Tai iliustracinė situacija, nesusijusi su konkrečia tyrime minima auka.",
+        "Praktinis kontrolinis sąrašas savų arba teisėtai administruojamų sistemų patikrai: 1) sudarykite viešų domenų, serverių ir nuotolinio administravimo paslaugų sąrašą; 2) patikrinkite naudojamų versijų palaikymą ir oficialius gamintojų saugumo pranešimus; 3) uždarykite nereikalingas viešas sąsajas ir apribokite administravimo prieigą; 4) pašalinkite numatytąsias paskyras, naudokite unikalius slaptažodžius ir MFA; 5) įjunkite prisijungimų bei sistemų įvykių registravimą ir paskirkite žmogų, atsakingą už įspėjimų peržiūrą; 6) įtardami neteisėtą prieigą, išsaugokite žurnalus, izoliuokite paveiktą sistemą ir koordinuokite atkūrimą su specialistais. NKSC svetainių saugumo rekomendacijos padeda pasirinkti papildomas priemones.",
+        "BlackCore išvada. DI automatizacija gali sumažinti laiką, per kurį neprižiūrima paslauga tampa saugumo incidento šaltiniu. Svarbiausias pirmasis žingsnis – patikrinti, ką įmonė iš tiesų turi viešai prieinamą, ir paskirti kiekvienos sistemos priežiūros atsakingą asmenį. To nereikėtų atidėti iki kito metinio audito. Jeigu nežinote, kurios jūsų paslaugos lieka neapsaugotos ar kaip reaguoti į pastebėtus incidento požymius, pasinaudokite BlackCore pagalbos forma."
+      ],
+      "sources": [
+        {
+          "name": "Group-IB – originalus „CaravanCrawler“ tyrimas",
+          "url": "https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/"
+        },
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan"
+        },
+        {
+          "name": "NKSC – interneto svetainių saugumo rekomendacijos",
+          "url": "https://www.nksc.lt/rekomendacijos/interneto_svetainiu_apsauga.html"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-nu-html-checker-cve-2026-161211",
       "published": "2026-12-31",
       "sourceDate": "2026-12-29",

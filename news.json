@@ -2,6 +2,63 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-31-prancuzijos-france-titres-ants-duomenu-incidentas",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-31",
+      "category": "Duomenų nutekėjimai",
+      "region": "Prancūzija, ES",
+      "title": "Prancūzijos dokumentų agentūra „France Titres“ sustabdė elektronines paslaugas dėl duomenų incidento",
+      "summary": "Prancūzijos vidaus reikalų ministerija patvirtino saugumo incidentą nacionalinėje dokumentų agentūroje ANTS. Galimai paveiktų asmens duomenų apimtis dar tikslinama, o gyventojai raginami saugotis apgaulingų pranešimų.",
+      "body": [
+        "2026 m. gruodžio 30 d. nacionalinė saugių dokumentų agentūra „France Titres“ (ANTS) sužinojo apie saugumo incidentą. Kitą dieną Vidaus reikalų ministerija paskelbė, kad nustatytas duomenų saugumo pažeidimas ir tikrinama, ar buvo pažeisti elektroninių paslaugų naudotojų asmens duomenys.",
+        "Kol specialistai aiškinasi incidento priežastis ir diegia apsaugos priemones, agentūros interneto svetainėje teikiamos paslaugos laikinai sustabdytos. ANTS administruoja su asmens dokumentais, pasais, vairuotojo pažymėjimais ir transporto priemonių registravimu susijusias paslaugas. Tai nereiškia, kad patvirtintas visų šių duomenų nutekėjimas.",
+        "Apie incidentą informuota Prancūzijos kibernetinio saugumo agentūra ANSSI. Ministerija nurodė, kad patvirtinus asmens duomenų kompromitavimą bus informuota duomenų apsaugos institucija CNIL ir susiję naudotojai. Tikslus nukentėjusių asmenų skaičius bei pirminė prieigos prie sistemos priežastis oficialiai dar nepaskelbti.",
+        "Dėl incidento gali padaugėti sukčiavimo bandymų, kai apsimetama dokumentus išduodančia institucija. Gavus netikėtą prašymą sumokėti mokestį, pateikti dokumento kopiją arba patvirtinti tapatybę, nereikėtų naudotis žinutėje pateikta nuoroda. Paslaugos būklę ir kontaktus tikrinkite savarankiškai atidarę oficialų institucijos puslapį.",
+        "Lietuvos įmonėms, tvarkančioms klientų tapatybės dokumentus, šis incidentas primena apie būtinybę riboti prieigą prie dokumentų kopijų, fiksuoti jų peržiūras bei turėti iš anksto parengtą veiksmų planą, jeigu duomenų tvarkymo sistema turi būti izoliuota arba laikinai išjungta."
+      ],
+      "sources": [
+        {
+          "name": "Prancūzijos vidaus reikalų ministerija – oficialus pranešimas, 2026-12-31",
+          "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/france-titres-suspension-temporaire-du-site-des-services-en-ligne-a-suite-dun-incident-de-securite"
+        },
+        {
+          "name": "Reuters – incidento apžvalga, 2026-12-31",
+          "url": "https://www.reuters.com/legal/litigation/frances-id-agency-suspends-services-after-data-breach-2026-12-31/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-ios-d0wnp0ur-spragu-isnaudojimo-bandymai",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-31",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis, Lietuva",
+      "title": "Tyrėjai perspėja apie „d0wnp0ur“ grėsmę: neatnaujinti „iPhone“ gali tapti atakų taikiniu",
+      "summary": "Saugumo tyrėjai stebi bandymus sujungti dvi „iOS“ spragas į atakos priemonę, galinčią kelti pavojų paskyrų sesijoms. Rekomenduojama nedelsiant patikrinti, ar įdiegtas naujausias telefonui prieinamas sistemos atnaujinimas.",
+      "body": [
+        "Gruodžio 31 d. Reuters paskelbė „iVerify“ ir „Report URI“ tyrėjų išvadas apie besivystančią grėsmę, pavadintą „d0wnp0ur“. Specialistai stebėjo, kaip nenustatyti asmenys tobulina dviejų neseniai atskleistų „iOS“ spragų išnaudojimą ir atlieka bandymus prieš svetainių lankytojus.",
+        "Tyrėjų vertinimu, jeigu atakos priemonė būtų visiškai funkcionali, pažeidžiamame įrenginyje galėtų būti perimta naršymo duomenų, susijusių su prisijungimo sesijomis. Iki šiol viešas pranešimas nepatvirtina masinio užkrėtimo ar konkretaus nukentėjusių žmonių skaičiaus.",
+        "„iVerify“ apskaičiavo, kad iki 350 mln. telefonų gali būti neatnaujinti iki „iOS 27.3“ ir potencialiai pažeidžiami. Tai rizikos vertinimas, o ne nukentėjusių naudotojų statistika. „Apple“ gruodžio 14 d. išleido „iOS 27.3“, o gruodžio 21 d. paskelbė papildomą „iOS 27.3.1“ saugumo atnaujinimą.",
+        "Patikrinkite savo „iPhone“ nustatymus: atverkite Nustatymai, Bendrieji, Programinės įrangos naujinimas ir įdiekite naujausią jūsų modeliui siūlomą versiją. Įjunkite automatinius naujinimus ir nepasikliaukite vien tuo, kad telefonas įsigytas neseniai.",
+        "Pastebėję nepažįstamų prisijungimų prie el. pašto, debesijos ar darbo paskyrų, naudodamiesi kitu patikimu įrenginiu peržiūrėkite aktyvius seansus, nutraukite įtartinus seansus ir pakeiskite pažeistų paskyrų slaptažodžius. Daugiafaktorė autentifikacija išlieka svarbi, tačiau nepakeičia sistemos atnaujinimų.",
+        "Smulkios įmonės turėtų patikrinti ne tik kompiuterius, bet ir darbinius telefonus, ypač įrenginius, iš kurių pasiekiamas įmonės paštas, administravimo sąsajos bei klientų duomenys. Atnaujinimų būklės patikra yra paprasta priemonė trumpinti laiką, per kurį įrenginiai lieka pažeidžiami."
+      ],
+      "sources": [
+        {
+          "name": "Reuters – „iVerify“ ir „Report URI“ tyrėjų išvados, 2026-12-31",
+          "url": "https://www.reuters.com/technology/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2026-12-31/"
+        },
+        {
+          "name": "Apple – oficialus „iOS 27.3“ saugumo biuletenis, 2026-12-14",
+          "url": "https://support.apple.com/en-euro/150141"
+        },
+        {
+          "name": "Apple – oficialus „iOS 27.3.1“ saugumo biuletenis, 2026-12-21",
+          "url": "https://support.apple.com/en-us/150281"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-amazon-q-business-cve-2026-156608",
       "published": "2026-12-31",
       "sourceDate": "2026-12-30",

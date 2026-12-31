@@ -2,6 +2,70 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-31-github-actions-saugumo-spragos-pataisymas",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-31",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis",
+      "title": "„GitHub“ pašalino saugumo problemą, galėjusią paveikti automatizuotą programų diegimą",
+      "summary": "Gruodžio 30 d. „GitHub“ ėmėsi skubių veiksmų dėl galimos grėsmės daliai „Actions“ darbo eigų. Šiuo metu platformos veikimas atkurtas, o naudotojams privalomų veiksmų bendrovė nenurodė.",
+      "body": [
+        "Gruodžio 31 d. „The Hacker News“, remdamasis „GitHub“ technologijų vadovo Vladimiro Fedorovo pareiškimu, pranešė apie pašalintą saugumo problemą. Ji buvo susijusi su centriniu „Actions“ paslaugos valdymo sluoksniu; diegiant pataisas laikinai sumažėjo paslaugos prieinamumas.",
+        "„GitHub Actions“ leidžia automatiškai testuoti programinį kodą, kurti programų paketus ir diegti juos į serverius. Dėl to tokių sistemų saugumas svarbus ne tik programuotojams, bet ir interneto svetainių bei elektroninių parduotuvių savininkams, kurių sistemos priklauso nuo automatinių diegimų.",
+        "Oficialiame „GitHub“ paslaugų būklės puslapyje patvirtinta, kad darbo užduočių paleidimo vėlavimo incidentas išspręstas gruodžio 31 d. Tačiau paskelbta informacija dar neatskleidžia tikslaus saugumo pažeidžiamumo, galimų paveiktų klientų ar to, ar spraga buvo išnaudota. Sutrikimas savaime nėra įrodymas, kad klientų kodas ar prisijungimo duomenys pavogti.",
+        "Paslaugos naudotojams, kuriems diegimai buvo sutrikę, BlackCore rekomenduoja patikrinti paskutinių automatinių užduočių rezultatus, diegimo žurnalus ir įsitikinti, kad produkcinėje aplinkoje veikia planuota programos versija. Nepavykusias užduotis paleiskite pakartotinai tik įvertinę, ar tai nesukels dvigubo diegimo ar kitų nepageidaujamų pakeitimų.",
+        "Ilgalaikė apsauga: automatizavimo prieigos raktams suteikite tik būtinas teises, svarbiems diegimams naudokite atskirą patvirtinimą ir reguliariai peržiūrėkite darbo eigų pakeitimus. Jei žurnaluose aptinkate neautorizuotų veiksmų, išsaugokite įrodymus, kreipkitės į platformos palaikymo komandą ir pakeiskite galimai paveiktus prieigos raktus. Kol kas nėra pagrindo vien dėl šio pranešimo visiems naudotojams skubiai keisti visų prisijungimų."
+      ],
+      "sources": [
+        {
+          "name": "The Hacker News – technologijų vadovo pareiškimo apžvalga, 2026-12-31",
+          "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html?hl=en&m=1"
+        },
+        {
+          "name": "GitHub Status – užduočių paleidimo incidentas",
+          "url": "https://www.githubstatus.com/incidents/7tc25rmr251l"
+        },
+        {
+          "name": "GitHub Status – vykdymo grupių nustatymų incidentas",
+          "url": "https://www.githubstatus.com/incidents/2cybvqg9d47d"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-zerotier-valdymo-raktu-atakos-anatomija",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-29",
+      "category": "BlackCore analizė",
+      "region": "Pasaulis",
+      "title": "Atakos anatomija: „ZeroTier“ incidentas parodė, kodėl šifruotam tinklui neužtenka vien šifravimo",
+      "summary": "„ZeroTier“ gruodžio 21 d. aptiko neteisėtą prieigą prie savo sistemų ir vėliau perspėjo apie galimą debesijos tinklo valdiklių raktų pasiekiamumą. Nors jų pasisavinimas nepatvirtintas, bendrovė rekomenduoja savo valdikliais besinaudojantiems klientams perkelti įrenginius į naujus tinklus.",
+      "body": [
+        "2026 m. gruodžio 21 d. virtualių tinklų platforma „ZeroTier“ pastebėjo neteisėtą prieigą prie savo infrastruktūros. Pirminėmis bendrovės išvadomis, incidentas apėmė gruodžio 18–22 d. laikotarpį ir palietė vidinį tinklą, duomenų bazes, ribotą dalį atsiskaitymo duomenų bei galimai programinio kodo saugyklas. Gruodžio 27 d. pateikta informacija ir gruodžio 29 d. klientų gairės leidžia spręsti, kokių prevencinių veiksmų reikia imtis jau dabar, kol tyrimas dar nėra baigtas.",
+        "Pirminė prieiga, bendrovės vertinimu, siejama su anksčiau nežinoma senosios „Legacy Central“ sistemos spraga. Gamintojas teigia ją ištaisęs, tačiau viešai nepaskelbė techninių išnaudojimo detalių. Todėl negalima patikimai nustatyti, kokiu konkrečiu būdu įsilaužėlis pateko į sistemą, kokias teises įgijo kiekviename etape ar kas įvykdė ataką. Žinoma, kad reagavimo metu platforma pakeitė savo prisijungimo duomenis ir saugumo raktus, įdiegė naujus serverius ir sustiprino stebėseną.",
+        "Esminė rizika iškyla ne dėl paties duomenų šifravimo algoritmo. Centralizuotas valdiklis padeda nustatyti, kurie įrenginiai gali priklausyti virtualiam tinklui ir kokia jų prieiga. Jei trečioji šalis įgytų valdiklio pasitikėjimo raktus, galėtų kilti pavojus tinklo narystės ir konfigūracijos vientisumui. „ZeroTier“ nurodo aptikusi galimybę pasiekti jos valdomų valdiklių raktus, tačiau neturi įrodymų, kad tai iš tiesų įvyko. Šis skirtumas svarbus: galimas poveikis nėra patvirtinta visų klientų kompromitacija.",
+        "Konceptuali incidento schema: įtariama „Legacy Central“ spraga → patvirtinta neteisėta prieiga prie tiekėjo aplinkos → galimas valdiklių raktų pasiekiamumas (nepatvirtinta jų vagystė) → teorinė neteisėtų tinklo narių arba konfigūracijos pakeitimų rizika. Tiekėjo atsakas: spragos užtaisymas ir raktų atnaujinimas → klientų perkėlimas į naujus tinklus. Schema parodo saugumo priklausomybes, o ne atkartoja nežinomą atakos metodą.",
+        "Hipotetinis pavyzdys. Nedidelio autoserviso vadovas naudoja virtualų tinklą, kad iš namų pasiektų dirbtuvių kompiuterį ir sąskaitų apskaitos sistemą. Darbuotojai gali manyti, kad šifruotas ryšys garantuoja saugumą visais atvejais. Tačiau jei į tinklą patektų neautorizuotas įrenginys, pavojus priklausytų nuo to, kokias paslaugas jam leistų pasiekti vidaus ugniasienės. Jeigu apskaitos sistemos prisijungimas ir jos prieigos ribojimai būtų nepriklausomi nuo virtualaus tinklo, vien tinklo narystė nebūtinai suteiktų prieigą prie sąskaitų. Tai iliustracinė situacija, o ne patvirtintas šio incidento padarinys.",
+        "Praktinė patikra įmonėms: pirmiausia nustatykite, ar naudojate tiekėjo, ar savo infrastruktūroje savarankiškai valdomus valdiklius. Gamintojo aiškinimu, savarankiškai valdomų valdiklių raktai šio incidento nepaliesti. Jeigu naudojate debesijoje valdomus tinklus, išsaugokite esamas konfigūracijas, palyginkite narių sąrašus su įmonės įrangos inventoriumi ir peržiūrėkite administratorių teises. Užfiksuokite įtartinus pakeitimus ir, jei įmanoma, išsaugokite audito žurnalus tyrimui.",
+        "Gruodžio 29 d. „ZeroTier“ paaiškino, kad tinklo identifikatorius susietas su valdiklio raktu, todėl seniems debesijoje valdomiems tinklams reikia sukurti pakaitinius tinklus. Vykdykite oficialų perkėlimo vadovą, tačiau prieš perkeldami nuotolinius įrenginius pasirūpinkite alternatyviu prisijungimu. Patikrinkite maršrutus, ugniasienės taisykles ir realias įrenginių prieigas naujame tinkle; senojo nenaikinkite, kol neįsitikinote, kad visi reikalingi įrenginiai perkelti ir kad paslaugos veikia. Gamintojas taip pat rekomenduoja iš naujo nustatyti kelių veiksnių autentifikavimą.",
+        "Kontrolinis sąrašas: 1) nustatyti valdiklių ir tinklų tipą; 2) patikrinti įrenginių bei administratorių sąrašus; 3) išsaugoti audito įrašus ir konfigūracijas; 4) atnaujinti MFA nustatymus pagal tiekėjo gaires; 5) planuotai perkelti paveiktus tinklus; 6) patikrinti darbuotojų prieigas ir pašalinti nebereikalingus įrenginius; 7) apriboti vidines paslaugas iki konkrečių darbo poreikių; 8) įsitikinti, kad organizacija turi alternatyvią administravimo prieigą ir incidentų kontaktus.",
+        "BlackCore išvada: net ir patikimas šifravimas negali vienas apsaugoti nuo netinkamai valdomos tapatybės ar suteiktų tinklo teisių. Smulkioms įmonėms verta nuotolinę prieigą traktuoti kaip atskirą rizikos sluoksnį, o ne kaip neribotą pasitikėjimą kiekvienu prisijungusiu įrenginiu. Atnaujinimai, prieigos segmentavimas, žurnalų peržiūra ir išbandytas atkūrimo planas padeda apriboti galimą žalą net tada, kai incidentas įvyksta pas paslaugų tiekėją. Jei savo nuotolinės prieigos būklės negalite patikrinti savarankiškai, naudokitės BlackCore pagalbos forma."
+      ],
+      "sources": [
+        {
+          "name": "ZeroTier – oficialus incidento pranešimas, atnaujintas 2026-12-27",
+          "url": "https://status.zerotier.com/posts/details/PEAUZTB"
+        },
+        {
+          "name": "ZeroTier – oficialios klientų gairės, 2026-12-29",
+          "url": "https://docs.zerotier.com/incident-support-faq/"
+        },
+        {
+          "name": "ZeroTier – tinklo atkūrimo ir įrenginių perkėlimo vadovas",
+          "url": "https://docs.zerotier.com/recreate-network/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-prancuzijos-france-titres-ants-duomenu-incidentas",
       "published": "2026-12-31",
       "sourceDate": "2026-12-31",

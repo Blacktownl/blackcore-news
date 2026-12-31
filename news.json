@@ -2,6 +2,63 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-31-rodo-salos-teismu-kibernetinis-incidentas",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-30",
+      "category": "Įsilaužimai",
+      "region": "JAV",
+      "title": "Po kibernetinės atakos Rodo Salos teismai atideda dalį posėdžių",
+      "summary": "JAV Rodo Salos teismų sistema po gruodžio 27 d. incidento negali naudotis keliomis pagrindinėmis elektroninėmis paslaugomis. Atkūrimo darbai tęsiami, o įprasti sausio 4 d. posėdžiai dalyje teismų atidedami.",
+      "body": [
+        "Gruodžio 30 d. paskelbta informacija rodo, kad prieš kelias dienas prasidėjęs Rodo Salos teismų kibernetinis incidentas turės poveikį ir kitą savaitę. Sutrikimai apima teismų svetainę, elektroninį paštą, dokumentų pateikimo sistemą bei viešą prieigą prie bylų informacijos.",
+        "Sausio 4 d. sustabdomi įprasti kelių valstijos teismų posėdžių tvarkaraščiai, įskaitant aukščiausiąjį, šeimos ir apygardos teismus. Eismo bylų tribunolui ši priemonė netaikoma, o skubūs klausimai, susiję su asmens laisve ir visuomenės saugumu, ir toliau bus nagrinėjami. Sausio 5 d. įprasti posėdžiai nevyks ir dėl iš anksto numatytos gubernatorės inauguracijos.",
+        "Teismų atstovai nurodė, kad atkuriant sistemas padeda valstijos ir federalinės institucijos bei specialistai. Paskelbta, kad teismų mokesčiams naudojamos mokėjimo priemonės nebuvo kompromituotos, tačiau platesnis incidento mastas dar vertinamas. Šiuo metu nėra pakankamai informacijos teigti, jog buvo pavogti bylų duomenys arba panaudota išpirkos reikalaujanti programa.",
+        "Lietuvos įstaigoms šis atvejis primena, kad paslaugų prieinamumas ir duomenų konfidencialumas yra atskiri saugumo tikslai. Net ir nepatvirtinus duomenų vagystės, elektroninių dokumentų, ryšio ir registravimo sistemų sutrikimas gali sustabdyti kasdienę veiklą.",
+        "Praktinė rekomendacija: nustatykite kritinių paslaugų prioritetus, reguliariai išbandykite atsarginių kopijų atkūrimą, iš anksto parenkite alternatyvius klientų informavimo kanalus ir numatykite, kaip priimsite skubius prašymus elektroninėms sistemoms neveikiant. Incidento metu išsaugokite žurnalus tyrimui ir atskirkite įtartinas sistemas nuo veikiančios infrastruktūros."
+      ],
+      "sources": [
+        {
+          "name": "WPRI (per AOL) – teismų administracijos informacija, atnaujinta 2026-12-30",
+          "url": "https://www.aol.com/articles/ri-court-calendars-suspended-monday-201017000.html"
+        },
+        {
+          "name": "The Record – patvirtinto incidento apžvalga, 2026-12-30",
+          "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-citrix-netscaler-cve-2026-19490-sesijos",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-29",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis / ES",
+      "title": "„Citrix NetScaler“ atakų tyrimas: neįdiegta pataisa leido gauti 94 neteisėtas sesijas",
+      "summary": "SOCRadar ištyrė gruodžio 24 d. vykdytą masinę ataką, pasinaudojusią jau rugpjūtį ištaisyta CVE-2026-19490 spraga. Tyrėjų duomenimis, 94 įrenginiai išdavė galiojančias sesijas be tinkamo tapatybės patvirtinimo.",
+      "body": [
+        "Gruodžio 29 d. paskelbtas SOCRadar tyrimas atskleidė, kad gruodžio 24 d. buvo tikrinami 9 337 „Citrix NetScaler“ galiniai taškai 69 šalyse. Atakos vykdytojo palikti duomenys rodo 98 pažeidžiamus taškus ir 94 gautas galiojančias sesijas. Šiuos skaičius tyrėjai atkūrė iš rastos medžiagos, o nukentėjusios organizacijos jų atskirai nepatvirtino.",
+        "CVE-2026-19490 yra kritinis autentifikavimo pažeidžiamumas, kurį gamintojas įvertino 9,3 balo pagal CVSS 4.0 skalę. Jis susijęs su tam tikros konfigūracijos „NetScaler ADC“ ir „NetScaler Gateway“ įrenginiais, naudojamais nuotolinei prieigai bei tapatybės patvirtinimui. Gamintojas pataisas paskelbė dar 2026 m. rugpjūčio 19 d.",
+        "Galiojanti neteisėta sesija nebūtinai reiškia visos sistemos užvaldymą. SOCRadar nerado pakankamai įrodymų, kad būtų sėkmingai perimtos aukščiausios administratoriaus teisės arba pavogti įmonių duomenys. Tyrėjų vertinimas, kad dalį veiklos galėjo atlikti DI agentas, taip pat nėra patvirtintas faktas.",
+        "Didžiausia praktinė pamoka – viešai pasiekiamas įmonės nuotolinės prieigos šliuzas gali likti pažeidžiamas mėnesius po to, kai išleista pataisa. Kibernetiniams nusikaltėliams nebūtina iš anksto pasirinkti konkrečios įmonės, jei jie automatizuotai tikrina didelį įrenginių skaičių.",
+        "Administratoriams reikėtų patikrinti visų organizacijos valdomų „NetScaler“ įrenginių versijas bei konfigūracijas, įdiegti naujausią gamintojo palaikomą saugumo leidimą ir neapsiriboti rugpjūčio pataisa, nes vėliau paskelbta papildomų saugumo atnaujinimų. Jei įrangą administruoja išorinis tiekėjas, paprašykite konkretaus patvirtinimo apie įdiegtą versiją ir atnaujinimo datą.",
+        "Jeigu šliuzas buvo pažeidžiamas, po pataisymo nutraukite aktyvias sesijas, peržiūrėkite autentifikavimo ir centralizuotus įvykių žurnalus, įvertinkite netikėtus prisijungimus bei konfigūracijos pokyčius. Radę galimo įsilaužimo požymių, išsaugokite įrodymus ir inicijuokite incidento tyrimą – vien versijos atnaujinimas ankstesnio įsibrovimo pasekmių nepašalina."
+      ],
+      "sources": [
+        {
+          "name": "SOCRadar – pirminis tyrimas, 2026-12-29",
+          "url": "https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/"
+        },
+        {
+          "name": "Citrix – oficialus saugumo biuletenis CTX696939",
+          "url": "https://support.citrix.com/external/article/CTX696939"
+        },
+        {
+          "name": "CERT-EU – saugumo biuletenis 2026-010, 2026-08-19",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-010"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-hanseatic-bank-it-tiekejo-incidentas",
       "published": "2026-12-31",
       "sourceDate": "2026-12-30",

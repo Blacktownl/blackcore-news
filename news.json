@@ -2,6 +2,60 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-31-brunello-cucinelli-duomenu-nutekejimas",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-31",
+      "category": "Duomenų nutekėjimai",
+      "region": "Italija / ES",
+      "title": "„Brunello Cucinelli“ sulaukė išpirkos reikalavimo: pavogti duomenys kelia tikslinio sukčiavimo riziką",
+      "summary": "Italijos mados bendrovė gruodžio 31 d. pranešė apie grasinimą paskelbti pavogtus įmonės duomenis. Ankstesnis oficialus pranešimas patvirtina asmens duomenų nutekėjimą, tačiau naujausio incidento mastas dar vertinamas.",
+      "body": [
+        "Gruodžio 31 d. „Reuters“, remdamasi „Brunello Cucinelli“ pranešimu, informavo apie bendrovės gautą piniginį reikalavimą. Neidentifikuoti asmenys grasina paviešinti, jų teigimu, per kibernetinę ataką pasisavintą informaciją. Reikalaujama suma neskelbiama.",
+        "Bendrovė nurodo galimą ryšį su ankstesniu gruodžio mėnesio incidentu. Gruodžio 21 d. paskelbtame oficialiame pranešime ji jau buvo patvirtinusi, kad išorinis asmuo neteisėtai nukopijavo tam tikrus asmens duomenis; pirminiai incidento požymiai pastebėti gruodžio 15 d.",
+        "Anksčiau patvirtintas nutekėjimas apėmė informaciją apie prekių gavėjus, siuntas, užsakymus, darbo ieškančius asmenis ir investuotojų naujienų prenumeratorius. Gruodžio 21 d. įmonės vertinimu, mokėjimo kortelių ir banko rekvizitai bei asmeniniai prisijungimo duomenys nebuvo paveikti. Šis vertinimas savaime nepatvirtina naujausio incidento apimties.",
+        "Gruodžio 31 d. bendrovė pranešė kol kas neradusi duomenų pakeitimo įrodymų ir teigė, kad veikla tęsiasi įprastai. Incidento mastas tiriamas. Galimas dirbtinio intelekto įrankių panaudojimas vertinamas kaip įtarimas, o ne galutinai patvirtintas atakos metodas.",
+        "Net kai mokėjimo kortelės nenutekėjo, tikri užsakymų numeriai ir siuntų informacija gali padaryti apgaulingas žinutes įtikinamesnes. Jeigu gaunate netikėtą prašymą sumokėti muito mokestį, patvirtinti adresą ar pateikti banko duomenis, užsakymo būseną patikrinkite savarankiškai atidarę pardavėjo arba kurjerio oficialią svetainę.",
+        "BlackCore rekomenduoja e. prekybos įmonėms peržiūrėti senų užsakymų ir darbo kandidatų duomenų saugojimo politiką, riboti prieigą prie jų pagal darbuotojų funkcijas ir suplanuoti klientų informavimą incidento atveju. Įprastai veikianti parduotuvė dar nereiškia, kad jos duomenų konfidencialumas užtikrintas."
+      ],
+      "sources": [
+        {
+          "name": "Reuters – gruodžio 31 d. pranešimas",
+          "url": "https://www.reuters.com/legal/government/italys-brunello-cucinelli-receives-payment-demand-after-cyberattack-2026-12-31/"
+        },
+        {
+          "name": "Brunello Cucinelli – oficialus pranešimas apie duomenų saugumo pažeidimą",
+          "url": "https://investor.brunellocucinelli.com/en/communication-of-a-personal-data-breach"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-vim-cve-2026-160591-tekstiniu-failu-spraga",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-27",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis / Lietuva",
+      "title": "„Vim“ spraga CVE-2026-160591: net paprasto teksto failo atidarymas gali kelti pavojų",
+      "summary": "Terminale naudojamo teksto redaktoriaus „Vim“ kūrėjai ištaisė aukšto pavojingumo spragą, leidžiančią vykdyti nesankcionuotas sistemos komandas. „Linux“ ir kitų „Unix“ tipo sistemų naudotojams rekomenduojama įdiegti atnaujinimus.",
+      "body": [
+        "Gruodžio 27 d. „Vim“ projektas paskelbė saugumo pranešimą apie CVE-2026-160591. Gruodžio 31 d. šią problemą papildomai aptarė „BleepingComputer“. Gamintojų pranešimuose nurodoma, kad spraga paveikia terminalinį „Vim“ iki 9.2.1608 versijos; grafinė versija dėl šios konkrečios spragos nepaveikta.",
+        "Problema susijusi su redaktoriaus funkcija, leidžiančia tekstiniame faile nurodyti jo atvaizdavimo ar redagavimo nustatymus. Dėl netinkamo šių nustatymų tikrinimo pažeidžiamame redaktoriuje atidarytas specialiai paruoštas failas tam tikromis sąlygomis gali sukelti nepageidaujamų komandų vykdymą. Vien griežtesnės dokumento nustatymų kontrolės nepakanka.",
+        "Pažeidžiamumo pavojingumas įvertintas 8,5 balo pagal CVSS 4.0 skalę. Galimos pasekmės priklauso nuo redaktorių naudojančio asmens suteiktų teisių: gali būti pasiekti ar pakeisti jo failai, įskaitant programavimo projektų informaciją. Tai savaime nėra nuotolinio įsilaužimo į bet kurį „Linux“ serverį įrodymas.",
+        "Šiuo metu viešai patvirtintų atakų prieš naudotojus šaltiniai nenurodo, tačiau spragos veikimas jau pademonstruotas tyrėjų. Todėl nereikėtų atidėti atnaujinimų laukiant pranešimų apie realius incidentus.",
+        "Patikrinkite darbo kompiuteriuose ir serveriuose įdiegtą „Vim“ versiją. Įdiekite bent 9.2.1608 arba operacinės sistemos platintojo pateiktą paketą su šia saugumo pataisa. Platintojai kartais perkelia pataisas į senesnes paketų versijas, todėl patikrinkite jų saugumo pranešimą, o ne vien versijos numerį.",
+        "Kol pataisa neįdiegta, neatidarykite nepatikimų tekstinių failų ar nežinomų programinio kodo projektų pažeidžiamu terminaliniu redaktoriumi. Įmonėms verta įtraukti kūrėjų įrankius į bendrą atnaujinimų inventorių. BlackCore primena: net nekaltai atrodantis tekstinis failas nėra savaime saugus, jei jį apdorojanti programa turi spragą."
+      ],
+      "sources": [
+        {
+          "name": "Vim – oficialus saugumo pranešimas GHSA-f7c2-f595-5frh",
+          "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+        },
+        {
+          "name": "BleepingComputer – gruodžio 31 d. apžvalga",
+          "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-coinbase-solana-indeliu-apskaitos-incidentas",
       "published": "2026-12-31",
       "sourceDate": "2026-12-29",

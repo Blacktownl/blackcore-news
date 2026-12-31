@@ -2,6 +2,64 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-circle-health-group-kibernetinis-incidentas",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-31",
+      "category": "Įsilaužimai",
+      "region": "Jungtinė Karalystė, Europa",
+      "title": "„Circle Health Group“ kibernetinis incidentas sutrikdė ligoninių informacines sistemas",
+      "summary": "Didžiausia Jungtinės Karalystės privačių ligoninių grupė po gruodžio 26 d. aptiktos grėsmės atjungė dalį IT infrastruktūros. Ligoninės toliau veikia, tačiau sutriko registracijos ir prieigos prie medicininių įrašų sistemos.",
+      "body": [
+        "2026 m. gruodžio 31 d. „The Times“ ir BBC paskelbė „Circle Health Group“ informaciją apie kibernetinį incidentą. Grupė, valdanti daugiau nei 50 ligoninių, nurodė, kad grėsmė pirmą kartą aptikta gruodžio 26 d. Siekiant apriboti riziką buvo sustabdyta dalis IT sistemų.",
+        "Sutrikimas palietė pacientų registraciją, telefoninį ryšį ir nuotolinę prieigą prie medicininių įrašų. Tai nereiškia, kad visos ligoninės nutraukė veiklą: grupė informavo, kad daugeliu atvejų gydymas tęsiamas.",
+        "Bendrovė pasitelkė kibernetinio saugumo specialistus ir bendradarbiauja su Jungtinės Karalystės duomenų apsaugos institucija ICO. Galimo duomenų atskleidimo mastas dar tiriamas, todėl nėra pagrindo teigti, kad visų pacientų informacija buvo pavogta.",
+        "Pacientams rekomenduojama laikytis suplanuotų vizitų, nebent gydymo įstaiga tiesiogiai praneštų apie pasikeitimus. Įtartinus laiškus apie vizitų atšaukimą, mokėjimą ar duomenų patvirtinimą reikėtų tikrinti susisiekus su klinika oficialiais kanalais.",
+        "Lietuvos klinikoms bei kitoms mažoms sveikatos priežiūros įstaigoms šis incidentas primena, kad veiklos tęstinumo planas turi apimti ne tik atsargines kopijas, bet ir alternatyvią registracijos tvarką, saugius ryšio kanalus, atskirtus administravimo tinklus bei periodinius sistemų atkūrimo bandymus.",
+        "BlackCore rekomenduoja iš anksto nustatyti, kurios paslaugos turi veikti net praradus prieigą prie pagrindinės informacinės sistemos. Atkūrimas turi būti kontroliuojamas, o duomenų konfidencialumas užtikrinamas ir naudojant laikinus darbo procesus."
+      ],
+      "sources": [
+        {
+          "name": "The Times – bendrovės, ICO ir NHS pareiškimai, 2026-12-31",
+          "url": "https://www.thetimes.com/uk/technology-uk/article/cyberattackers-hack-britains-biggest-private-hospital-group-n3lrqhhm6"
+        },
+        {
+          "name": "BBC Wiltshire (per AOL) – bendrovės pranešimas pacientams, 2026-12-31",
+          "url": "https://www.aol.com/articles/hospital-clinic-hit-cyber-incident-153157000.html"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-apache-mod-perl-cve-2026-154397",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-30",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis, Europa",
+      "title": "CERT-FR perspėja apie „Apache mod_perl“ spragą CVE-2026-154397",
+      "summary": "Prancūzijos CERT gruodžio 30 d. paskelbė įspėjimą apie nuotolinio komandų vykdymo spragą „Apache mod_perl“ komponente. Administratoriams rekomenduojama patikrinti konfigūraciją ir įdiegti gamintojo pataisą.",
+      "body": [
+        "Prancūzijos kibernetinio saugumo institucija CERT-FR 2026 m. gruodžio 30 d. paskelbė biuletenį CERTFR-2026-AVI-1759. Jis susijęs su gruodžio 28 d. paviešinta CVE-2026-154397 spraga „Apache mod_perl“ versijose nuo 1.99_09 iki 2.0.14 imtinai.",
+        "Mod_perl yra „Apache“ žiniatinklio serverio papildomas komponentas, naudojamas programoms, kurioms reikalinga „Perl“ integracija. Pažeidimas susijęs su neprivaloma diagnostikos funkcija: esant pažeidžiamai konfigūracijai, neteisėtos komandos gali būti įvykdytos žiniatinklio serverio proceso teisėmis.",
+        "CERT-FR nurodo 9,8 balo CVSS įvertį, tačiau „Red Hat“ savo aplinkoms pateikia 8,1 balo įvertį dėl papildomų konfigūracijos sąlygų. Tai nėra visų „Apache“ serverių pažeidimas. Patikrintuose pranešimuose aktyvus šios spragos išnaudojimas realiose atakose nepatvirtintas.",
+        "Kūrėjai rekomenduoja pereiti į 2.0.15 versiją. Jei naudojama operacinės sistemos tiekėjo prižiūrima programinės įrangos versija, patikrinkite būtent to tiekėjo pranešimą ir pataisos būseną, nes saugumo pataisos gali būti perkeltos į ankstesnės versijos paketą.",
+        "Kol pataisos įdiegti nepavyksta, „Red Hat“ rekomenduoja išjungti nereikalingą „Apache2::Status“ modulį arba apriboti jo prieigą patikimiems administratoriams ir išjungti nereikalingą diagnostikos funkcionalumą. Prieš keičiant veikiančio serverio konfigūraciją verta pasirengti atkūrimo planą ir patikrinti paslaugas bandomojoje aplinkoje.",
+        "Svetainių savininkams, neturintiems serverio administravimo teisių, BlackCore rekomenduoja kreiptis į hostingo tiekėją ir paprašyti raštu patvirtinti, ar šis komponentas naudojamas ir ar pažeidžiama konfigūracija pašalinta. Jei nustatoma įtartinų veiklos požymių, išsaugokite žurnalus ir inicijuokite incidento tyrimą."
+      ],
+      "sources": [
+        {
+          "name": "CERT-FR – CERTFR-2026-AVI-1759, 2026-12-30",
+          "url": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1759/"
+        },
+        {
+          "name": "Apache mod_perl – saugumo pranešimas oss-security archyve, 2026-12-28",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/28/9"
+        },
+        {
+          "name": "Red Hat – CVE-2026-154397 ir apsaugos rekomendacijos",
+          "url": "https://access.redhat.com/security/cve/cve-2026-154397"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-magic-pass-klientu-duomenu-incidentas",
       "published": "2027-01-01",
       "sourceDate": "2026-12-30",

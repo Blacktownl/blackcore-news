@@ -2,6 +2,62 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-31-rpg-stealer-macos-netikro-chrome-atakos-anatomija",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-29",
+      "category": "BlackCore analizė",
+      "region": "Pasaulis",
+      "title": "Atakos anatomija: netikras „Chrome“ atnaujinimas ir „RPG Stealer“ grėsmė „Mac“ naudotojams",
+      "summary": "Gruodžio 29 d. „Jamf Threat Labs“ pristatytas „RPG Stealer“ gali vogti slaptažodžius, naršyklės sesijas bei programuotojų prieigos duomenis. Tyrimas parodo, kodėl programos pasirašymas ir dviejų veiksnių autentifikavimas savaime nepašalina užkrėsto kompiuterio rizikos.",
+      "body": [
+        "2026 m. gruodžio 29 d. „Jamf Threat Labs“ paskelbė naujos „macOS“ kenkėjiškos programos, pavadintos „RPG Stealer“, tyrimą. Tai ne vien slaptažodžių vagystės įrankis: tyrėjų analizuota programa taip pat turi nuotolinio valdymo funkcijų. Viešai nepaskelbtas patvirtintas užkrėstų įrenginių skaičius, todėl šios grėsmės negalima pristatyti kaip masinio visų „Mac“ kompiuterių užkrėtimo. Tačiau nustatytos programos galimybės aktualios ir individualiems naudotojams, ir įmonėms.",
+        "Pirminė prieiga paremta socialine inžinerija. Žmogui pateikiama apgaulinga instrukcija, neva reikalinga naršyklės problemai išspręsti arba atnaujinimui atlikti. Pasitikėjęs instrukcija jis pats paleidžia nesaugią programą. Tikras „Chrome“ atnaujinimas nereikalauja vykdyti atsitiktinėje svetainėje pasiūlytų terminalo komandų. Mokėjimas atskirti oficialų atnaujinimo kanalą nuo svetainės imitacijos šiuo atveju yra svarbesnis negu gebėjimas atpažinti konkretų kenkėjiško failo pavadinimą.",
+        "Tyrėjai nustatė, kad pradinis kenkėjiškas komponentas turėjo „Apple Developer ID“ parašą, tačiau nebuvo patvirtintas „Apple“ notarinio tikrinimo sistemoje. „Jamf“ pranešus apie piktnaudžiavimą, atitinkamas kūrėjo identifikatorius buvo atšauktas. Skaitmeninis parašas pats savaime nereiškia, kad programa saugi. Atšauktas sertifikatas taip pat nėra jau užkrėstų kompiuterių išvalymo patvirtinimas: jų būklę reikia vertinti atskirai.",
+        "Kenkėjiška programa siekia ilgiau išlikti sistemoje ir apsimeta teisėtomis „macOS“ paslaugomis. Tyrėjai taip pat aptiko fiktyvų naršyklės atnaujinimo langą, kuriuo prašoma suteikti prieigą prie viso disko. Tokios teisės nėra vien formalus nustatymas: jų suteikimas nepatikimai programai gali išplėsti pasiekiamų duomenų apimtį. Vartotojas turėtų stabtelėti, jei nauja ar nepažįstama programa prašo prieigos, nesusijusios su jos įprasta funkcija.",
+        "Konceptuali incidento schema gynybos požiūriu: apgaulingas atnaujinimo pranešimas → nesaugios programos paleidimas → bandymas įsitvirtinti įrenginyje ir gauti platesnes teises → jautrių duomenų bei prisijungimo sesijų kompromitavimo rizika. „Jamf“ tyrimas aprašo galimą prieigą prie naršyklių, slaptažodžių saugyklų, kriptoturto piniginių ir kūrėjų įrankių. Aktyvi sesija gali suteikti prieigą prie paslaugos net tada, kai slaptažodis jau buvo patikrintas papildomu autentifikavimo veiksniu.",
+        "Hipotetinis pavyzdys: nedidelės Lietuvos e. parduotuvės administratorius naudoja „MacBook“, kuriame prisijungęs prie svetainės valdymo, el. pašto ir kodo saugyklos. Jis pasitiki netikru atnaujinimo pranešimu. Jei kompiuteris užkrečiamas, rizika neapsiriboja asmeniniais dokumentais: gali tekti tikrinti įmonės administravimo paskyras, klientų duomenų sistemas, debesijos prieigas ir automatizavimo raktus. Tai iliustracija, o ne „Jamf“ patvirtintas Lietuvos incidentas.",
+        "Prevencijai atnaujinkite „macOS“ per sistemos nustatymus, o „Chrome“ – pačioje naršyklėje atvėrę pagalbos skiltyje esančią informaciją apie „Google Chrome“. Nevykdykite nežinomų svetainių pateikiamų komandų ir nesuteikite viso disko prieigos programai vien dėl skubinančio iššokančio lango. Sistemos privatumo ir saugumo nustatymuose peržiūrėkite, kurioms programoms suteikta viso disko prieiga, o prisijungimo elementų sąraše – kas automatiškai paleidžiama. Nežinomi įrašai yra signalas išsiaiškinti jų kilmę, bet ne savaiminis užkrėtimo įrodymas.",
+        "Incidento kontrolinis sąrašas: 1) įtariamą kompiuterį atjunkite nuo tinklo ir sustabdykite jo naudojimą jautrioms operacijoms; 2) iš patikimo įrenginio apsaugokite el. paštą bei svarbiausias paskyras, atšaukite aktyvias sesijas ir pakeiskite galimai atskleistus prieigos raktus; 3) išsaugokite įtartinų pranešimų informaciją bei kreipkitės dėl profesionalaus įrenginio patikrinimo; 4) prieš sugrąžindami kompiuterį į darbą patvirtinkite jo saugią būklę; 5) įmonėje patikrinkite susijusių sistemų veiklos žurnalus ir įvertinkite, ar galėjo būti paveikti klientų duomenys.",
+        "BlackCore išvada: „RPG Stealer“ primena, kad saugus įrenginys yra paskyrų saugumo pagrindas. Dviejų veiksnių autentifikavimas, unikalūs slaptažodžiai ir atnaujinimai tebėra būtini, tačiau reikia ir sesijų valdymo, mažiausių būtinų teisių bei patikimo atkūrimo plano. Jei įtariate, kad netikras atnaujinimas jau buvo paleistas, neatidėliokite patikros – pagalbos galite kreiptis per BlackCore pagalbos formą."
+      ],
+      "sources": [
+        {
+          "name": "Jamf Threat Labs – pirminis tyrimas, 2026-12-29",
+          "url": "https://www.jamf.com/blog/rpg-stealer-signed-macos-stealer/"
+        },
+        {
+          "name": "The Hacker News – tyrimo apžvalga, 2026-12-30",
+          "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-krakuvos-savivaldybes-kibernetinis-incidentas",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-28",
+      "category": "Įsilaužimai",
+      "region": "Lenkija / Europos Sąjunga",
+      "title": "Kibernetinė ataka prieš Krokuvos savivaldybę sutrikdė gyventojams teikiamas elektronines paslaugas",
+      "summary": "Krokuvos savivaldybė po gruodžio 23–24 d. kibernetinės atakos apribojo prieigą prie dalies sistemų. Sutrikimai paveikė dokumentų išdavimą, parkavimo mokėjimus ir kitas miesto paslaugas; galimas asmens duomenų nutekėjimas dar tiriamas.",
+      "body": [
+        "Gruodžio 28 d. „The Record“ pranešė apie kibernetinę ataką prieš Krokuvos miesto administracijos IT infrastruktūrą. Miesto valdžia incidentą sieja su gruodžio 23–24 dienomis ir, saugodama sistemas nuo tolesnės žalos, atjungė infrastruktūrą nuo interneto.",
+        "Paslaugų ribojimai paveikė dokumentų, pažymų ir administracinių sprendimų išdavimą, atsiskaitymus savivaldybės įstaigose bei elektroninį bendravimą. Miesto programėlės mKraków naudotojai susidūrė su parkavimo mokėjimų ir kai kurių viešojo transporto funkcijų neprieinamumu.",
+        "Savivaldybė nurodė, kad dauguma sistemų techniškai veikia, tačiau dalis jų laikinai neprieinamos dėl apsaugos priemonių. Incidento tyrimo metu nebuvo nustatyta duomenų šifravimo ar plataus masto sunaikinimo požymių. Tai nepaneigia galimo asmens duomenų nutekėjimo, kurį institucija tebetyrė; atakos vykdytojas taip pat nebuvo patvirtintas.",
+        "Gruodžio 28 d. miesto valdžia gyventojams rekomendavo savivaldybės įstaigose lankytis tik skubiais klausimais ir naudotis alternatyviais informavimo kanalais. Vykstant paslaugų atkūrimui, gyventojams verta tikrinti naujausius oficialius miesto pranešimus ir atsargiai vertinti žinutes, kuriose siūloma tariamai atkurti prieigą ar apmokėti parkavimą nepažįstamu adresu.",
+        "BlackCore rekomenduoja Lietuvos savivaldybėms ir mažoms įmonėms iš anksto suplanuoti kritinių procesų tęstinumą: numatyti alternatyvų ryšio kanalą, atskirti kritines sistemas, reguliariai tikrinti atsarginių kopijų atkūrimą ir turėti aiškų incidento eskalavimo planą. Net techniškai veikiančią sistemą kartais tenka izoliuoti, tad organizacijai svarbu gebėti aptarnauti klientus ir be įprastų skaitmeninių paslaugų."
+      ],
+      "sources": [
+        {
+          "name": "The Record – patvirtinto incidento apžvalga, 2026-12-28",
+          "url": "https://therecord.media/krakow-poland-cyberattack-outages"
+        },
+        {
+          "name": "Krokuvos savivaldybė – oficialus pranešimas apie incidentą",
+          "url": "https://krakow.pl/aktualnosci/351169%2C29%2Ckomunikat%2Cincydent_cyberbezpieczenstwa_w_urzedzie_miasta_krakowa.html"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-oscar-health-sveikatos-duomenu-incidentai",
       "published": "2026-12-31",
       "sourceDate": "2026-12-30",

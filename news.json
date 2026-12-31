@@ -2,6 +2,64 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-31-lantern-vpn-programu-pasirasymo-raktai",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-29",
+      "category": "Įsilaužimai",
+      "region": "Pasaulis",
+      "title": "„Lantern VPN“ incidentas: nutekėję programų pasirašymo raktai kelia riziką „Android“ naudotojams",
+      "summary": "Gruodžio mėnesio incidento metu buvo kompromituoti keli „Lantern“ programinės įrangos pasirašymo raktai. Ypač atidūs turi būti naudotojai, diegiantys programėlę iš APK failų ne per „Google Play“.",
+      "body": [
+        "Gruodžio 29 d. „The Hacker News“ paskelbė tyrimą apie „Lantern VPN“ programinės įrangos platinimo saugumą. Projekto kūrėjų gruodžio 24 d. patvirtintame pakeitime viešai nurodyta, kad atskirai platinamų „Android“ diegimo failų pasirašymo raktas taip pat buvo kompromituotas, tačiau dar nepakeistas.",
+        "Skaitmeninis parašas paprastai padeda įrenginiui įsitikinti, kad programėlės atnaujinimas yra iš patikimo leidėjo. Kai privatus pasirašymo raktas patenka pašaliniams asmenims, vien sėkminga parašo patikra nebegali užtikrinti, kad failą iš tiesų sukūrė teisėtas leidėjas. Vis dėlto nėra viešai patvirtintų duomenų, kad šiuo raktu jau būtų pasirašytas ir išplatintas kenkėjiškas atnaujinimas.",
+        "„Google Play“ naudojamas atskiras įkėlimo raktas jau pakeistas. Kūrėjų dokumentuose nėra duomenų, kad būtų kompromituotas pačios „Google“ saugomas programėlės pasirašymo raktas. Tuo tarpu tiesiogiai atsisiunčiamų APK failų raktui pakeisti reikia atskiros migracijos, kad esamos programėlės gebėtų patikimai priimti naujus atnaujinimus.",
+        "„Linux“ paketų saugyklos pasirašymo raktas taip pat pakeistas. Sistemų administratoriams svarbu pagal oficialius projekto nurodymus patikrinti, kuriuo raktu jų sistemos pasitiki, ir neapeiti parašų tikrinimo, net jei dėl rakto pakeitimo laikinai neveikia atnaujinimai.",
+        "„Android“ naudotojams rekomenduojame programas diegti per „Google Play“, kai jis prieinamas, arba naudoti tik oficialius projekto platinimo kanalus. Neįdiekite APK, gautų el. paštu, per pokalbių programėles ar iš nepažįstamų svetainių. Sekite oficialius migracijos pranešimus — vien programėlės pašalinimas ir pakartotinis įdiegimas nėra patvirtintas problemos sprendimas.",
+        "BlackCore vertinimu, šis incidentas primena, kad pasitikėjimas programine įranga priklauso ne vien nuo jos funkcijų, bet ir nuo to, kaip saugomi leidėjo raktai bei platinami atnaujinimai. Įmonės turėtų inventorizuoti naudojamus VPN įrankius, jų diegimo šaltinius ir atsakingus už atnaujinimus asmenis."
+      ],
+      "sources": [
+        {
+          "name": "The Hacker News – gruodžio 29 d. tyrimas",
+          "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
+        },
+        {
+          "name": "Lantern – oficialus Android pasirašymo pakeitimas",
+          "url": "https://github.com/getlantern/lantern/pull/9435"
+        },
+        {
+          "name": "Lantern – Linux paketų saugyklos rakto pakeitimas",
+          "url": "https://github.com/getlantern/lantern-server-manager/pull/38"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-nexi-mokejimo-korteliu-duomenu-incidentas",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-25",
+      "category": "Duomenų nutekėjimai",
+      "region": "Italija / ES",
+      "title": "„Nexi“ kibernetinis incidentas paveikė kortelių duomenis, susijusius su maždaug 42 tūkst. operacijų",
+      "summary": "Europos mokėjimų infrastruktūros bendrovė „Nexi“ patikslino gruodžio mėnesio kibernetinio incidento mastą. Įmonės pranešimas rodo, kodėl mokėjimų stebėsena ir stiprus kliento autentifikavimas išlieka svarbūs net naudojantis išoriniais mokėjimų tiekėjais.",
+      "body": [
+        "Gruodžio 25 d. „Nexi“ paskelbė patikslinimą dėl kibernetinio incidento, apie kurį pirmą kartą informavo gruodžio 21 d. Bendrovės duomenimis, incidentas paveikė mokėjimo kortelių duomenis, susijusius su maždaug 42 000 operacijų. Tai operacijų, o ne patvirtintų nukentėjusių žmonių ar unikalių kortelių skaičius.",
+        "„Reuters“ pranešė, kad incidentas aptiktas gruodžio 10 d. ir kad ribotu atvejų skaičiumi buvo kompromituoti kortelių saugumo kodai. Bendrovė teigia jau informavusi mokėjimo kortelių tinklus ir visus savo klientus, kuriuos palietė incidentas. Viešame pranešime nepateikiama visa techninė atakos eiga.",
+        "Stiprus kliento autentifikavimas, pavyzdžiui, papildomas mokėjimo patvirtinimas banko programėlėje, padeda apsaugoti operacijas net tuomet, kai kortelės duomenys tampa žinomi pašaliniams. Tačiau tai nereiškia, kad kompromituoti duomenys tampa visiškai nepavojingi: mokėjimo patvirtinimo reikalavimai gali skirtis, be to, incidentu gali pasinaudoti sukčiai.",
+        "Kortelių turėtojams verta įjungti pranešimus apie operacijas, reguliariai peržiūrėti sąskaitos išrašus ir nedelsiant kreiptis į kortelę išdavusį banką pastebėjus nepažįstamą mokėjimą. Nesuteikite kortelės duomenų ar patvirtinimo kodų asmenims, kurie patys susisiekia prisistatydami banko ar mokėjimų bendrovės darbuotojais.",
+        "Lietuvos elektroninės prekybos įmonėms rekomenduojame žinoti, kas faktiškai apdoroja jų klientų mokėjimus, patikrinti incidentų pranešimų kanalus ir sutarti su tiekėju, kas atsakingas už veiksmus įtariamo incidento atveju. Šiuo metu neturime patvirtinimo, kad būtent Lietuvos klientai nukentėjo nuo „Nexi“ incidento.",
+        "Gruodžio pabaigoje šis atvejis išlieka aktualus kaip priminimas, kad išorinis mokėjimų tiekėjas sumažina dalį techninės naštos, bet nepanaikina poreikio stebėti operacijas ir turėti aiškų reagavimo į duomenų saugumo incidentus planą."
+      ],
+      "sources": [
+        {
+          "name": "Nexi – oficialus gruodžio 25 d. pranešimas",
+          "url": "https://www.nexigroup.com/content/dam/corp/downloads/media/press-release/2026/2026-12-25-pr-press-note.pdf"
+        },
+        {
+          "name": "Reuters – pranešimas apie Nexi incidentą",
+          "url": "https://www.reuters.com/legal/government/hackers-stole-payment-data-cyber-incident-italys-nexi-company-blog-says-2026-12-25/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-zoho-klientu-duomenu-nutekejimas",
       "published": "2026-12-31",
       "sourceDate": "2026-12-30",

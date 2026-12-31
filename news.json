@@ -2,6 +2,71 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-31-virdzinijos-nepaprastoji-padetis-kibernetines-gresmes",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-31",
+      "category": "Įsilaužimai",
+      "region": "JAV",
+      "title": "Virdžinijoje dėl kibernetinių atakų paskelbta nepaprastoji padėtis ir aktyvuota Nacionalinė gvardija",
+      "summary": "Gruodžio 31 d. Virdžinijos gubernatorė paskelbė nepaprastąją padėtį dėl besitęsiančių kibernetinių grėsmių valstybės institucijoms. Incidentai palietė socialinių paslaugų sistemas ir išorinį IT tiekėją.",
+      "body": [
+        "Virdžinijos gubernatorė Abigail Spanberger gruodžio 31 d. pasirašė vykdomąjį įsakymą Nr. 27, kuriuo paskelbė nepaprastąją padėtį dėl augančių kibernetinių grėsmių ir incidentų. Numatyta sutelkti valstijos bei vietos institucijų išteklius ir aktyvuoti Nacionalinę gvardiją.",
+        "Oficialiame dokumente nurodyta, jog gruodžio 24–25 d. įvykę incidentai paveikė kelias socialinių paslaugų departamento sistemas, tarp jų „CommonHelp“ ir „Virginia Case Management System“. Atskirai tiriamas incidentas įmonėje „Brandt Information Services“, kuri teikia technologines paslaugas laukinės gamtos išteklių departamentui.",
+        "Įsakymu reagavimui ir atkūrimui leidžiama skirti iki 12 mln. JAV dolerių, įskaitant 2 mln. karinių reikalų departamentui. Tai leistinas finansavimo dydis, o ne nustatyta jau patirtos atakų žalos suma.",
+        "Gubernatorės administracija vertina, kad dirbtinis intelektas didina kibernetinių atakų spartą ir mastą. Tačiau paskelbtame dokumente neatskleista, kokiu konkrečiu būdu įvykdyti visi incidentai, kas juos organizavo ir kokia duomenų apimtis galėjo būti paveikta.",
+        "Lietuvos organizacijoms šie įvykiai primena, kad paslaugų tęstinumas priklauso ir nuo išorinių tiekėjų. Verta turėti atsarginį klientų aptarnavimo kanalą, patikrinti svarbiausių tiekėjų incidentų kontaktus, reguliariai diegti saugumo pataisas ir praktiškai išbandyti duomenų atkūrimą, o ne laukti, kol pagrindinės paslaugos taps neprieinamos."
+      ],
+      "sources": [
+        {
+          "name": "Virdžinijos gubernatorės administracija – oficialus pranešimas, 2026-12-31",
+          "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+        },
+        {
+          "name": "Virdžinijos gubernatorės vykdomasis įsakymas Nr. 27",
+          "url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf"
+        },
+        {
+          "name": "Reuters – įsakymo apžvalga, 2026-12-31",
+          "url": "https://www.reuters.com/legal/government/virginia-governor-declares-state-emergency-response-escalating-cyber-threats-2026-12-31/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-teamcity-ci-cd-ataku-anatomija",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-31",
+      "category": "BlackCore analizė",
+      "region": "Pasaulis",
+      "title": "Atakos anatomija: kodėl „TeamCity“ programų kūrimo serverio pažeidimas gali pasiekti ir klientus",
+      "summary": "2026 m. gruodį užfiksuotos grėsmės dviem „JetBrains TeamCity“ spragoms atskleidžia programinės įrangos tiekimo grandinės riziką. BlackCore nagrinėja, kaip organizacijoms patikrinti savo kūrimo aplinką, atnaujinimus ir galimai paveiktus produktus.",
+      "body": [
+        "2026 m. gruodžio 2 d. „JetBrains“ paskelbė perspėjimą dėl „TeamCity On-Premises“ spragos CVE-2026-136858. Kanados kibernetinio saugumo centras gruodžio 10 d. atnaujino biuletenį, nurodydamas, kad JAV CISA įtraukė šią spragą į žinomų išnaudojamų pažeidžiamumų katalogą. Gruodžio pabaigoje atsirado ir pranešimų apie bandymus išnaudoti kitą šio produkto spragą, CVE-2026-111094. Tai dvi skirtingos problemos, o ne viena patvirtinta nuosekli ataka prieš konkrečią įmonę.",
+        "Kam reikalinga „TeamCity“? Tai infrastruktūra, automatizuojanti programinio kodo tikrinimą, surinkimą, testavimą ir diegimą. Programuotojas pateikia pakeitimą, o sistema organizuoja tolesnį darbą. Kad galėtų tai atlikti, kūrimo serveris ir jo agentai dažnai turi prieigą prie privačių kodo saugyklų, paketų talpyklų, paslaugų paskyrų ir diegimo aplinkų. Dėl šios priežasties įmonėms itin svarbu saugoti ne tik galutinę svetainę ar programėlę, bet ir infrastruktūrą, iš kurios išleidžiami jos atnaujinimai.",
+        "Pirmoji spraga leidžia pažeisti pasitikėjimo ryšį tarp serverio ir jo įgaliotų kūrimo agentų. Pagal gamintojo paaiškinimą, sėkmingai išnaudojus pažeidžiamumą galėtų būti perimta teisėtu agentu laikomos sistemos funkcija, atskleistos kūrimo užduotims perduotos paslaptys arba pakeistas sukurtų paketų turinys. „JetBrains“ savo debesijos paslaugoje pritaikė apsaugos priemones ir pranešimo paskelbimo metu neturėjo jos išnaudojimo požymių. Savarankiškai valdomų serverių administratoriams reikėjo atnaujinimo.",
+        "Antroji spraga susijusi su nepatikimų kūrimo pranešimų apdorojimu. Gruodžio 31 d. atnaujintoje HOL apžvalgoje nurodoma, kad „VulnCheck“ bandymus išnaudoti CVE-2026-111094 pastebėjo savo stebėjimo infrastruktūroje ir gruodžio 28 d. įtraukė spragą į savo katalogą. Gamintojo versijų pataisymai šiai problemai atsirado dar spalį. Bandymų aptikimas nėra įrodymas, kad konkrečios įmonės programos buvo užkrėstos ar jos klientų duomenys pavogti. Viešai prieinami šaltiniai nepateikia konkretaus sėkmingo incidento rekonstrukcijos.",
+        "Konceptuali galimos žalos schema: nepatikima prieiga prie kūrimo infrastruktūros → pažeistas serverio arba kūrimo agento pasitikėjimas → prieiga prie kūrimo užduočių ir jų paslapčių → rizika sukurtų programų vientisumui → galimas poveikis sistemoms, į kurias programos įdiegiamos. Tai gynybinis rizikos modelis, o ne patvirtinta vienos atakos eiga. Kiekvienoje grandyje atskira apsaugos priemonė gali padėti sumažinti pasekmes.",
+        "Pradėkite nuo atnaujinimo patikros. Užregistruokite tikrąsias visų savo „TeamCity“ serverių versijas, įskaitant bandymo aplinkas. „JetBrains“ CVE-2026-136858 pataisė 2026.1.7, 2026.2.3 ir 2026.3 versijose; atnaujinimo sprendimui rinkitės gamintojo palaikomą versiją su visomis reikalingomis pataisomis. Svarbu: gruodį paskelbtas specialus pataisų papildinys skirtas būtent CVE-2026-136858, todėl vien jo buvimas neįrodo, kad ištaisyta ankstesnė CVE-2026-111094. Jei atnaujinti iš karto neįmanoma, apribokite prieigą prie patikimų tinklų ir suplanuokite patį atnaujinimą.",
+        "Aptikimo darbai neturi baigtis naujos versijos įdiegimu. Patikrinkite serverio ir kūrimo agentų veiklos žurnalus, netikėtus agentų prisijungimus, paskyrų bei prieigos raktų pakeitimus ir neįprastus programų surinkimo rezultatus. Palyginkite pakeitimus su patvirtintais darbais. Jei yra pagrįstų kompromitavimo požymių, išsaugokite žurnalus ir įtartinų versijų kopijas tyrimui, apribokite rizikingą prieigą, pakeiskite galimai atskleistus raktus ir patikrinkite, kur įdiegti įtartino laikotarpio paketai. Negrąžinkite produkcijos sistemų į darbą vien todėl, kad jų kūrimo serveris jau atnaujintas.",
+        "Hipotetinis pavyzdys. Nedidelė Lietuvos programavimo įmonė klientų svetainių atnaujinimus diegia iš vieno bendro kūrimo serverio. Jeigu tas serveris būtų kompromituotas, vien pakeisti jo administratoriaus slaptažodį nepakaktų: reikėtų patikrinti klientų diegimo raktus, išleistų paketų kilmę, naujausių leidimų kodo pakeitimus ir diegimų istoriją. Jeigu kiekvienam klientui naudojamos savarankiškos, ribotų teisių paskyros, galimo incidento poveikį būtų lengviau apriboti.",
+        "Kontrolinis sąrašas: patvirtinkite serverio ir agentų versijas; apribokite išorinę prieigą; atskirkite kūrimo ir produkcijos sistemas; suteikite diegimo paskyroms tik būtinas teises; įdiekite trumpalaikius prieigos duomenis, kur tai įmanoma; saugokite žurnalus atskirai nuo kūrimo serverio; tikrinkite išleidžiamų paketų vientisumą; reguliariai išbandykite atkūrimą. Šie principai taikomi ir kitoms CI/CD platformoms, net jeigu jos neturi nagrinėjamų „TeamCity“ pažeidžiamumų.",
+        "BlackCore išvada: programų kūrimo infrastruktūra turi būti vertinama kaip viena jautriausių organizacijos sistemų. Saugus diegimas prasideda ne produkcijos serveryje, o nuo patikrinto programos kodo, patikimos kūrimo aplinkos ir kontroliuojamų prieigos teisių. Jei nežinote, kokias klientų sistemas gali pasiekti jūsų automatizavimo infrastruktūra, pradėkite nuo šių ryšių inventorizacijos. Prireikus nepriklausomos gynybinės patikros, kreipkitės per BlackCore pagalbos formą."
+      ],
+      "sources": [
+        {
+          "name": "HOL – CVE-2026-111094 apžvalga, atnaujinta 2026-12-31",
+          "url": "https://hol.org/blog/cve-2026-111094-teamcity-rce-exploited"
+        },
+        {
+          "name": "JetBrains – oficialios CVE-2026-136858 pataisų ir patikros gairės",
+          "url": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858/"
+        },
+        {
+          "name": "Kanados kibernetinio saugumo centras – AV26-1224, atnaujinta 2026-12-10",
+          "url": "https://www.cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-cse-italijos-banku-paslaugu-sustabdymas",
       "published": "2026-12-31",
       "sourceDate": "2026-12-31",

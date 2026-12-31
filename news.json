@@ -2,6 +2,71 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-31-hanseatic-bank-it-tiekejo-incidentas",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-30",
+      "category": "Duomenų nutekėjimai",
+      "region": "Vokietija / ES",
+      "title": "„Hanseatic Bank“ incidentas: dėl išorinio IT tiekėjo nukentėjo klientų duomenys",
+      "summary": "Vokietijos bankas gruodžio 30 d. patvirtino kibernetinį incidentą, susijusį su išoriniu paslaugų teikėju. Bankas sustabdė dalį skaitmeninių paslaugų ir informavo paveiktus klientus.",
+      "body": [
+        "Gruodžio 30 d. Hamburge įsikūręs „Hanseatic Bank“ paskelbė, kad praėjusią savaitę savo IT infrastruktūroje aptiko su išoriniu paslaugų teikėju susijusią anomaliją. Atlikus tyrimą nustatyta, kad kibernetinis incidentas paveikė dalies klientų asmens duomenis.",
+        "Bankas išjungė internetinę bankininkystę, mobiliąją programėlę ir galimybę svetainėje teikti naujas paraiškas dėl finansinių produktų. Šiomis priemonėmis siekiama apriboti incidento poveikį, kol specialistai tęsia tyrimą.",
+        "Banko teigimu, paveikti klientai informuoti individualiai, nes duomenų apimtis gali skirtis. Tikslus nukentėjusiųjų skaičius ir išorinio tiekėjo tapatybė oficialiame pranešime nenurodyti. Gruodžio 30 d. turėtais duomenimis, bankas nebuvo nustatęs dėl šio incidento klientų patirtos finansinės žalos.",
+        "Apie incidentą informuota Vokietijos finansų priežiūros institucija „BaFin“ ir kompetentinga duomenų apsaugos institucija. Bankas taip pat pateikė pareiškimą policijai dėl nežinomų kaltininkų. Viešais duomenimis negalima nustatyti konkretaus įsilaužimo būdo ar kaltininkų.",
+        "Praktinė grėsmė klientams nesibaigia paslaugų išjungimu: bankas jau perspėja apie jo vardu siunčiamus netikrus laiškus, kuriuose prašoma atnaujinti paskyrą. Gavus tokį pranešimą nereikėtų spausti nuorodų, pateikti slaptažodžių ar vienkartinių patvirtinimo kodų. Informaciją tikrinkite savarankiškai atidarę oficialią banko svetainę ir stebėkite sąskaitų operacijas.",
+        "Lietuvos verslui šis incidentas primena, kad išorinių IT tiekėjų prieigos turi būti ribotos ir peržiūrimos, o sutartyse reikėtų numatyti greitą incidentų pranešimą ir paslaugų atkūrimo tvarką. Svarbu iš anksto turėti alternatyvų klientų aptarnavimo kanalą, jeigu pagrindinė skaitmeninė sistema tampa laikinai neprieinama."
+      ],
+      "sources": [
+        {
+          "name": "Hanseatic Bank – oficialus pranešimas, 2026-12-30",
+          "url": "https://www.hanseaticbank.de/services/presse/pressemitteilungen/it-sicherheitsvorfall"
+        },
+        {
+          "name": "Hanseatic Bank – oficialios rekomendacijos klientams",
+          "url": "https://www.hanseaticbank.de/informationen?itemId=19444"
+        },
+        {
+          "name": "teltarif.de – incidento apžvalga, 2026-12-30",
+          "url": "https://www.teltarif.de/hanseatic-bank-cyberangriff-kundendaten-online-banking-app/news/108833.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-praktinis-mokymas-el-pasto-persuntimo-patikra",
+      "published": "2026-12-31",
+      "sourceDate": "2026-07-17",
+      "category": "BlackCore analizė",
+      "region": "Lietuva / pasaulis",
+      "title": "Praktinis mokymas: kaip patikrinti, ar jūsų el. pašto dėžutė slapta nepersiunčia laiškų",
+      "summary": "Paskyros perėmimo pasekmės gali išlikti net pakeitus slaptažodį. BlackCore pateikia praktinę „Gmail“ ir „Microsoft 365“ pašto taisyklių bei prieigos patikrą.",
+      "body": [
+        "El. paštas smulkiojoje įmonėje dažnai yra svarbiausia skaitmeninė darbo priemonė. Jame saugomos sąskaitos, užsakymų patvirtinimai, susirašinėjimas su tiekėjais ir slaptažodžių atkūrimo pranešimai. Perimta pašto paskyra gali kelti pavojų ne tik susirašinėjimo privatumui, bet ir klientams, partneriams bei kitoms su ja susietoms paskyroms. Šis mokymas nėra pranešimas apie naują incidentą: jis parengtas pagal oficialias gamintojų saugumo rekomendacijas.",
+        "Kodėl neužtenka pakeisti slaptažodžio? Pašto sistemos leidžia automatiškai tvarkyti gaunamus laiškus, suteikti prieigą kitiems naudotojams ir susieti išorines programas. Šios teisėtos funkcijos gali būti panaudotos neteisėtai, jei iš pradžių buvo perimta paskyra. Nustatymai, papildomos prieigos ir dalis autentifikavimo seansų gali išlikti atskirai nuo slaptažodžio. Todėl vien naujo slaptažodžio sukūrimas neįrodo, kad pašalintos visos incidento pasekmės.",
+        "Pirmas žingsnis – patikrinkite savo „Gmail“ dėžutę kompiuterio naršyklėje. Atidarykite nustatymus ir pasirinkite visų nustatymų peržiūrą. Skiltyje „Filters and Blocked Addresses“ peržiūrėkite, ar atpažįstate visas taisykles ir jų paskirtį. Skiltyje „Forwarding and POP/IMAP“ patikrinkite bendrą persiuntimo konfigūraciją. Nepažįstamą nustatymą dokumentuokite ir, jei įtariate incidentą, kuo greičiau pasirūpinkite paskyros apsauga. Jei taisyklė priklauso teisėtai darbo sistemai, neskubėkite jos šalinti nepasitarę su administratoriumi.",
+        "Antras žingsnis – „Gmail“ skiltyje „Accounts and Import“ peržiūrėkite siuntėjo adresus bei kitus žmones, kuriems suteikta prieiga. Atskirai „Google“ paskyros saugumo skiltyje patikrinkite naujausius saugumo įvykius ir prijungtus įrenginius. Neatpažįstamus įrenginius atsiekite, o nereikalingas programų teises atšaukite. Patikrinkite, ar atkūrimo el. paštas ir telefono numeris priklauso jums, ir įjunkite dviejų žingsnių patvirtinimą. Nustatymų pavadinimai gali skirtis priklausomai nuo sąsajos kalbos ar paskyros tipo.",
+        "Trečias žingsnis – „Microsoft 365“. Naudotojas gali patikrinti „Outlook“ internetinės versijos pašto taisykles ir persiuntimo nustatymus, tačiau vien jų peržiūra nėra išsamus administratoriaus auditas. Įgaliotas administratorius turi papildomai patikrinti pašto dėžutės persiuntimą, visas gaunamų laiškų taisykles, įskaitant paslėptas, suteiktas prieigas ir programų leidimus. Jei įtariamas paskyros perėmimas, svarbu patikrinti prisijungimo bei pašto audito žurnalus, registruotus autentifikavimo metodus ir galimus neautorizuotus administravimo teisių pakeitimus. Naudokite tik savo organizacijos sistemas ir turimas teisėtas teises.",
+        "Hipotetinis pavyzdys: nedidelės Lietuvos internetinės parduotuvės darbuotojas pastebi, kad keli tiekėjo laiškai nebepasirodo įprastoje dėžutėje. Jis pakeičia slaptažodį, tačiau vėliau administratorius randa neatpažįstamą pašto taisyklę ir nepatvirtintą programos prieigą. Tai būtų pagrindas pradėti incidento tyrimą, o ne savaime įrodymas, kad pavogti visi susirašinėjimai. Įmonė išsaugo reikalingus žurnalus, sustabdo įtartiną prieigą, peržiūri paveiktus laiškus ir atskiru, iš anksto žinomu telefonu patikrina galimus mokėjimo rekvizitų pasikeitimus.",
+        "Ką daryti radus įtartinų požymių? Jeigu paskyrą administruoja įmonė, nedelsdami informuokite jos IT atsakingą asmenį. Iš patikimo įrenginio pakeiskite slaptažodį, nutraukite nebereikalingus seansus, pašalinkite neteisėtas prieigas ir patvirtinkite MFA metodus. Užfiksuokite įtartinų įvykių laiką ir reikalingus įrodymus, tačiau jų neplatinkite viešai. Jei buvo įtartinų mokėjimų, nedelsdami susisiekite su banku ir partneriais patikimais kanalais. Esant galimam asmens duomenų pažeidimui, įvertinkite pranešimo atsakingoms institucijoms prievoles su kompetentingais specialistais.",
+        "Įmonės kontrolinis sąrašas: 1) visos svarbios pašto paskyros turi MFA; 2) persiuntimo nustatymai ir filtrai patikrinti; 3) papildomos prieigos bei programų leidimai pagrįsti darbo poreikiu; 4) neatpažįstami įrenginiai ir seansai pašalinti; 5) vadovas žino, kas atsakingas už incidentus; 6) mokėjimo rekvizitų pakeitimai tikrinami nepriklausomu kanalu. Šią patikrą verta kartoti reguliariai, taip pat iškart po darbuotojų kaitos arba saugumo įspėjimo. Jei nėra patvirtinto incidento, vien neįprastas nustatymas turėtų būti tiriamas, o ne automatiškai laikomas nusikaltimo įrodymu.",
+        "BlackCore išvada: el. pašto saugumas apima ne vien prisijungimo momentą. Paskyra turi būti valdoma visą jos naudojimo laiką, o incidento atveju būtina patikrinti ir pačios dėžutės konfigūraciją. Jeigu nežinote, kaip saugiai įvertinti galimą pašto paskyros perėmimą ar organizuoti atkūrimą, kreipkitės per BlackCore pagalbos formą."
+      ],
+      "sources": [
+        {
+          "name": "Microsoft Learn – paskyros incidento valdymo gairės, atnaujinta 2026-07-17",
+          "url": "https://learn.microsoft.com/en-us/defender-office-365/responding-to-a-compromised-email-account"
+        },
+        {
+          "name": "Google – Gmail saugumo nustatymų patikros vadovas",
+          "url": "https://support.google.com/mail/answer/7036019?co=GENIE.Platform%3DDesktop&hl=en_1"
+        },
+        {
+          "name": "Google – pažeistos paskyros apsaugos gairės",
+          "url": "https://support.google.com/accounts/answer/6294825?hl=en"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-rfef-fenix-futbolo-licenciju-incidentas",
       "published": "2026-12-31",
       "sourceDate": "2026-12-30",

@@ -2,6 +2,64 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-magic-pass-klientu-duomenu-incidentas",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-30",
+      "category": "Duomenų nutekėjimai",
+      "region": "Šveicarija, Europa",
+      "title": "„Magic Pass“ kibernetinis incidentas: žiemos kelionių klientams kyla tikslinio sukčiavimo rizika",
+      "summary": "Šveicarijos slidinėjimo abonementų tiekėjas informavo klientus apie gruodžio 28–29 d. įvykusią neteisėtą prieigą prie duomenų. Galimai atskleista kontaktinė informacija gali būti panaudota apgaulingiems pranešimams apie mokėjimus ar pinigų grąžinimą.",
+      "body": [
+        "Gruodžio 30 d. „Magic Pass“ klientams išsiuntė pranešimą apie saugumo incidentą, įvykusį naktį iš gruodžio 28-osios į 29-ąją. Šveicarijos žiniasklaida pranešimą paskelbė gruodžio 30–31 d. Bendrovės teigimu, pašaliniai asmenys gavo prieigą prie duomenų, tačiau visas galimos duomenų vagystės mastas viešai neįvardytas.",
+        "Priklausomai nuo naudojimosi paslauga, galėjo būti atskleisti klientų vardai, pavardės, el. pašto adresai, telefono numeriai, pristatymo ir sąskaitų adresai. Pasak tiekėjo, gimimo datos, abonementų numeriai, QR kodai, slaptažodžiai ir mokėjimo informacija nebuvo paveikti. Bendrovė taip pat nurodė nesauganti kortelių ir banko sąskaitų duomenų.",
+        "„Magic Pass“ pranešė, kad išnaudotos techninės spragos pašalintos, abonementai tebėra galiojantys, o programėlė veikia įprastai. Incidentui valdyti sudaryta speciali komanda ir informuotos atsakingos institucijos. Viešai nepaskelbtas tikslus pažeidžiamumas ar patvirtintas paveiktų klientų skaičius.",
+        "Pagrindinis pavojus klientams – įtikinamas tikslinis sukčiavimas. Net neturėdami slaptažodžio ar banko duomenų, nusikaltėliai gali pasinaudoti asmens kontaktais ir žiniomis apie jo kelionę, kad apsimestų paslaugos teikėju. Tai galimo tolesnio piktnaudžiavimo scenarijus, o ne patvirtintų naujų apgaulių skaičius.",
+        "Klientams rekomenduojame nereaguoti į netikėtus prašymus sumokėti papildomą mokestį, atnaujinti abonementą ar patvirtinti grąžinimą per laiške esančią nuorodą. Prisijunkite prie paslaugos per savarankiškai atvertą oficialią programėlę arba svetainę ir ten patikrinkite pranešimą. Neatskleiskite vienkartinių prisijungimo kodų ir mokėjimo patvirtinimų.",
+        "BlackCore išvada: Lietuvos turizmo, bilietų ir abonementų verslams incidentas primena, kad kontaktiniai duomenys taip pat yra vertingas sukčių taikinys. Ribokite saugomų duomenų apimtį, reguliariai atnaujinkite klientų sistemas, o incidento atveju aiškiai informuokite klientus, kokių netikrų pranešimų jie turėtų saugotis."
+      ],
+      "sources": [
+        {
+          "name": "Watson / SDA-AWP – bendrovės pranešimo apžvalga, 2026-12-30",
+          "url": "https://www.watson.ch/wirtschaft/schweiz/465560396-magic-pass-von-cyberangriff-betroffen"
+        },
+        {
+          "name": "Le Temps / ATS – incidento apžvalga, 2026-12-31",
+          "url": "https://www.letemps.ch/cyber/cyberattaque-contre-magic-pass-des-donnees-de-clients-volees"
+        },
+        {
+          "name": "zentralplus – incidento apžvalga, 2026-12-31",
+          "url": "https://www.zentralplus.ch/news/magic-pass-gehackt-kundendaten-in-gefahr-2922076/"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-fronius-ransomware-incidentas",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-29",
+      "category": "Įsilaužimai",
+      "region": "Austrija, ES",
+      "title": "Austrijos „Fronius“ patvirtino išpirkos reikalaujančios programos ataką",
+      "summary": "Saulės energetikos ir pramoninės įrangos gamintojas gruodžio 29 d. patvirtino riboto masto kibernetinę ataką bei turto prievartavimo bandymą. Bendrovės teigimu, jos produktai ir pagrindinės paslaugos veikia, o šiuo metu nenustatyta poveikio klientų duomenims.",
+      "body": [
+        "Austrijos įmonė „Fronius“, gaminanti saulės elektrinių inverterius, suvirinimo ir kitą pramoninę įrangą, gruodžio 29 d. paskelbė oficialų pranešimą apie išpirkos reikalaujančios kenkėjiškos programos incidentą. Įmonė patvirtino ir susijusį nusikaltėlių bandymą išreikalauti išpirką.",
+        "Pasak gamintojo, saugumo specialistai greitai apribojo incidentą. Tęsiama paveiktų sistemų analizė bendradarbiaujant su išoriniais paslaugų teikėjais ir institucijomis. Gruodžio 30 d. apie įvykį taip pat informavo saulės energetikos sektoriaus leidinys „pv magazine“.",
+        "Remiantis bendrovės pranešime nurodyta tyrimo būkle, klientų duomenys nenukentėjo, o gaminiai ir pagrindinės paslaugos tebėra prieinami. Gamintojas nurodė, kad jo produktus naudojantiems klientams dėl šio incidento šiuo metu nereikia imtis papildomų veiksmų.",
+        "Neatskleista, kaip užpuolikai pateko į sistemas, kokie konkretūs vidiniai ištekliai buvo paveikti ar kokio dydžio išpirkos reikalauta. Taip pat nėra pagrindo teigti, kad buvo pažeisti klientų saulės elektrinių inverteriai arba jų valdymo funkcijos.",
+        "Lietuvos įmonėms, kurios naudoja pramoninę ar energetikos įrangą, verta iš anksto turėti jos tiekėjų kontaktų ir atsakingų administratorių sąrašą, žinoti, kurios funkcijos priklauso nuo debesijos paslaugų, bei patikrinti atsarginių kopijų ir veiklos tęstinumo procedūras. Tai bendros prevencinės priemonės, o ne papildomas gamintojo perspėjimas dėl šio incidento.",
+        "BlackCore rekomenduoja sekti tik oficialius gamintojo atnaujinimus ir neįdiegti tariamų avarinių pataisų, gautų iš nepažįstamų siuntėjų. Kol gamintojas nepaskelbė kitokių nurodymų, vien šis incidentas nėra pagrindas išjungti veikiančią klientų įrangą."
+      ],
+      "sources": [
+        {
+          "name": "Fronius – oficialus pranešimas, 2026-12-29",
+          "url": "https://www.fronius.com/en/cybersecurity/ongoing-containment-efforts-following-a-limited-ransomware-attack"
+        },
+        {
+          "name": "pv magazine – sektoriaus apžvalga, 2026-12-30",
+          "url": "https://www.pv-magazine.com/2026/12/30/fronius-confirms-limited-ransomware-attack-and-extortion-attempt/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-systancia-cyberelements-cve-2026-145722-145723",
       "published": "2026-12-31",
       "sourceDate": "2026-12-30",

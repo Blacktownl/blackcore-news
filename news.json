@@ -2,6 +2,59 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-31-coinbase-solana-indeliu-apskaitos-incidentas",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-29",
+      "category": "Pažeidžiamumai",
+      "region": "JAV / pasaulis",
+      "title": "„Coinbase“ dėl „Solana“ įmokų apskaitos spragos prarado apie 87,5 mln. JAV dolerių",
+      "summary": "Gruodžio 29 d. kriptoturto birža atskleidė, kad per Kalėdas išnaudota jos įmokų tikrinimo programinės įrangos klaida. Bendrovės teigimu, klientų lėšos nenukentėjo, o spraga jau ištaisyta.",
+      "body": [
+        "2026 m. gruodžio 25 d. „Coinbase“ užfiksavo neteisingai įskaitomas „Solana“ įmokas. Gruodžio 29 d. bendrovė paskelbė, kad incidento metu iš jos nuosavų lėšų pasisavinta preliminariai 87,5 mln. JAV dolerių. Tai nėra šiandien įvykęs incidentas – tai naujausio bendrovės viešo paaiškinimo duomenys.",
+        "Problema kilo dėl pačios biržos įmokų patvirtinimo programinės įrangos. Ji tam tikrais atvejais nepakankamai patikrino, ar gautas turtas iš tiesų priklauso biržos valdomai sąskaitai, todėl apskaitoje atsirasdavo realiai negautų įmokų. Bendrovė nurodo, kad neteisėtos prieigos prie jos sistemų nenustatyta.",
+        "Neatitikimą aptiko nepriklausoma likučių stebėjimo sistema. Reaguodama birža sustabdė paveiktų operacijų apdorojimą, užblokavo susijusias paskyras, ištaisė klaidą ir vėliau atkūrė paslaugą. Apie riziką ji informavo ir kitus kriptoturto rinkos dalyvius. Tyrimas bei pastangos susigrąžinti lėšas tęsiami.",
+        "„Coinbase“ teigia, jog incidentas nepaveikė klientų turto ar paskyrų; klientams papildomų veiksmų dėl šio konkretaus incidento atlikti nereikia. Vis dėlto verta saugotis nepageidaujamų pasiūlymų tariamai kompensuoti nuostolius, atkurti paskyrą ar perkelti lėšas į „saugią“ piniginę. Informaciją tikrinkite prisijungę per įprastą oficialią platformos svetainę arba programėlę.",
+        "BlackCore rekomendacija įmonėms, kurios automatiškai įskaito mokėjimus, prenumeratas ar klientų balansus: atskirai tikrinkite mokėjimo patvirtinimą ir realų lėšų gavimą, reguliariai palyginkite sistemos apskaitą su nepriklausomu mokėjimų šaltiniu, išbandykite nestandartinių operacijų scenarijus testavimo aplinkoje ir numatykite galimybę sustabdyti išmokas atsiradus reikšmingam neatitikimui. Tai svarbu ne tik kriptoturto platformoms, bet ir elektroninei prekybai."
+      ],
+      "sources": [
+        {
+          "name": "Coinbase – oficialus pranešimas (2026-12-29)",
+          "url": "https://www.coinbase.com/en-sg/blog/update-on-our-december-25-2026-incident"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-japonijos-mynaportal-duomenu-incidentas",
+      "published": "2026-12-31",
+      "sourceDate": "2026-12-25",
+      "category": "Duomenų nutekėjimai",
+      "region": "Japonija",
+      "title": "Japonijos „Mynaportal“ incidentas: galėjo būti atskleisti apie 300 tūkst. žmonių duomenys",
+      "summary": "Japonijos skaitmeninių paslaugų agentūra patvirtino neteisėtą prieigą prie dalies elektroninių prašymų sistemų. Tyrėjai vertina galimą asmens duomenų nutekėjimą, o dalis valstybės paslaugų laikinai sustabdyta.",
+      "body": [
+        "Japonijos skaitmeninių paslaugų agentūra gruodžio 25 d. pranešė apie neteisėtą prieigą prie elektroninių prašymų ir įmonių steigimo paslaugų, susietų su valdžios portalu „Mynaportal“. Pranešimas atnaujintas gruodžio 28 d. Incidentas tiriamas nuo gruodžio 19 d., kai sistemoje pastebėta neįprastų klaidų.",
+        "Agentūros preliminariu vertinimu, galėjo būti paveikti maždaug 300 tūkst. asmenų vardai, adresai ir kita informacija. Tarp galimai atskleistų duomenų yra apie 9 tūkst. nacionalinių identifikavimo numerių ir apie 11 tūkst. banko sąskaitų numerių. Šie skaičiai dar gali keistis, o galimo nutekėjimo nereikėtų tapatinti su patvirtintu visų šių duomenų paviešinimu.",
+        "Tiriant incidentą sustabdytos kai kurios elektroninio dokumentų teikimo paslaugos, tarp jų pasų paraiškos, pensijų procedūros ir įmonių steigimo paslaugos. Sistemos naudotojai buvo nukreipti alternatyviais prašymų pateikimo būdais. Agentūra tikisi sustabdytas funkcijas atkurti 2027 m. sausį; tiksli data nepaskelbta.",
+        "Iki oficialaus pranešimo atnaujinimo agentūra nebuvo patvirtinusi galimai atskleistų duomenų panaudojimo papildomai žalai padaryti. Vis dėlto asmens vardas, adresas ar informacija apie pateiktą prašymą gali padėti sukčiams įtikinamiau apsimesti valstybės institucijų darbuotojais.",
+        "Lietuvos gyventojams ši istorija primena, kad tikslūs asmeniniai duomenys laiške ar skambutyje savaime neįrodo siuntėjo tapatybės. Gavę netikėtą pranešimą apie dokumento galiojimą, prašymą patikslinti sąskaitą ar būtinybę prisijungti, patikrinkite informaciją atskiru kanalu. Neatskleiskite vienkartinių prisijungimo patvirtinimo kodų ir nespauskite nepatikrintų nuorodų.",
+        "BlackCore rekomenduoja elektroninių paslaugų operatoriams inventorizuoti ne tik pateiktus, bet ir nebaigtus pildyti prašymus, nustatyti jų saugojimo terminus, riboti sistemų tarpusavio prieigą ir reguliariai tikrinti įvykių žurnalus. Paslaugos tęstinumo planas turėtų numatyti alternatyvų klientų aptarnavimą, jei paveiktą sistemą tektų izoliuoti."
+      ],
+      "sources": [
+        {
+          "name": "Japonijos skaitmeninių paslaugų agentūra (2026-12-25, atnaujinta 2026-12-28)",
+          "url": "https://www.digital.go.jp/en/press/20261225_01"
+        },
+        {
+          "name": "BleepingComputer (2026-12-28)",
+          "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-rpg-stealer-macos-netikro-chrome-atakos-anatomija",
       "published": "2026-12-31",
       "sourceDate": "2026-12-29",

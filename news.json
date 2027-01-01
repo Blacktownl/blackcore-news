@@ -2,6 +2,60 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-02-metricool-klientu-mokejimu-duomenu-incidentas",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "Duomenų nutekėjimai",
+      "region": "Ispanija / tarptautinė",
+      "title": "„Metricool“ incidentas: nukopijuoti mokymų svetainės ir klientų mokėjimų duomenys",
+      "summary": "Socialinių tinklų valdymo platforma informavo klientus apie gruodį įvykusį duomenų saugumo pažeidimą. Įmonėms reikėtų saugotis apgaulingų prenumeratos ir sąskaitų pranešimų.",
+      "body": [
+        "2027 m. sausio 1 d. „FrenchBreaches“ paskelbė informaciją, pagrįstą „Metricool“ klientams išsiųstu saugumo pranešimu. Ispanijos duomenų incidentų stebėsenos svetainė „Brechas.es“ taip pat aprašė šį pranešimą. Tai gruodžio mėnesio incidentas, o ne naujas sausio 1 d. įsilaužimas.",
+        "Gruodžio 15 d. neteisėtai pasiekta nuo pagrindinės aplikacijos atskirta mokymų svetainė ir nukopijuota jos duomenų bazė. Gruodžio 19 d. buvo atsisiųsta klientų mokėjimų informacija. Bendrovės pranešimo duomenimis, incidentas aptiktas gruodžio 21 d., o klientai pradėti informuoti gruodžio 30 d.",
+        "Priklausomai nuo naudotos paslaugos, tarp paveiktų duomenų gali būti kontaktinė informacija, mokymų istorija, įmonių rekvizitai, prenumeratų informacija ir mokėjimų kvitai. Pranešime nurodoma, kad neskelbiamas klientų skaičius, o pilni kortelių numeriai, CVC kodai bei banko sąskaitų duomenys nebuvo atskleisti. Poveikis gali apimti ir mokėjusius klientus, nesinaudojusius mokymų svetaine.",
+        "Pranešime taip pat aprašyti bandymai prisijungti prie naudotojų paskyrų pasitelkiant dalį el. pašto adresų, tačiau sėkmingų prisijungimų bendrovė nepatvirtino. Nurodoma, kad pažeidimas ištaisytas, mokymų svetainė išjungta, susiję prieigos raktai atšaukti, informuota Ispanijos duomenų apsaugos institucija. BlackCore nerado tiesiogiai viešai paskelbto bendrovės incidento pranešimo, todėl faktai priskiriami žiniasklaidos aprašytam klientų pranešimui.",
+        "Lietuvos įmonėms, naudojančioms socialinių tinklų automatizavimą, svarbu patikrinti paskyros prisijungimų istoriją ir aktyvias integracijas, jei tokios funkcijos prieinamos. Įjunkite kelių veiksnių autentifikavimą platformoje, kai jis palaikomas, ir su ja susietoje el. pašto paskyroje. Mokėjimų prašymus tikrinkite prisijungę savarankiškai, o ne per atsiųstą nuorodą.",
+        "BlackCore rekomenduoja įmonėse įvertinti ir pagalbinių svetainių bei mokymų portalų saugumą. Atskira aplikacija nebūtinai reiškia atskirus klientų duomenis arba saugiai apribotą prieigą prie mokėjimų sistemos. Peržiūrėkite tokių sistemų prieigos teises, duomenų saugojimo apimtį ir žurnalų stebėseną."
+      ],
+      "sources": [
+        {
+          "name": "FrenchBreaches – klientų saugumo pranešimo apžvalga, 2027-01-01",
+          "url": "https://frenchbreaches.com/blog/metricool-cyberattaque-fuite-donnees-paiement-clients"
+        },
+        {
+          "name": "Brechas.es – 2026-12-30 klientų pranešimo apžvalga",
+          "url": "https://brechas.es/brecha/metricool-2026-12-30/"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-accor-viesbuciu-rezervaciju-duomenu-incidentas",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "Duomenų nutekėjimai",
+      "region": "Prancūzija / tarptautinė",
+      "title": "„Accor“ viešbučių rezervacijų incidentas: keliautojams kyla tikslinio sukčiavimo rizika",
+      "summary": "Klientams išplatintame pranešime nurodoma, kad gruodžio pabaigoje neteisėtai pasiekta dalis viešbučių rezervacijų. Net tikslūs kelionės duomenys žinutėje nėra įrodymas, kad ją atsiuntė tikras viešbutis.",
+      "body": [
+        "2027 m. sausio 1 d. Prancūzijos kibernetinio saugumo leidiniai „FrenchBreaches“ ir „Cyberattaque.org“ paskelbė informaciją apie viešbučių grupės „Accor“ klientams siųstą saugumo pranešimą. Jame nurodyta, kad gruodžio 28–29 d. pašalinis asmuo neteisėtai pasiekė ribotą dalį rezervacijų, o incidentas aptiktas gruodžio 29 d.",
+        "Priklausomai nuo konkrečios rezervacijos, paveikta informacija galėjo apimti kontaktinius duomenis, viešbučio pavadinimą, viešnagės laikotarpį, rezervacijos numerį, lojalumo programos informaciją, mokėjimo sumą ir užmaskuotus kortelių numerius. Pranešime teigiama, kad slaptažodžiai nebuvo paveikti. Tikslus nukentėjusių klientų skaičius, šalys ir viešbučių sąrašas nepaskelbti.",
+        "Remiantis klientams skirto pranešimo apžvalgomis, bendrovė sustabdė incidentui reikšmingą paslaugą, sugriežtino prieigą, įdiegė pataisą ir informavo kompetentingą duomenų apsaugos instituciją. Patvirtinta neteisėta prieiga, tačiau duomenų nukopijavimo faktas pranešime aiškiai neįvardytas. Tiesioginio viešo bendrovės pareiškimo BlackCore nerado.",
+        "Keliautojams iš Lietuvos didžiausias praktinis pavojus yra apgaulingi pranešimai apie tariamą rezervacijos patvirtinimą, mokėjimo trūkumą arba atšaukimą. Viešbučių klientai jau pranešė apie įtartinas žinutes, tačiau tiesioginis jų ryšys su šiuo incidentu dar nenustatytas.",
+        "Gavę netikėtą mokėjimo prašymą, atverkite užsakymą per oficialią programėlę arba svetainę. Susisiekite su viešbučiu naudodami savarankiškai surastus oficialius kontaktus. Niekam neperduokite autentifikavimo kodų, o įvedę kortelės duomenis į įtartiną svetainę nedelsdami kreipkitės į banką.",
+        "BlackCore primena: turizmo verslams verta iš anksto susitarti dėl vienareikšmės mokėjimų tvarkos, apriboti prieigą prie rezervacijų ir informuoti klientus, kokiais kanalais jie niekada nebus prašomi mokėti. Žinutei patikrinti nepakanka vien joje pateikto teisingo užsakymo numerio."
+      ],
+      "sources": [
+        {
+          "name": "FrenchBreaches – klientų pranešimo apžvalga, 2027-01-01",
+          "url": "https://frenchbreaches.com/alertes/accor-piratage-reservations-hotels-donnees-clients-myd9jlrtvhazondlky"
+        },
+        {
+          "name": "Cyberattaque.org – incidento apžvalga, 2027-01-01",
+          "url": "https://www.cyberattaque.org/cyberattaque-chez-accor-les-reservations-des-clients-du-geant-hotelier-exposees/"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-suez-prancuzijos-vandens-klientu-portalu-incidentas",
       "published": "2027-01-02",
       "sourceDate": "2027-01-01",

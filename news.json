@@ -2,6 +2,68 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-meilisearch-cloud-pagrindiniu-raktu-incidentas",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-31",
+      "category": "Duomenų nutekėjimai",
+      "region": "Pasaulis / ES",
+      "title": "„Meilisearch Cloud“ patvirtino pagrindinių projektų raktų vagystę: klientams būtina juos pakeisti",
+      "summary": "Gruodžio 31 d. paieškos paslaugos tiekėjas aptiko neteisėtą prieigą prie vidinių sistemų ir patvirtino pagrindinių projektų raktų nutekėjimą. Saugumo sumetimais ribojamas duomenų keitimas, o klientai turi pasirūpinti raktų atnaujinimu.",
+      "body": [
+        "2026 m. gruodžio 31 d. 20.59 val. Lietuvos laiku „Meilisearch Cloud“ paskelbė apie incidentą, per kurį išorinis naudotojas neteisėtai pasiekė vidines sistemas ir išgabeno duomenų, įskaitant debesijos projektų pagrindinius raktus. Bendrovės teigimu, neteisėta prieiga sustabdyta, tačiau tyrimas dar tęsiamas.",
+        "Meilisearch naudojama produktų, dokumentų ir kitos informacijos paieškai svetainėse bei verslo aplikacijose. Nutekėjęs pagrindinis raktas yra ypač jautrus, nes skirtas plačioms sistemos valdymo teisėms. Bendrovė kol kas nepaskelbė, kiek konkrečių klientų duomenų buvo pasiekta ar pakeista.",
+        "Kaip apsaugos priemonę tiekėjas paskelbė pervedantis projektus į tik skaitymo režimą. Pagal pranešimą paieškos užklausos turėtų veikti, tačiau naujų dokumentų pridėjimas, esamų duomenų ir nustatymų atnaujinimas ribojamas. Įmonėms tai gali reikšti, kad paieškoje laikinai rodomos pasenusios prekių kainos, likučiai ar katalogo įrašai.",
+        "Klientams reikėtų vadovautis incidento pranešimu ir nedelsiant organizuoti pagrindinio rakto pakeitimą. Jei to padaryti savarankiškai nepavyksta, kreiptis į oficialią tiekėjo pagalbą per valdymo sąsają. Įprastoje dokumentacijoje nurodyta, kad pakeitus pagrindinį raktą ankstesni API raktai tampa negaliojantys, todėl būtina suplanuoti integracijų atnaujinimą.",
+        "Tiekėjas teigia, kad klientų sukonfigūruoti išorinių teksto vektorizavimo paslaugų API raktai, pavyzdžiui, OpenAI, šiame incidente nenutekėjo. Vien dėl šio pranešimo jų keisti nereikalaujama. Vis dėlto įmonės turėtų įvertinti savo integracijų žurnalus, prieigos teises ir neįprastus paieškos indeksų pakeitimus.",
+        "BlackCore rekomenduoja pirmiausia pakeisti kompromituotus raktus, patikrinti susijusias aplikacijas ir įsitikinti, kad senieji raktai nebeveikia. Atkūrus rašymo prieigą, išbandyti duomenų sinchronizaciją ir palyginti paieškos indeksą su patikimu pirminiu duomenų šaltiniu."
+      ],
+      "sources": [
+        {
+          "name": "Meilisearch – oficialus incidento pranešimas, 2026-12-31",
+          "url": "https://status.meilisearch.com/en/incident/1171339"
+        },
+        {
+          "name": "Meilisearch – oficialios pagrindinio rakto keitimo gairės",
+          "url": "https://www.meilisearch.com/docs/resources/self_hosting/security/resetting_master_key"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-fortiguard-netikri-atnaujinimai-narsykles-pletiniai-atakos-anatomija",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-29",
+      "category": "BlackCore analizė",
+      "region": "Brazilija / Pasaulis",
+      "title": "Atakos anatomija: netikri „Microsoft“ atnaujinimai ir kenkėjiški naršyklių plėtiniai, taikantys į finansines paskyras",
+      "summary": "„FortiGuard Labs“ 2026 m. gruodžio 29 d. dokumentavo daugiapakopę „Windows“ kenkėjiškos programos kampaniją. BlackCore nagrinėja, kodėl naršyklės apsauga svarbi net naudojant dviejų veiksnių autentifikavimą.",
+      "body": [
+        "Naršyklė mažoje įmonėje dažnai atstoja beveik visą darbo vietą: joje atidaromas bankas, elektroninis paštas, klientų duomenys, prekių valdymo sistemos ir sąskaitos. Todėl jos kompromitavimas gali paveikti kelias iš pažiūros nesusijusias paslaugas vienu metu. Gruodžio 29 d. paskelbta „FortiGuard Labs“ analizė yra konkretus pavyzdys, kodėl saugumas neturėtų apsiriboti vien stipriu slaptažodžiu.",
+        "Kas dokumentuota. Tyrėjai aptiko „Windows“ aplinkai pritaikytą kenkėjiškų programų grandinę, kurios elementai imituoja „Microsoft“ programinę įrangą. Paleidus analizuotą pradinį scenarijų, rodomas klaidinantis portugališkas pranešimas apie nesuderinamą ar sugadintą failą. Viešame tyrime nepateikta patvirtinto nukentėjusių asmenų skaičiaus ar visų būdų, kuriais pradinis failas pasiekė naudotojus. Tai reiškia, kad negalime konkretaus platinimo kanalo skelbti kaip nustatyto fakto.",
+        "Techninis principas. Tyrėjai nustatė kelių skirtingų komponentų grandinę, kuri galiausiai įdiegia kenksmingą naršyklės plėtinį ir palieka priemones veiklai išlaikyti po kompiuterio paleidimo iš naujo. Konfigūracija apima finansines paslaugas, elektroninę prekybą, paštą bei kitus interneto išteklius. Plėtinio analizė parodė galimybę rinkti sesijų slapukus, ekrano vaizdus, įvedamus PIN ir vienkartinius kodus. Atskiro nuotolinio valdymo modulio veikimas realiu laiku tyrėjams nebuvo tiesiogiai stebimas: jo numanomos galimybės nustatytos iš programinio kodo.",
+        "Konceptuali atakos schema gynybai: klaidinanti programinė įranga → pažeisto įrenginio aplinka → nepageidaujamas naršyklės plėtinys → jautrios naršymo informacijos rizika → galimas paskyrų perėmimas. Kiekvienoje grandyje yra galimybė sutrukdyti žalai: kontroliuojami diegimai, galinių įrenginių apsauga, leidžiamų plėtinių sąrašas, prisijungimų stebėsena ir greitas sesijų atšaukimas. Ne visi šie etapai būtinai baigiasi sėkminga vagyste.",
+        "Kodėl vien MFA nepakanka. Daugiaveiksnis autentifikavimas gerokai sumažina slaptažodžių vagystės riziką, tačiau jau patvirtinta naršymo sesija taip pat yra jautri. Jei darbo įrenginys nepatikimas, net teisėtas prisijungimas gali tapti rizikingas. Tai nėra priežastis atsisakyti MFA: priešingai, reikia ją derinti su saugiu įrenginiu, sesijų kontrole ir atskiru svarbių operacijų patvirtinimu.",
+        "Hipotetinis pavyzdys. Įsivaizduokime Lietuvos elektroninės parduotuvės darbuotoją, tame pačiame kompiuteryje tvarkantį prekes, priimantį laiškus ir darantį pavedimus. Jis pamato neaiškų programos klaidos langą ir grįžta prie darbo. Jeigu kompiuteryje tuo metu atsirastų neleistinas plėtinys, įmonės vadovui būtų svarbu vertinti ne tik konkretaus banko prisijungimą, bet ir pašto, administravimo bei kitų sistemų sesijas. Tai iliustracija, o ne šio tyrimo metu patvirtintas incidentas Lietuvoje.",
+        "Praktinė patikra įmonėje. Suskaičiuokite, kuriuose kompiuteriuose darbuotojai tvarko pinigus, klientų duomenis arba administruoja svetaines. Per naršyklės plėtinių valdymo meniu sutikrinkite jų sąrašą su iš anksto patvirtintomis programomis. Peržiūrėkite kiekvieno būtino plėtinio prieigą prie svetainių ir susiaurinkite ją iki darbo poreikių. Neatpažįstamą plėtinį izoliuokite tyrimui, užfiksuodami jo pavadinimą, identifikatorių ir aptikimo laiką. Patikrinkite, ar visuose įrenginiuose veikia apsaugos stebėsena ir ar atnaujinimai gaunami oficialiais kanalais.",
+        "Įtarus užkrėtimą, iš pažeisto kompiuterio daugiau nesijunkite prie svarbių sistemų. Atjunkite įrenginį nuo tinklo, saugiai išsaugokite incidento požymius ir susisiekite su savo IT specialistu. Iš patikimo įrenginio peržiūrėkite aktyvias paskyrų sesijas, atšaukite įtartinas sesijas, pakeiskite galimai atskleistus prisijungimo duomenis ir patikrinkite, ar nebuvo pakeisti paskyrų atkūrimo nustatymai. Jei kilo rizika finansams, susisiekite su banku oficialiu kanalu.",
+        "Kontrolinis sąrašas vadovui: patvirtintas naršyklių plėtinių sąrašas; tik būtinos prieigos teisės; oficialūs atnaujinimų kanalai; reguliarus galinių įrenginių tikrinimas; MFA svarbiausioms sistemoms; banko operacijų nepriklausomas patvirtinimas; žinomas incidentų kontaktas; išbandytas paskyrų sesijų atšaukimo procesas. Atsakingam darbuotojui skirkite konkrečią patikros datą ir fiksuokite rezultatus, kad kontrolė nebūtų vien deklaracija.",
+        "BlackCore išvada. Ši kampanija primena, kad apsaugoti paskyrą neįmanoma ignoruojant įrenginį, kuriuo prie jos jungiamasi. Mažai įmonei didžiausią praktinę vertę suteiks ne naujų apsaugos priemonių gausa, o patikrinama kontrolė: žinoti, kas įdiegta, kam suteikta prieiga ir kaip sustabdyti incidentą. Jei neturite galimybių savarankiškai patikrinti darbo vietų ar nustatyti galimo užkrėtimo apimties, kreipkitės per BlackCore Pagalbos formą."
+      ],
+      "sources": [
+        {
+          "name": "FortiGuard Labs – pirminis kampanijos tyrimas, 2026-12-29",
+          "url": "https://www.fortinet.com/blog/threat-research/portuguese-pop-up-campaign-uses-browser-extensions-to-steal-financial-data"
+        },
+        {
+          "name": "The Hacker News – 2027-01-01 grėsmių apžvalga",
+          "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+        },
+        {
+          "name": "Google Chrome – oficialios plėtinių valdymo gairės",
+          "url": "https://support.google.com/chrome/answer/2664769?hl=en-en"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-foxit-admin-console-entra-incidentas",
       "published": "2027-01-01",
       "sourceDate": "2026-12-31",

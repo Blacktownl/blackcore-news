@@ -2,6 +2,59 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-woolworths-kibernetiniu-incidentu-pardavimu-poveikis",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-31",
+      "category": "Įsilaužimai",
+      "region": "Australija ir Naujoji Zelandija",
+      "title": "„Woolworths“ kibernetiniai incidentai sumažino pardavimus maždaug milijardu Australijos dolerių",
+      "summary": "Gruodžio 31 d. prekybos grupė paskelbė naujus duomenis apie gruodžio kibernetinių incidentų poveikį. Nors svarbiausios sandėlių ir valdymo sistemos jau veikia, internetinė prekyba dar nevisiškai atkurta.",
+      "body": [
+        "2026 m. gruodžio 31 d. prekybos grupė „Woolworths“ Australijos vertybinių popierių biržai pranešė, kad gruodžio 8–30 dienomis kibernetinių incidentų poveikis pardavimams siekė apie 1 mlrd. Australijos dolerių. Tai pardavimų sumažėjimo įvertis, o ne galutinis grynasis finansinis nuostolis. Apie pačius incidentus bendrovė pirmą kartą informavo gruodžio 4 ir 8 dienomis.",
+        "Didžiausias pardavimų sutrikimas užfiksuotas prieš Kalėdas, kai išaugo pirkėjų paklausa, o prekių prieinamumas buvo ribotas. Bendrovės duomenimis, SAP, sandėlių valdymo sistemos ir pagrindinė veiklos debesijos infrastruktūra gruodžio pabaigoje jau veikė. Visų pagrindinių mažmeninės prekybos sistemų veikimą planuojama atkurti iki sausio pabaigos.",
+        "Gruodžio 31 d. klientams Australijoje vėl tapo įmanoma svetainėje peržiūrėti produktus ir kainas, bet visavertę internetinę prekybą bendrovė tikisi atkurti iki sausio pabaigos. Galutinis finansinio pusmečio poveikis bus patikslintas ne vėliau kaip skelbiant vasario rezultatus.",
+        "Lietuvos prekybos įmonėms šis incidentas svarbus dėl tarpusavyje susijusių sistemų rizikos. Sustojusi užsakymų, sandėlio ar prekių apskaitos sistema gali paralyžiuoti ir fizinę prekybą, net jei darbuotojai vis dar gali aptarnauti klientus. Atkūrimas turi apimti ne vien svetainės veikimą, bet ir duomenų apsikeitimą tarp visų grandžių.",
+        "BlackCore rekomenduoja įmonėms iš anksto aprašyti, kaip priimti užsakymus, patikrinti likučius, išduoti prekes ir sutikrinti mokėjimus sutrikus pagrindinėms sistemoms. Atsargines kopijas laikykite atskirai nuo gamybinės aplinkos, reguliariai išbandykite atkūrimą izoliuotoje sistemoje ir numatykite, kas atsakingas už kiekvienos kritinės paslaugos paleidimą."
+      ],
+      "sources": [
+        {
+          "name": "Woolworths Group – oficialus pranešimas, 2026-12-31",
+          "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-31-dec-update-on-Woolworths-Group-cyber-incidents.html"
+        },
+        {
+          "name": "Australijos vertybinių popierių birža – bendrovės pranešimas, 2026-12-31",
+          "url": "https://announcements.asx.com.au/asxpdf/20261231/pdf/078ch9sbwxfsw7.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-openssh-10-7-saugumo-pataisos",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-28",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis",
+      "title": "„OpenSSH 10.7“ saugumo pataisos: serverių administratoriams reikėtų peržiūrėti atnaujinimų planus",
+      "summary": "Gruodžio 28 d. išleista „OpenSSH 10.7“ versija taiso daugybę kliento ir serverio saugumo problemų. Projekto kūrėjai ketina dažniau skelbti pataisas, nes dirbtinio intelekto įrankiai spartina spragų aptikimą.",
+      "body": [
+        "„OpenSSH“ kūrėjai 2026 m. gruodžio 28 d. išleido 10.7 versiją, kurioje ištaisytas itin didelis skaičius klaidų. Sausio 1 d. šį leidimą taip pat išskyrė „The Hacker News“. SSH naudojamas saugiam nuotoliniam serverių administravimui ir failų perdavimui, todėl pataisos aktualios svetainių prieglobos paslaugoms, debesijos infrastruktūrai ir IT specialistams.",
+        "Oficialiame leidimo aprašyme įvardytos saugumo problemos, susijusios su kliento atminties valdymu, „Kerberos“ autentifikavimo patikromis ir serverių tapatybės tikrinimu per DNS. Dalis jų susijusi su nestandartiniais nustatymais arba konkrečiomis naudojimo aplinkybėmis. Vien pataisų paskelbimas savaime nereiškia, kad visos ankstesnės versijos vienodai pažeidžiamos ar kad patvirtintos masinės atakos.",
+        "Projekto komanda nurodė, kad vis dažniau gauna DI priemonėmis aptiktų saugumo problemų pranešimų. Kai kurias klaidas nepriklausomai randa keli tyrėjai, todėl nuspręsta kol kas dažniau išleisti pataisas, užuot laukus kito suplanuoto leidimo.",
+        "Atnaujinimas taip pat numato pasirengimą pokvantinei kriptografijai ir tolesnį senesnių kriptografinių mechanizmų atsisakymą. Organizacijoms, kurios naudoja seną automatiką arba įrenginius su ribotu SSH suderinamumu, svarbu patikrinti, ar po atnaujinimo veiks būtinos integracijos.",
+        "BlackCore rekomenduoja inventorizuoti ne tik SSH serverius, bet ir klientus. Patikrinkite savo operacinės sistemos platintojo saugumo biuletenius: pataisos gali būti perkeltos ir į senesnės numeracijos paketus. Atnaujinimą pirmiausia išbandykite kontroliuojamoje aplinkoje, išsaugokite konfigūraciją ir pasirūpinkite alternatyviu administravimo kanalu, kad netyčia neprarastumėte prieigos prie serverio.",
+        "Papildomai peržiūrėkite, kuriems darbuotojams ir sistemoms SSH iš tiesų reikalingas, ribokite administravimo prieigą pagal tinklą ir naudotojų teises, naudokite patikimus autentifikavimo metodus bei stebėkite neįprastus prisijungimus. Neignoruokite įspėjimų apie netikėtai pasikeitusią serverio tapatybę: ją patikrinkite nepriklausomu būdu."
+      ],
+      "sources": [
+        {
+          "name": "OpenSSH – oficialios 10.7 leidimo pastabos, 2026-12-28",
+          "url": "https://www.openssh.org/txt/release-10.7"
+        },
+        {
+          "name": "The Hacker News – 2027-01-01 apžvalga",
+          "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html?hl=en&m=1"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-makalius-kelioniu-rezervaciju-duomenu-nutekejimas",
       "published": "2027-01-01",
       "sourceDate": "2026-12-30",

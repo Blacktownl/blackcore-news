@@ -2,6 +2,63 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-anthropic-claude-sift-pokalbiu-pavadinimai",
+      "published": "2027-01-01",
+      "sourceDate": "2027-01-01",
+      "category": "Privatumas",
+      "region": "Pasaulis / ES",
+      "title": "„Anthropic“ patvirtino: „Claude“ pokalbių pavadinimai buvo perduodami išorės tiekėjui „Sift“",
+      "summary": "DI bendrovė pripažino, kad sukčiavimo prevencijos tiekėjui netyčia perduodavo daugiau informacijos, nei šiam reikėjo. Tai paveikė ir verslo planų naudotojus, tačiau, bendrovės teigimu, visi pokalbiai perduoti nebuvo.",
+      "body": [
+        "2027 m. sausio 1 d. atnaujintame oficialiame pranešime „Anthropic“ paaiškino, kad bendrovei „Sift“, teikiančiai sukčiavimo prevencijos paslaugas, buvo netyčia perduodami „Claude“ pokalbių, projektų ir sukurtų artefaktų pavadinimai. Tai naujai atskleista privatumo problema, atskira nuo anksčiau BlackCore aprašyto „Umber Finch“ įrenginių tikrinimo bandymo.",
+        "Pokalbių pavadinimų perdavimas apėmė interneto ir kompiuterinės „Claude“ programėlės naudotojus nuo 2024 m. birželio iki 2026 m. gruodžio, įskaitant verslo planus. Kai kurios „Claude Code“ ir „Claude Duet“ aplinkos taip pat buvo paveiktos dalį 2026 metų. Bendrovės teigimu, šis pavadinimų perdavimas neapėmė „Claude API“ ar terminale naudojamo „Claude Code“.",
+        "Pavadinimas gali atskleisti projekto esmę arba net originalios užklausos fragmentą. Tam tikri puslapių adresai taip pat galėjo turėti užklausos tekstą, o ribotais atvejais, kai naudotojas buvo suteikęs leidimą, galėjo būti perduodami mobiliojo įrenginio vietos duomenys. „Anthropic“ teigia, kad visi pokalbiai nebuvo perduoti, o „Sift“ patikino nenaudojanti pavadinimų modeliams mokyti.",
+        "Bendrovė pranešė taisanti problemą, organizuojanti atitinkamos informacijos pašalinimą iš tiekėjo sistemų ir tikrinanti kitus duomenų tvarkymo tiekėjus. Kol kas nereikėtų laikyti paskelbto šalinimo plano įrodymu, kad visi duomenys jau pašalinti, ar šio įvykio vadinti išorinio įsilaužimo atveju.",
+        "„Anthropic“ rekomenduoja atnaujinti mobiliąją programėlę bent iki 1.260709 versijos, perkrauti kompiuterinę programėlę ir atnaujinti atvertus naršyklės skirtukus. BlackCore papildomai rekomenduoja peržiūrėti vietos nustatymo leidimus ir neįrašyti slaptažodžių, klientų duomenų ar konfidencialių projektų pavadinimų į DI pokalbius be aiškiai nustatytos duomenų tvarkymo tvarkos.",
+        "Įmonėms verta įvertinti, kokius jautrius duomenis darbuotojai galėjo pateikti paveiktose aplinkose, ir prireikus kreiptis į tiekėją dėl savo organizacijos duomenų. Jeigu užklausose galėjo būti įrašyta aktyvių prisijungimo paslapčių, jas saugiau pakeisti. Vien pokalbio turinio šifravimas savaime nepašalina visų metaduomenų privatumo rizikų."
+      ],
+      "sources": [
+        {
+          "name": "Claude Help Center – oficialus pranešimas, atnaujintas 2027-01-01",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        },
+        {
+          "name": "The Hacker News – 2027-01-01 incidento apžvalga",
+          "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-relay-protocol-binance-wallet-saugumo-incidentas",
+      "published": "2027-01-01",
+      "sourceDate": "2027-01-01",
+      "category": "Įsilaužimai",
+      "region": "Pasaulis",
+      "title": "„Relay Protocol“ sustabdė paslaugas po saugumo incidento: „Binance Wallet“ apribojo susijusias operacijas",
+      "summary": "Tarp skirtingų blokų grandinių kriptoturtą perkeliančios paslaugos teikėjas pranešė apie saugumo incidentą. „Binance Wallet“ sustabdė susijusius pervedimo maršrutus, o galutinis nuostolių mastas dar nenustatytas.",
+      "body": [
+        "2027 m. sausio 1 d. „Reuters“, remdamasi „Binance Wallet“ pareiškimu, pranešė, kad piniginės paslaugos teikėjas sustabdė trečiosios šalies „Relay Protocol“ jungtį. Pats „Relay“ pranešė laikinai nutraukęs veiklą visose palaikomose blokų grandinėse ir pradėjęs incidento tyrimą.",
+        "„Relay Protocol“ naudojamas kriptoturto perkėlimui tarp skirtingų tinklų. Jo sutrikimas gali paveikti ir kitas platformas, kurios šią funkciją integravo į savo paslaugas. „Binance Wallet“ nurodė užblokavusi naujus leidimus su incidentu susijusioms išmaniosioms sutartims.",
+        "Pasak „Binance Wallet“, incidento metu prarastos lėšos buvo laikomos paties „Relay“ valdymo išmaniosiose sutartyse. Iki bendrovės pareiškimo ji nebuvo nustačiusi nuostolių tarp savo tarpgrandininio perkėlimo paslaugos naudotojų. Tai nėra garantija, kad incidentas neturės papildomų pasekmių. Pirminiai nepriklausomų tyrėjų nuostolių vertinimai dar nėra galutinai patvirtinti.",
+        "„Binance Wallet“ taip pat rekomenduoja naudotojams patikrinti anksčiau suteiktus leidimus ir atšaukti susijusius su paveiktu protokolu. BlackCore rekomenduoja tai atlikti tik naudojant oficialias, patikrintas piniginės leidimų valdymo funkcijas. Nepasitikėkite netikėtomis nuorodomis, žadančiomis grąžinti prarastas lėšas arba atkurti sustabdytą paslaugą.",
+        "Kol vyksta tyrimas, nesinaudokite neoficialiomis paslaugos atkūrimo alternatyvomis ir nepatvirtinkite nesuprantamų operacijų. Niekam neatskleiskite piniginės atkūrimo frazės ar privataus rakto. Incidentas primena, kad pasitikėjimas viena pinigine nepašalina joje integruotų išorinių paslaugų keliamos rizikos."
+      ],
+      "sources": [
+        {
+          "name": "Reuters – „Binance Wallet“ pareiškimas, 2027-01-01",
+          "url": "https://www.reuters.com/business/finance/binance-wallet-suspends-crypto-relay-services-after-security-incident-2027-01-01/"
+        },
+        {
+          "name": "ETH Daily – „Relay Protocol“ pareiškimo apžvalga, 2027-01-01",
+          "url": "https://ethdaily.net/2027/01/01/relay-protocol-confirms-attack-and-pauses-bridge-service-across-all-supported-chains/"
+        },
+        {
+          "name": "Coinfinite – „Binance Wallet“ leidimų atšaukimo rekomendacijos, 2027-01-01",
+          "url": "https://coinfinite.org/2027/01/01/binance-wallet-suspends-relay-bridge-routes-and-urges-users-to-revoke-existing-approvals/"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-projectdiscovery-nuclei-ci-saugumo-incidentas",
       "published": "2027-01-01",
       "sourceDate": "2027-01-01",

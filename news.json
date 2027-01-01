@@ -2,6 +2,60 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-digger-nuotolinio-valdymo-programu-piktnaudziavimas",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-31",
+      "category": "Kenkėjiškos programos",
+      "region": "Pasaulis",
+      "title": "„Unit 42“ perspėja: netikros programų svetainės platina „Digger“ ir piktnaudžiauja nuotoliniu kompiuterių valdymu",
+      "summary": "Tyrėjai nustatė kampaniją, per kurią įrenginius pasiekė kenkėjiška programa „Digger“, skirta prisijungimo duomenų vagystei ir kriptovaliutų kasimui. Aptikti atvejai rodo, kodėl būtina kontroliuoti net teisėtų nuotolinės prieigos įrankių naudojimą.",
+      "body": [
+        "2026 m. gruodžio 31 d. paskelbtoje „Palo Alto Networks Unit 42“ apžvalgoje nagrinėjamos dvi skirtingos atakų kampanijos, kurių bendras bruožas – piktnaudžiavimas teisėtomis nuotolinio stebėjimo ir valdymo programomis (RMM). Tokie įrankiai dažnai naudojami IT specialistų prižiūrint darbo kompiuterius ir serverius, todėl vien jų buvimas sistemoje nėra įsilaužimo įrodymas.",
+        "Vienoje tyrėjų stebėtoje kampanijoje, žymimoje CL-CRI-1313, nuo 2026 m. sausio naudotos daugiau nei šimto svetainių imitacijos, kurios apsimetė maždaug 40 populiarių programų. Tyrėjų duomenimis, kampanija paveikė šimtus naudotojų visame pasaulyje. Netikri diegimo paketai įrengdavo neautorizuotą nuotolinę prieigą, per kurią buvo platinama „Digger“ kenkėjiška programa.",
+        "Kitame tyrime nustatytas neleistinas „AnyDesk“ naudojimas Pietryčių Azijos valstybinės institucijos serveryje. Tyrėjai nurodo, kad šių dviejų atvejų nesieja nauja pačių teisėtų RMM produktų saugumo spraga. Problema yra jų naudojimas be savininko leidimo ir nepakankama prieigos kontrolė.",
+        "Lietuvos smulkiajam verslui verta sudaryti patvirtintų nuotolinės prieigos programų sąrašą ir patikrinti, kas jas įdiegė, kam priklauso valdymo paskyros bei kuriuose įrenginiuose leidžiamas prisijungimas be darbuotojo dalyvavimo. Jei nuotolinė pagalba teikiama iš išorės, susitarkite dėl prisijungimų registravimo ir aiškios jų nutraukimo tvarkos.",
+        "Gyventojams rekomenduojama programas siųstis tiesiogiai iš oficialių gamintojų svetainių, vengti nepatikrintų diegimo paketų, atidžiai peržiūrėti įdiegtas nuotolinės prieigos programas ir nepatvirtinti netikėtų pagalbos prašymų. Jei aptinkamas neaiškus įrankis, išsiaiškinkite jo kilmę; įtariant aktyvų įsilaužimą, atjunkite įrenginį nuo tinklo ir kreipkitės į patikimą specialistą.",
+        "BlackCore išvada: skaitmeninis programos parašas pats savaime neįrodo, kad jos naudojimas konkrečiame kompiuteryje yra teisėtas. Prieigos suteikimą, paskirtį ir naudojimo žurnalus būtina vertinti kartu."
+      ],
+      "sources": [
+        {
+          "name": "Palo Alto Networks Unit 42 – tyrimas",
+          "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/"
+        },
+        {
+          "name": "CISA – nuotolinės prieigos programų apsaugos vadovas",
+          "url": "https://www.cisa.gov/sites/default/files/2023-06/Guide%20to%20Securing%20Remote%20Access%20Software_clean%20Final_508c.pdf#page=8"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-bittensor-risc-zero-neidiegta-pataisa",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-31",
+      "category": "Įsilaužimai",
+      "region": "Pasaulis",
+      "title": "„Bittensor“ incidentas: neįdiegta saugumo pataisa susieta su 229 tūkst. TAO žetonų vagyste",
+      "summary": "„Bittensor“ tinklo kūrėjai incidentą susiejo su laiku neatnaujinta trečiosios šalies kriptografine biblioteka „RISC Zero“. Atvejis atskleidžia riziką, kurią kelia net ir saugumui stiprinti diegiamos funkcijos, jei jų priklausomybės neprižiūrimos.",
+      "body": [
+        "2026 m. gruodžio 30 d. decentralizuotame „Bittensor“ tinkle įvykdyti neteisėti kriptovaliutos pervedimai. Gruodžio 31 d. leidinys „The Block“, remdamasis „Opentensor Foundation“ pranešimu, nurodė, kad perimtos šešios paskyros, o iš penkių perkelta apie 229 tūkst. TAO žetonų.",
+        "Fondo teigimu, incidentas susijęs su „RISC Zero“ biblioteka, naudota piniginių nuosavybei tikrinti pereinant prie kvantiniams kompiuteriams atsparių raktų. Gruodžio 15 d. bibliotekos kūrėjų paskelbtas kritinis saugumo pranešimas GHSA-2hwm-f3w3-mqh4 patvirtina, kad paveiktos versijos galėjo neteisingai patvirtinti suklastotus kriptografinius įrodymus. Tinklo kūrėjai nespėjo pritaikyti pataisos iki incidento.",
+        "Reaguojant į incidentą tinklo veikimas buvo laikinai sustabdytas, paveikta piniginių migracijos funkcija išjungta, o neteisėta prieiga prie šešių paskyrų pašalinta. Vėliau įprastas tinklo veikimas atnaujintas. Pranešime nurodytas dalies turto išsaugojimas, tačiau tai nereiškia, kad visi pervesti žetonai jau grąžinti.",
+        "Šis įvykis svarbus ir programinę įrangą kuriančioms įmonėms už kriptovaliutų sektoriaus ribų. Net gerai išbandytos nuosavos funkcijos gali būti nesaugios, jeigu pasikliauja pažeidžiamu išoriniu komponentu. Ypač atidžiai reikia stebėti autentifikavimo, mokėjimų ir prieigos kontrolės bibliotekų saugumo pranešimus.",
+        "BlackCore rekomenduoja įmonėms turėti naudojamų bibliotekų ir jų versijų registrą, nuolat tikrinti gamintojo saugumo pranešimus, nustatyti skubaus kritinių pataisų diegimo terminus bei išbandyti pataisas kontroliuojamoje aplinkoje. Tais atvejais, kai saugiai atnaujinti neįmanoma iš karto, būtina įvertinti rizikingos funkcijos laikino išjungimo galimybę.",
+        "„Bittensor“ naudotojams rekomenduojame sekti tik oficialius tinklo pranešimus ir neatskleisti piniginių atkūrimo frazių asmenims, siūlantiems tariamą kompensaciją ar turto atkūrimą. Šis incidentas nėra įrodymas, kad kvantiniams kompiuteriams atspari kriptografija apskritai nesaugi – jis parodo konkrečios programinės realizacijos ir jos priežiūros svarbą."
+      ],
+      "sources": [
+        {
+          "name": "The Block – incidento apžvalga, 2026-12-31",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084"
+        },
+        {
+          "name": "RISC Zero – oficialus saugumo pranešimas",
+          "url": "https://github.com/risc0/risc0/security/advisories/GHSA-2hwm-f3w3-mqh4"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-praktinis-mokymas-duomenu-incidento-72-valandos",
       "published": "2027-01-01",
       "sourceDate": "2026-12-30",

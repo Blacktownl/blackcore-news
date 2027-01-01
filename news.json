@@ -2,6 +2,71 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-movable-type-cve-2026-139968",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-30",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis",
+      "title": "Aktyviai išnaudojama „Movable Type“ spraga kelia pavojų svetainių turinio valdymo sistemoms",
+      "summary": "CISA gruodžio 28 d. į žinomų išnaudojamų pažeidžiamumų katalogą įtraukė kritinę CVE-2026-139968 spragą. Svetainių administratoriai turėtų patikrinti sistemos versiją ir galimo įsilaužimo požymius.",
+      "body": [
+        "2026 m. gruodžio 30 d. „SecurityWeek“ pranešė apie naujausią JAV kibernetinio saugumo agentūros CISA žinomų išnaudojamų pažeidžiamumų (KEV) katalogo papildymą. Tarp gruodžio 28 d. įtrauktų spragų yra „Six Apart“ kuriamos turinio valdymo sistemos „Movable Type“ pažeidžiamumas CVE-2026-139968.",
+        "Spraga įvertinta 9,3 balo pagal CVSS 4.0 skalę. Ji susijusi su vidiniu sąrašų apdorojimo komponentu ir gali leisti neautentifikuotam nuotoliniam užpuolikui vykdyti kodą pažeistoje sistemoje. Gamintojas pataisas paskelbė gruodžio 22 d., o apie išnaudojimą realiose atakose perspėjo gruodžio 24 d.",
+        "Tą patį gruodžio 22 d. atnaujinimą gamintojas skyrė ir kitoms saugumo problemoms taisyti, įskaitant ribojamos informacijos atskleidimą (CVE-2026-144980). Japonijos JPCERT/CC perspėjo, kad pažeidžiamos ir nebepalaikomos produkto versijos. Tačiau paskelbti perspėjimai savaime neįrodo, kad konkreti Lietuvos svetainė buvo pažeista.",
+        "Savarankiškai talpinamų sistemų administratoriai turėtų patikrinti, ar naudojamos pataisytos „Movable Type“ 9.3.3, 9.0.13, 8.8.9 arba vėlesnės tinkamos versijos. „Premium“ naudotojams aktuali ir 2.21 versija. Jei atnaujinti negalima nedelsiant, gamintojas rekomenduoja riboti administravimo bei duomenų API pasiekiamumą ir išjungti nenaudojamą API. Tai laikina rizikos mažinimo priemonė, ne pataisos pakaitalas.",
+        "Prieš atkuriant įprastą svetainės veikimą verta išsaugoti prieigos ir klaidų žurnalus, patikrinti administratorių paskyras, netikėtus failų ar turinio pakeitimus ir neįprastą serverio veiklą. Aptikus įtartinų požymių svarbu izoliuoti paveiktą sistemą ir kreiptis dėl incidento tyrimo, o ne vien įdiegti atnaujinimą.",
+        "BlackCore rekomendacija: prižiūrint kelių klientų svetaines būtina inventorizuoti ne tik „WordPress“ ar kitas populiarias platformas, bet ir senesnes turinio valdymo sistemas. CISA nustatyti privalomi terminai taikomi JAV federalinėms civilinėms institucijoms, tačiau patvirtintas išnaudojimas yra svarbus rizikos signalas ir Lietuvos organizacijoms."
+      ],
+      "sources": [
+        {
+          "name": "SecurityWeek – CISA katalogo papildymo apžvalga, 2026-12-30",
+          "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+        },
+        {
+          "name": "Six Apart – oficialus saugumo atnaujinimas, 2026-12-22",
+          "url": "https://movabletype.org/news/2026/12/mt-933-released.html"
+        },
+        {
+          "name": "JPCERT/CC – JPCERT-AT-2026-0042, 2026-12-22",
+          "url": "https://www.jpcert.or.jp/english/at/2026/at260042.html"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-praktinis-mokymas-fido2-prisijungimu-apsauga",
+      "published": "2027-01-01",
+      "sourceDate": "2022-10-31",
+      "category": "BlackCore analizė",
+      "region": "Lietuva / Pasaulis",
+      "title": "Praktinis mokymas: kaip pereiti prie sukčiavimui atsparaus prisijungimo su FIDO2 ir saugos raktais",
+      "summary": "Ne visos kelių veiksnių autentifikavimo priemonės vienodai atsparios apgaulingoms prisijungimo svetainėms. BlackCore pateikia praktinį planą, kaip saugiau apsaugoti svarbiausias asmenines ir įmonių paskyras.",
+      "body": [
+        "Problemos esmė. Slaptažodis ir papildomas SMS kodas yra geresnė apsauga negu vien slaptažodis, tačiau abu gali būti išvilioti. Apgaulingame prisijungimo puslapyje žmogus gali nesuprasti, kad informaciją perduoda ne savo paslaugos teikėjui. JAV CISA 2022 m. spalio 31 d. paskelbė rekomendacijas, aiškinančias, kodėl organizacijoms verta pereiti prie sukčiavimui atsparaus kelių veiksnių autentifikavimo (MFA). Tai ilgalaikė gynybos rekomendacija, o ne naujai paskelbtas incidentas. Lietuvos NKSC taip pat rekomenduoja neapsiriboti slaptažodžiu.",
+        "Kuo skiriasi FIDO2? FIDO2 ir WebAuthn standartais paremtas prisijungimas leidžia patvirtinti tapatybę naudojant kriptografinį raktą, susietą su konkrečia paslauga. Vietoje vienkartinio skaičių kodo įvedimo naudotojas gali patvirtinti prisijungimą turimame telefone, kompiuteryje arba atskirame saugos rakte. Privatūs kriptografiniai raktai nėra siunčiami prisijungimo svetainei, todėl netikras domenas negali paprasčiausiai gauti tikrajai svetainei skirto prisijungimo patvirtinimo. Biometriniai duomenys ar įrenginio PIN gali būti naudojami vietiniam rakto atrakinimui.",
+        "Kam ši apsauga svarbiausia? Smulkios įmonės savininkui pirmiausia reikėtų apsaugoti pagrindinę el. pašto paskyrą, nes per ją dažnai atkuriamos kitų paskyrų prieigos. Toliau – domenų registratoriaus, hostingo, debesijos, e. parduotuvės ir socialinių tinklų administravimo paskyras. Į sąrašą įtraukite buhalterines ir kitas verslo sistemas, kuriose laikomi klientų duomenys. Jeigu paslauga nepalaiko FIDO2 ar prieigos raktų (passkeys), naudokite stipriausią joje prieinamą papildomo autentifikavimo būdą ir planuokite saugesnį sprendimą.",
+        "Pirmas žingsnis – inventorizacija. Susidarykite lentelę, kurioje nurodykite paslaugos pavadinimą, atsakingą asmenį, dabartinį MFA metodą ir galimus alternatyvius prisijungimo būdus. Atskirai pažymėkite bendras administratorių paskyras, nebeaktyvius darbuotojus ir pasenusias atkūrimo telefono numerių ar el. pašto adresų nuostatas. Į lentelę nerašykite pačių slaptažodžių, atkūrimo kodų ar kitų paslapčių.",
+        "Antras žingsnis – bandomoji paskyra. Atidarykite tikrą paslaugos svetainę iš savo naršyklės žymės arba patikimos oficialios programėlės. Paskyros saugumo nustatymuose ieškokite prieigos raktų ar aparatinio saugos rakto registravimo galimybės. Užregistruokite palaikomą priemonę ir patikrinkite prisijungimą atskiroje naršyklės sesijoje. Kol nepatikrintas atsarginis prisijungimas ir atkūrimas, neatjunkite turimų saugumo priemonių. Skirtingų paslaugų nustatymai ir galimybės gali skirtis.",
+        "Trečias žingsnis – atsarginis kelias. Jei naudojate fizinius FIDO2 raktus, kai paslauga leidžia, užregistruokite antrą atsarginį raktą ir laikykite jį saugiai kitoje vietoje. Jeigu kuriami sinchronizuojami prieigos raktai, apsaugokite jų ekosistemos paskyrą ir iš anksto išsiaiškinkite atkūrimo taisykles. Atkūrimo kodus laikykite apsaugotoje, nuo pagrindinės paskyros nepriklausomoje vietoje. Tik įsitikinę, kad neprarasite prieigos, įvertinkite, ar galima išjungti silpnesnius autentifikavimo metodus.",
+        "Hipotetinis pavyzdys. Vilniuje veikianti nedidelė e. parduotuvė gauna laišką apie tariamą hostingo sąskaitos problemą. Savininkas pereina į apgaulingą prisijungimo puslapį, tačiau ten nepavyksta panaudoti originaliai paslaugai užregistruoto FIDO2 rakto. Toks nesutapimas yra signalas nutraukti veiksmus, atverti hostingą per patikimą adresą ir patikrinti, ar iš tiesų egzistuoja problema. Pavyzdys iliustracinis: net ir FIDO2 negarantuoja, kad įrenginys nebus užkrėstas arba jau atidaryta sesija nebus pavogta.",
+        "Kontrolinis sąrašas. Ar svarbiausiose paskyrose įjungtas stiprus MFA? Ar darbuotojai turi individualias paskyras ir tik būtinas teises? Ar saugiai išbandytas atsarginis prisijungimas? Ar pašalintos nebeaktualios atkūrimo priemonės? Ar įjungti pranešimai apie neįprastus prisijungimus bei saugumo nustatymų pakeitimus? Ar žinoma, kaip atšaukti aktyvias sesijas ir kreiptis į paslaugos teikėją po incidento? Neatpažintų patvirtinimo prašymų niekada netvirtinkite.",
+        "BlackCore išvada. Prieigos raktai ir fiziniai saugos raktai mažina sukčiavimo riziką, tačiau jie veikia geriausiai kartu su atnaujinimais, saugiais atkūrimo metodais, ribotomis teisėmis ir įvykių stebėjimu. Pradėkite šiandien nuo pagrindinės įmonės el. pašto paskyros, suplanuokite kitų kritinių paskyrų apsaugą ir periodiškai tikrinkite rezultatą. Jei kyla sunkumų sudarant paskyrų inventorių ar vertinant incidento požymius, pasinaudokite BlackCore pagalbos forma."
+      ],
+      "sources": [
+        {
+          "name": "CISA – oficialus rekomendacijų paskelbimas, 2022-10-31",
+          "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/3355d59"
+        },
+        {
+          "name": "CISA – Implementing Phishing-Resistant MFA",
+          "url": "https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf"
+        },
+        {
+          "name": "NKSC – Slaptažodžių saugumo biuletenis",
+          "url": "https://www.nksc.lt/doc/biuleteniai/NKSC_Slaptazodziu_saugumo_biuletenis.pdf"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-orlando-health-artex-atakos-anatomija",
       "published": "2027-01-01",
       "sourceDate": "2026-12-31",

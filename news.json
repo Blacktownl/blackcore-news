@@ -2,6 +2,68 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-auckland-airport-prekiu-atsiemimo-duomenu-incidentas",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-31",
+      "category": "Duomenų nutekėjimai",
+      "region": "Naujoji Zelandija",
+      "title": "Oklando oro uosto prekių atsiėmimo sistemos incidentas: galėjo būti pasiekti 9 400 klientų duomenys",
+      "summary": "Oklando oro uostas pranešė apie neteisėtą prieigą prie neapmuitintų prekių atsiėmimo sistemos. Tarp galimai pasiektų duomenų yra kelionių ir asmens dokumentų informacija.",
+      "body": [
+        "2026 m. gruodžio 31 d. Naujosios Zelandijos televizijos naujienų tarnyba „1News“ paskelbė Oklando oro uosto atstovų informaciją apie „The Collection Point“ incidentą. Šia paslauga naudojasi keleiviai, atsiimantys iš dalyvaujančių prekybininkų įsigytas prekes. Oro uostas apie neteisėtą prieigą sužinojo gruodžio 29 d.",
+        "Pasak oro uosto atstovo, prieiga prie sistemos buvo gauta per vieno prekybininko paskyrą. Ji užblokuota, o apie 9 400 klientų duomenys galėjo būti pasiekti. Oro uostas susisiekė su paveiktais žmonėmis, informavo privatumo priežiūros instituciją ir toliau tiria incidentą. Viešai nepaskelbta, kad visi šie įrašai buvo nukopijuoti.",
+        "Galimai paveikta informacija apima vardus, pasų arba vairuotojo pažymėjimų numerius, el. pašto adresus, telefono numerius, parašus, skrydžių ir pirkimų duomenis. Pasak oro uosto, namų adresai, gimimo datos, banko sąskaitų ir mokėjimo kortelių duomenys nebuvo atskleisti. Kitos oro uosto prekybos veiklos incidentas nepaveikė.",
+        "Net ir be mokėjimo kortelės duomenų tokia informacija gali būti vertinga sukčiams. Žinutė, kurioje paminėtas tikras skrydis arba pirkinys, gali atrodyti patikima. Tai nereiškia, kad jau nustatyta konkreti sukčiavimo kampanija, tačiau klientams verta įtariai vertinti netikėtus prašymus patvirtinti tapatybę ar atlikti mokėjimą.",
+        "Jeigu naudojotės šia paslauga ir gavote pranešimą apie incidentą, oro uosto kontaktus susiraskite savarankiškai oficialioje svetainėje. Nespauskite netikėtai atsiųstų nuorodų, neperduokite asmens dokumentų kopijų ar vienkartinių prisijungimo kodų. Kilus įtarimų dėl dokumento duomenų panaudojimo, kreipkitės į dokumentą išdavusią instituciją.",
+        "BlackCore rekomendacija prekybos įmonėms: peržiūrėkite partnerių paskyras ir jų teises. Kiekvienam partneriui suteikite tik jo užduotims reikalingą prieigą, įjunkite kelių veiksnių autentifikavimą, registruokite neįprastą klientų įrašų peržiūrą ir reguliariai uždarykite nebereikalingas paskyras. Vieno partnerio paskyra neturėtų atverti visos klientų duomenų bazės."
+      ],
+      "sources": [
+        {
+          "name": "1News – oro uosto atstovo pareiškimas, 2026-12-31",
+          "url": "https://www.1news.co.nz/2026/12/31/auckland-airports-the-collection-point-hit-by-customer-data-breach/"
+        },
+        {
+          "name": "Naujosios Zelandijos kibernetinio saugumo apžvalga, 2027-01-01",
+          "url": "https://nzcsra.org.nz/news/2027-01-01-auckland-airport-duty-free-data-breach"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-praktinis-mokymas-tiekeju-mokejimo-rekvizitu-patikra",
+      "published": "2027-01-01",
+      "sourceDate": "2021-03-22",
+      "category": "BlackCore analizė",
+      "region": "Lietuva / pasaulis",
+      "title": "Praktinis mokymas: kaip mažajai įmonei apsisaugoti nuo suklastotų tiekėjų sąskaitų ir mokėjimo rekvizitų",
+      "summary": "Tikras tiekėjo vardas ar užsakymo numeris dar neįrodo mokėjimo prašymo autentiškumo. BlackCore pateikia procedūrą, kuri padeda apsaugoti įmonės pinigus net tada, kai el. pašto paskyra kompromituota.",
+      "body": [
+        "Problemos esmė. Apgaulingas verslo susirašinėjimas, tarptautiniu mastu vadinamas BEC (Business Email Compromise), skiriasi nuo paprasto masinio šlamšto. Su įmonės veikla susijęs laiškas gali atrodyti kaip įprasta sąskaita, vadovo pavedimas arba tiekėjo pranešimas apie naujus banko rekvizitus. Pavojingiausia tai, kad darbuotojas gali atlikti mokėjimą visiškai teisėtai prisijungęs prie savo banko. Šiuo atveju problema yra ne mokėjimo sistemos gedimas, o klaidingai patvirtintas gavėjas. Techninės apsaugos priemonės turi būti derinamos su finansų kontrolės procesu.",
+        "Lietuvoje ši grėsmė dokumentuota seniai. 2021 m. kovo 22 d. Panevėžio apskrities policija informavo apie pranešimą dėl 35 000 eurų išviliojimo iš įmonės, kai apgavikai prisidengė jos užsienio verslo partneriais ir pateikė neva pasikeitusį sąskaitos numerį. Tai istorinis pavyzdys, ne naujas 2027 m. incidentas. JAV FTB taip pat rekomenduoja kiekvieną mokėjimo rekvizitų pakeitimą tikrinti nepriklausomu ryšio kanalu. Ši pamoka išlieka aktuali mažoms Lietuvos parduotuvėms, servisams, didmenininkams ir paslaugų teikėjams.",
+        "Rizikos priežastis. Laiško pateikimo forma ir jo autentiškumas nėra tas pats. Siuntėjo rodomas vardas gali klaidinti, o įprastas tiekėjo el. pašto adresas pats savaime irgi negarantuoja, kad prašymas teisėtas, nes paskyra gali būti kompromituota. Net pažįstama sąskaitos forma, produktų sąrašas ir teisinga suma nėra pakankamas pagrindas pakeisti gavėją. Todėl BlackCore siūloma kontrolės schema yra tokia: gautas prašymas → mokėjimas sustabdytas → nepriklausomas kontaktas su tiekėju → pakeitimo registravimas ir patvirtinimas → mokėjimas. Jei bent viena būtina patikra neatlikta, pinigai dar nepervedami.",
+        "Pirma užduotis – sukurti patvirtintą tiekėjų registrą. Pakanka apsaugotos apskaitos sistemos ar prieigos teises ribojančios lentelės, kurioje saugomas juridinis pavadinimas, patvirtintas gavėjo IBAN, įprastas kontaktas ir anksčiau patikrintas telefono numeris. Naujų darbuotojų prieiga turi būti suteikiama pagal jų pareigas. Jei tiekėjas nori pakeisti banko sąskaitą, susisiekite su juo naudodami registruotą numerį, o ne numerį, pateiktą naujame laiške. Užrašykite, kas, kada ir kokiu kanalu patvirtino pakeitimą. Nesiųskite registrų atviru el. paštu.",
+        "Antra užduotis – atskirti rekvizitų pakeitimą nuo pavedimo vykdymo. Jeigu įmonėje dirba keli žmonės, paskirkite vieną pakeitimo tikrintoją ir kitą mokėjimo tvirtintoją. Jei įmonę valdote vienas, prieš pirmą pavedimą naujam gavėjui atlikite atskirą patikros veiksmą, sugrįžkite prie pavedimo tik gavę nepriklausomą patvirtinimą ir išsaugokite susijusius dokumentus. Jei bankas pateikia gavėjo vardo ir sąskaitos atitikimo perspėjimą, jo neignoruokite, bet nelaikykite ir teigiamo atitikimo pakankamu įrodymu. Skubėjimas ar vadovo spaudimas neturėtų suteikti išimties.",
+        "Trečia užduotis – sustiprinti el. pašto paskyras. Finansų ir administratorių paskyroms įjunkite kelių veiksnių autentifikavimą, jei įmanoma, rinkitės sukčiavimui atsparius prisijungimo metodus. Atskirkite administravimo ir kasdienį paštą, peržiūrėkite deleguotas prieigas, persiuntimo taisykles ir aktyvias sesijas. Nuosavo domeno administratorius turėtų patikrinti SPF, DKIM ir DMARC nustatymus bei prieš griežtindamas politiką įsitikinti, kad teisėti siuntėjai tinkamai autentifikuojami. Šios priemonės sumažina dalį klastojimo rizikos, tačiau nepakeičia žmogaus atliekamos nepriklausomos mokėjimo patikros.",
+        "Hipotetinis pavyzdys. Vilniaus kompiuterių servisas gauna sąskaitą už 1 800 eurų vertės detalių siuntą. Tiekėjo pavadinimas, prekės ir užsakymo suma sutampa, tačiau banko sąskaita skiriasi nuo apskaitoje saugomos. Darbuotojas sustabdo pavedimą ir paskambina anksčiau patikrintu tiekėjo numeriu. Tiekėjas patvirtina, kad rekvizitai nepasikeitė. Darbuotojas perduoda įtartiną laišką IT atsakingam asmeniui, o mokėjimas atliekamas tik patvirtintu gavėjo sąskaita. Šis išgalvotas scenarijus iliustruoja, kaip paprasta procedūra gali sustabdyti galimą finansinę žalą.",
+        "Jeigu pavedimas jau atliktas, laikas svarbus. Nedelsdami susisiekite su savo banku oficialiu kanalu, praneškite apie galimą sukčiavimą ir klauskite dėl mokėjimo stabdymo arba lėšų susigrąžinimo galimybių. Kreipkitės į policiją. Išsaugokite originalų laišką su antraštėmis, sąskaitą, pavedimo informaciją ir veiksmų chronologiją. Jeigu įtariate savo pašto kompromitaciją, su IT specialistu atšaukite neteisėtas sesijas, pakeiskite pažeistus prisijungimo duomenis ir patikrinkite pašto taisykles. Galimybė susigrąžinti pinigus priklauso nuo aplinkybių, todėl jos negalima garantuoti.",
+        "Kontrolinis sąrašas prieš pavedimą: ar tiekėjas registruotas; ar gavėjo sąskaita sutampa su patvirtintais rekvizitais; ar pasikeitimą patvirtino žinomas kontaktas nepriklausomu kanalu; ar pritaikytas numatytas antras patvirtinimas; ar išsaugotas patikros įrašas. Bent kartą per ketvirtį verta su darbuotojais išbandyti šią procedūrą naudojant aiškiai sutartą mokomąjį scenarijų, nepervedant tikrų pinigų. Vertinkite ne vien tai, ar darbuotojas atpažino įtartiną laišką, bet ir ar jis sustabdė mokėjimą bei tinkamai informavo atsakingą asmenį.",
+        "BlackCore išvada. Sąskaitų sukčiavimo prevencija neturi būti sudėtinga ar brangi. Svarbiausias rezultatas – taisyklė, kad el. laiškas vienas pats negali pakeisti pinigų gavėjo. Pradėkite šiandien: užrašykite patvirtintų tiekėjų kontaktus ir sutarkite, kas privalo patikrinti bet kokį rekvizitų pakeitimą. Jei įmonei reikia pagalbos vertinant el. pašto apsaugą arba nustatant saugų incidentų valdymo procesą, galima kreiptis per BlackCore pagalbos formą."
+      ],
+      "sources": [
+        {
+          "name": "Panevėžio apskrities policija – dokumentuotas atvejis ir rekomendacijos, 2021-03-22",
+          "url": "https://panevezys.policija.lrv.lt/lt/naujienos/sukciai-taikosi-i-imoniu-elektroninius-susirasinejimus/"
+        },
+        {
+          "name": "FTB – oficialios BEC prevencijos gairės",
+          "url": "https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/business-email-compromise?source=govdelivery"
+        },
+        {
+          "name": "FTB Phoenix – BEC prevencijos rekomendacijos, 2021-04-13",
+          "url": "https://www.fbi.gov/contact-us/field-offices/phoenix/news/press-releases/fbi-tech-tuesday-business-email-compromise-bec-fraud"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-mykolo-romerio-universiteto-kibernetinis-incidentas",
       "published": "2027-01-01",
       "sourceDate": "2026-12-31",

@@ -2,6 +2,62 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-mycar-rezervaciju-platformos-duomenu-incidentas",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-31",
+      "category": "Duomenų nutekėjimai",
+      "region": "Australija",
+      "title": "„mycar“ patvirtino klientų duomenų incidentą internetinėje automobilių remonto rezervavimo sistemoje",
+      "summary": "Australijos autoservisų tinklas „mycar“ nustatė neteisėtą prieigą prie dalies interneto svetainės ir rezervavimo platformos. Bendrovės pranešime nurodoma, kad galėjo būti pasiekti klientų kontaktai ir dalinė mokėjimo kortelių informacija.",
+      "body": [
+        "2026 m. gruodžio 31 d. atnaujintame oficialiame pranešime „mycar“ nurodė, kad incidentą aptiko gruodžio 23 d. vakare. Bendrovė laikinai išjungė svetainę ir pranešė, kad incidentas suvaldytas.",
+        "Tyrimo metu nustatyta neteisėta prieiga prie dalies internetu rezervavusių paslaugas ar pateikusių informaciją asmenų duomenų. Galimai pasiekta informacija apima vardus, kontaktinius duomenis ir dalį mokėjimo kortelių informacijos. Pasak bendrovės, visi kortelių numeriai svetainėje nebuvo saugomi, todėl jie nebuvo pasiekti.",
+        "Remiantis dabartiniais tyrimo rezultatais, klientai, kurie paslaugas užsakė tik fiziniame servise arba telefonu per klientų aptarnavimo centrą, nenukentėjo. Paveikti asmenys informuoti tiesiogiai. Tikslus nukentėjusių žmonių skaičius ir pirminės neteisėtos prieigos būdas viešame pranešime nenurodyti.",
+        "Net kai nėra viso mokėjimo kortelės numerio, tikri klientų kontaktai gali padėti sukčiams įtikinamiau apsimesti paslaugų teikėju. Gavus netikėtą prašymą patikslinti rezervaciją, sumokėti papildomą mokestį ar patvirtinti tapatybę, rekomenduojama savarankiškai susisiekti su paslaugos teikėju oficialiais kontaktais ir nesinaudoti žinutėje pateikta nuoroda.",
+        "Lietuvos autoservisams, kompiuterių remonto įmonėms ir kitoms rezervavimo sistemas turinčioms įmonėms šis incidentas primena, kad apsauga turi apimti ne tik pačią mokėjimo operaciją. Reikia peržiūrėti rezervavimo formose kaupiamų duomenų apimtį, nereikalingus įrašus šalinti pagal nustatytas saugojimo taisykles, riboti administravimo prieigą ir reguliariai diegti platformos bei jos papildinių pataisas."
+      ],
+      "sources": [
+        {
+          "name": "mycar – oficialus pranešimas, atnaujintas 2026-12-31",
+          "url": "https://www.mycar.com.au/cyber-incident"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-mspbots-integraciju-prieigos-atakos-anatomija",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-28",
+      "category": "BlackCore analizė",
+      "region": "Tarptautinė",
+      "title": "Atakos anatomija: „MSPbots“ incidentas atskleidė IT tiekėjų integracijose slypinčią prieigos riziką",
+      "summary": "IT paslaugų ataskaitų ir automatizavimo platforma „MSPbots“ po 2026 m. gruodžio saugumo incidento paragino atšaukti visas su ja susijusias integracijų prieigas. „BlackCore“ analizuoja, kodėl teisėtai suteiktos programų teisės gali tapti pavojingos net tada, kai kliento sistema pati neturi žinomos spragos.",
+      "body": [
+        "2026 m. gruodžio pabaigoje „MSPbots“, valdanti IT paslaugų teikėjams skirtą ataskaitų ir automatizavimo platformą, pranešė apie saugumo incidentą. Naujausiame oficialiame būklės pranešime, apimančiame gruodžio 28 d. 02.54 UTC paskelbimo momentą, bendrovė nurodė, kad paslaugos sustabdytos, galimai paveiktos sistemos izoliuotos, o specialistai toliau tikrina, ar incidentas visiškai suvaldytas. Patvirtintos paslaugų atkūrimo datos nenurodyta. Tai svarbus skirtumas: paslaugos sustabdymas dar nereiškia, kad tyrimas baigtas arba visos anksčiau suteiktos prieigos išnyko.",
+        "Incidentas reikšmingas dėl platformos vietos IT grandinėje. Išorės paslaugų teikėjas gali naudoti vieną ataskaitų programą daugeliui skirtingų klientų aptarnauti. Kad programa automatiškai gautų informaciją, jai suteikiami API raktai, prieigos žetonai arba debesijos programų leidimai. Tokios prieigos paprastai veikia savarankiškai pagal nustatytas teises, todėl žmogui nebūtina kiekvieną kartą tvirtinti įprastos automatizuotos užklausos. Jei išorės tiekėjas susiduria su įsilaužimu, šios integracijos gali išplėsti incidento poveikį už jo infrastruktūros ribų.",
+        "Tiksli pirminės prieigos prie „MSPbots“ infrastruktūros priežastis ir bendras nukentėjusių klientų skaičius oficialiame pranešime nėra nustatyti. Tačiau atsargumo veiksmai apima visus dabartinius ir buvusius platformos klientus, net tuos, kurie ją naudojo tik bandomuoju laikotarpiu. Bendrovė prašo atšaukti integracijų raktus, leidimus bei sesijas, išjungti vietinius agentus ir peržiūrėti galimai pasiekiamų klientų aplinkų veiklą. Tai nereiškia, kad visi šie klientai buvo užpulti.",
+        "Gruodžio 27 d. paskelbtas „Guardz“ tyrimas iliustruoja, kaip sudėtinga atskirti įprastą automatizuotos programos veiklą nuo galimo piktnaudžiavimo. Tyrėjai vienoje JAV įmonės „Microsoft 365“ aplinkoje dokumentavo pasikartojusias planų sąrašų peržiūras administratoriaus tapatybės kontekste. Jie aptiko daugiau kaip 43 tūkstančius tokių operacijų, tačiau iš to paties šaltinio nenustatė failų atsisiuntimo, papildomų administratoriaus vaidmenų suteikimo ar naujų pašto taisyklių. Jie šią konkrečią aplinką apibūdino kaip potencialiai paveikiamą, o ne įrodytai užvaldytą. Matoma veikla neatskleidžia visų programai galimai suteiktų teisių.",
+        "Konceptuali rizikos schema: išorės IT platforma → anksčiau suteikti paslaugos leidimai → kliento debesijos ar dokumentacijos aplinka → galimas poveikis pagal tų leidimų apimtį. Schema parodo bendrą pasitikėjimo grandinę, o ne visų incidento etapų patvirtintą rekonstrukciją. Pavyzdžiui, dokumentacijos sistemos integracijai gali pakakti skaityti įrašus, tačiau jai nebūtinai reikia teisės pasiekti slaptažodžių saugyklą ar eksportuoti visus duomenis. Kuo perteklinės teisės platesnės, tuo svarbesnė tampa jų kontrolė.",
+        "Dokumentacijos platformos „Hudu“ komanda gruodžio 25 d. savo klientams rekomendavo nustatyti visus „MSPbots“ naudotus raktus, juos panaikinti, o galimai pasiektus slaptažodžius pakeisti. Jeigu raktu leista skaityti slaptažodžių įrašus arba jo teisių apimtis nežinoma, būtina įvertinti ir šiuos duomenis. Atskirai rekomenduojama patikrinti slaptažodžius, kurie galėjo būti neatsargiai įrašyti į paprastus dokumentus ar pastabas. Savuose serveriuose laikomos dokumentacijos savininkams svarbu išsaugoti interneto serverio prieigos žurnalus.",
+        "Hipotetinis pavyzdys: dvidešimties darbuotojų Lietuvos įmonė pasitelkia išorinį IT administratorių. Šis vienai ataskaitų priemonei suteikia prieigą prie darbuotojų debesijos aplinkos. Po metų įrankis nustojamas naudoti, tačiau integracijos teisės nepanaikinamos. Jei vėliau tiekėjas patiria incidentą, įmonės vadovas gali net nežinoti, kad jo organizacijos aplinkoje liko senas leidimas. Šiame išgalvotame scenarijuje apsaugos trūkumas yra ne vien techninis: nėra integracijos savininko, jos galiojimo termino ir periodinio patvirtinimo.",
+        "Praktinis kontrolinis sąrašas IT administratoriams: sudarykite integracijų ir jų savininkų registrą; nustatykite, kurios programos jungiasi prie klientų aplinkų; patikrinkite suteiktus leidimus ir pašalinkite nebereikalingus; galimai paveiktų integracijų prieigas atšaukite tiekėjo administravimo aplinkoje; pakeiskite galimai pasiektus prisijungimo duomenis; prieš valydami sistemą išsaugokite audito žurnalus; patikrinkite neįprastą prisijungimų veiklą, naujus vaidmenis ir duomenų eksportus; ryšį atkurkite tik gavę oficialų patvirtinimą ir suteikę minimalias reikalingas teises.",
+        "BlackCore išvada: IT paslaugų tiekėjo saugumas yra ir jo klientų saugumo dalis. Vadovui svarbu žinoti ne tik tai, kiek įmonė turi kompiuterių, bet ir kokioms išorinėms programoms patikėta jos informacija. Jeigu negalite nustatyti, kas turi teisę pasiekti jūsų dokumentus ar debesijos paskyras, pradėkite nuo integracijų inventorizacijos. Jei reikia pagalbos įvertinant šias prieigas, naudokitės BlackCore pagalbos forma."
+      ],
+      "sources": [
+        {
+          "name": "MSPbots – oficiali paslaugų būklė, 2026-12-28 UTC",
+          "url": "https://mspbots.ai/status"
+        },
+        {
+          "name": "Guardz – pirminis vienos Microsoft 365 aplinkos tyrimas, 2026-12-27",
+          "url": "https://guardz.com/blog/mspbots-breach-microsoft-365/"
+        },
+        {
+          "name": "Hudu – oficialios klientų apsaugos rekomendacijos, 2026-12-25",
+          "url": "https://community.hudu.com/discussions/post/mspbots-security-incident-what-hudu-customers-should-do-now-OoE3U75jzVbArEg"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-plaud-garso-irasu-debesijos-incidentas",
       "published": "2027-01-01",
       "sourceDate": "2026-12-31",

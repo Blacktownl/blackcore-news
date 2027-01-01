@@ -2,6 +2,64 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-makalius-kelioniu-rezervaciju-duomenu-nutekejimas",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-30",
+      "category": "Duomenų nutekėjimai",
+      "region": "Lietuva",
+      "title": "„Makaliaus“ klientų duomenų nutekėjimas: sukčiai gali pasinaudoti tikra kelionių informacija",
+      "summary": "Gruodžio 30 d. kelionių agentūra informavo klientus apie neteisėtą prieigą prie rezervacijų sistemos ir duomenų pasisavinimą. Keliautojams ypač svarbu tikrinti įtartinus prašymus atlikti papildomus mokėjimus.",
+      "body": [
+        "2026 m. gruodžio 30 d. Lietuvos žiniasklaida paskelbė kelionių agentūros „Makalius“ klientams išsiųstą informaciją apie kibernetinį incidentą. Įmonės tyrimas nustatė, kad neteisėta prieiga ir duomenų atsisiuntimas vyko gruodžio 22–23 dienomis. Tyrimas pradėtas klientams pranešus apie įmonės vardu siunčiamas apgaulingas žinutes.",
+        "Paveikta informacija priklauso nuo to, kokiomis paslaugomis žmogus naudojosi. Agentūra nurodė keliautojų tapatybės ir kontaktinius duomenis, gimimo datas, rezervacijų bei atliktų mokėjimų informaciją. Incidentas taip pat susijęs su kai kurių dovanų kuponų pirkėjų, užklausas pateikusių asmenų ir atsiliepimus palikusių klientų duomenimis bei su užsakymais susijusia korespondencija.",
+        "Pasak bendrovės, paveiktoje sistemoje nebuvo saugomi asmens kodai ar asmens dokumentų kopijos, taip pat įmonė nerenka kortelių numerių, kortelių saugos kodų ir internetinės bankininkystės prisijungimo duomenų. Tikslus nukentėjusių asmenų skaičius šaltinių paskelbimo metu dar buvo tikslinamas. Apie incidentą informuota VDAI, NKSC ir policija.",
+        "Praktinė rizika neapsiriboja tiesiogine duomenų vagyste. Žinodami kelionės detales, sukčiai gali įtikinamiau apsimesti teisėtu paslaugos teikėju. Teisingai nurodyta rezervacija, suma ar kelionės data nėra įrodymas, kad mokėjimo prašymas yra autentiškas.",
+        "BlackCore rekomenduoja neatsidaryti netikėtai atsiųstų mokėjimo nuorodų ir netvirtinti nepačių inicijuotų mokėjimų. Rezervacijos būseną bei mokėjimo rekvizitus tikrinkite tiesiogiai per oficialų įmonės kanalą. Jei jau perdavėte kortelės duomenis ar atlikote įtartiną pavedimą, nedelsdami susisiekite su banku ir išsaugokite susirašinėjimą.",
+        "Kelionių agentūroms ir elektroninės prekybos įmonėms šis incidentas primena, kad užsakymų istorija bei pagalbos laiškai taip pat yra jautrūs duomenys. Verta riboti darbuotojų prieigas pagal pareigas, įjungti neįprastų prisijungimų bei masinio duomenų atsisiuntimo stebėseną ir periodiškai peržiūrėti senų rezervacijų saugojimo poreikį."
+      ],
+      "sources": [
+        {
+          "name": "LRT – agentūros laiškas ir atsakymas dėl incidento masto, 2026-12-30",
+          "url": "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3160244/kelioniu-agentura-makalius-patyre-kibernetine-ataka-nutekejo-klientu-duomenys"
+        },
+        {
+          "name": "TV3 – bendrovės pranešimas klientams, 2026-12-30",
+          "url": "https://www.tv3.lt/naujiena/lietuva/perspeja-keleivius-makalius-patyre-asmens-duomenu-saugumo-pazeidima-n1580992"
+        },
+        {
+          "name": "Verslo žinios / BNS – incidento apžvalga, 2026-12-30",
+          "url": "https://www.vz.lt/verslo-aplinka/2026/12/30/isilauzta-i-kelioniu-agenturos-makalius-sistema-nutekejo-klientu-duomenys-594812"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-rocket-rte-web-cve-2026-155261",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-30",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis",
+      "title": "Aktyviai išnaudojama „Rocket TE Web“ spraga kelia pavojų vidiniams įmonių tinklams",
+      "summary": "„Rocket Software“ gruodžio 30 d. atnaujino rekomendacijas dėl CVE-2026-155261, įtrauktos į CISA žinomų išnaudojamų spragų katalogą. Gamintojas ragina atnaujinti sistemas ir patikrinti galimo įsilaužimo požymius.",
+      "body": [
+        "„Rocket Software“ gruodžio 30 d. atnaujintame saugumo pranešime patvirtino, kad žino apie pranešimus dėl CVE-2026-155261 išnaudojimo. Pažeidžiama naršyklėje veikianti terminalo programa „Rocket Terminal Emulator Web Edition“ (RTE Web). Šia technologija įmonės gali naudotis prisijungdamos prie centrinių informacinių sistemų.",
+        "Spragos esmė – nepakankama svarbios funkcijos autentifikacija. Pažeidžiamas serveris gali būti panaudotas kaip neleistinas tarpininkas susisiekti su sistemomis, kurios paprastai nėra tiesiogiai pasiekiamos iš išorės. Todėl net ir tinklo viduje esantys resursai gali atsidurti grėsmės zonoje, jei tinklo segmentai nėra tinkamai atskirti.",
+        "Gamintojo teigimu, RTE Web ir „Web Deployment Manager“ (WDM) reikia skubiai atnaujinti iki 10.3.1.5 versijos. Šios versijos pašalina ir kitas biuletenyje išvardytas saugumo spragas. Atskiro RTE Desktop kliento atnaujinimo dėl šio pranešimo nereikia, tačiau jo diegimus valdantis WDM turi būti atnaujintas.",
+        "CISA įtraukė CVE-2026-155261 į žinomų išnaudojamų pažeidžiamumų katalogą, o JAV federalinėms institucijoms nustatytas gruodžio 31 d. taisymo terminas. Tai nėra Lietuvos įmonėms nustatytas teisinis terminas, tačiau yra svarbus rizikos prioritetizavimo signalas. Bendras paveiktų organizacijų skaičius gamintojo pranešime neatskleistas.",
+        "Gamintojas rekomenduoja pakeisti centrinių sistemų prisijungimo duomenis, saugotus RTE Web arba WDM sesijose, net jeigu pataisos jau įdiegtos. Taip pat reikia peržiūrėti prisijungimų ir tinklo žurnalus. BlackCore rekomenduoja išsaugoti įrašus prieš valant ar atkuriant sistemas, įvertinti netipinį ryšį su vidiniais serveriais ir apriboti prieigą iki būtino minimumo.",
+        "Įmonėms svarbu neapsiriboti vien versijos patikra: pataisa užkerta kelią žinomam išnaudojimo būdui ateityje, bet savaime nepašalina ankstesnės neteisėtos prieigos pasekmių. Aptikus įtartinus požymius reikia taikyti incidentų valdymo procedūrą ir kreiptis į atsakingus specialistus."
+      ],
+      "sources": [
+        {
+          "name": "Rocket Software – oficialus pranešimas, atnaujintas 2026-12-30",
+          "url": "https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712"
+        },
+        {
+          "name": "The Hacker News – CISA katalogo papildymo apžvalga, 2026-12-29",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-lietuvos-elektroniniu-valdzios-vartu-viisp-incidentas",
       "published": "2027-01-01",
       "sourceDate": "2026-12-31",

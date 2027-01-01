@@ -2,6 +2,67 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-kumulus-vape-prestashop-moduliu-atakos-anatomija",
+      "published": "2027-01-01",
+      "sourceDate": "2027-01-01",
+      "category": "BlackCore analizė",
+      "region": "Prancūzija / ES",
+      "title": "Atakos anatomija: „Kumulus Vape“ incidentas parodo, kodėl e. parduotuvės saugumas priklauso ir nuo jos modulių",
+      "summary": "Prancūzijos elektroninės prekybos bendrovė pranešė apie neteisėtą klientų duomenų kopijavimą, o žiniasklaida incidentą sieja su dviem „PrestaShop“ modulių spragomis. Nagrinėjame, kaip mažosios e. parduotuvės gali sumažinti tokio incidento riziką.",
+      "body": [
+        "2027 m. sausio 1 d. Prancūzijos kibernetinio saugumo leidiniai paskelbė apie „Kumulus Vape“ klientams išsiųstą pranešimą. Įmonė nurodė, kad 2026 m. gruodžio pabaigoje aptiko įsilaužimą į vieną savo serverių, kurio metu buvo nukopijuoti klientų duomenys. Nors incidentas užfiksuotas užsienyje, jo pamokos tiesiogiai aktualios Lietuvos prekybininkams, naudojantiems atvirojo kodo e. prekybos platformas ir išorinių kūrėjų plėtinius.",
+        "Kas patvirtinta? Klientams pateiktame pranešime išvardyti vardai, pavardės, gimimo datos, kontaktai, pašto adresai, 2026 m. užsakymų istorija ir apsaugota forma saugoti slaptažodžiai. Slaptažodžių apsaugos metodas neatskleistas, todėl negalima įvertinti, kiek jis atsparus bandymams atkurti slaptažodžius. Bendrovės teigimu, bankinių kortelių informacija nenukentėjo, nes mokėjimus tvarko išoriniai paslaugų teikėjai. Paveiktų klientų skaičius neskelbiamas.",
+        "Techninė incidento pusė žinoma tik iš dalies. Leidinys „Cyberattaque.org“ skelbia, kad neteisėtai prieigai pasinaudota vieno „PrestaShop“ modulio pažeidžiamumu, o vėliau – kito modulio spraga. Pasak leidinio, abu moduliai pašalinti. Jų pavadinimai, konkrečios versijos, CVE identifikatoriai ir išsamūs tyrimo duomenys nepaskelbti. Todėl negalima teigti, kad kiekviena „PrestaShop“ parduotuvė turi tas pačias spragas arba kad pirminis pažeidžiamumas buvo pačioje platformoje.",
+        "Konceptuali incidento schema pagal žiniasklaidos aprašymą: pažeidžiamas parduotuvės modulis → neteisėta prieiga → kito modulio spragos išnaudojimas → klientų ir užsakymų duomenų kopijavimas. Ši schema nusako bendrą rizikos grandinę, o ne patvirtintus techninius išnaudojimo žingsnius. Viešoje svetainėje moduliams suteiktos teisės ir jų ryšiai su duomenų baze gali lemti, kiek žalos padaro vienas pažeidžiamas komponentas. Šiame incidente konkrečios suteiktos teisės nėra viešai dokumentuotos.",
+        "Prekybininkui svarbu suprasti skirtumą tarp pagrindinės sistemos ir papildinių saugumo. Naujausia platformos versija savaime neužtikrina, kad mokėjimo, pristatymo, lojalumo ar apskaitos modulis neturi pažeidžiamumų. Oficialioje 2026 m. lapkričio 24 d. „PrestaShop“ saugumo atmintinėje primenama, kad net administravimo aplinkoje išjungtas plėtinys gali palikti serveryje pasiekiamų failų. Nenaudojamus modulius verta tvarkingai pašalinti, prieš tai įvertinus jų priklausomybes ir išsaugojus atkūrimo kopiją.",
+        "Praktinis patikrinimas prasideda ne nuo įsilaužimo imitavimo, o nuo inventorizacijos. Parduotuvės administratorius turėtų užfiksuoti platformos, PHP, temos ir kiekvieno modulio versiją, kūrėją bei paskutinio atnaujinimo datą. Šį sąrašą reikia palyginti su gamintojų saugumo pranešimais. Atnaujinimus pirmiausia išbandykite atskiroje, apsaugotoje aplinkoje, patikrinkite užsakymą, mokėjimo patvirtinimą ir integracijas, tuomet suplanuokite pakeitimus veikiančioje parduotuvėje. Kritinių pataisų nepalikite iki eilinio metinio atnaujinimo.",
+        "Hipotetinis pavyzdys: nedidelė Lietuvos parduotuvė prieš kelerius metus įdiegė papildomą siuntų etikečių spausdinimo modulį. Vėliau perėjo prie kito vežėjo, tačiau senas papildinys liko serveryje. Jei jo kūrėjas nutraukė palaikymą, savininkui gali padėti ne dar viena nauja apsaugos programa, o kruopštus pasenusių priklausomybių pašalinimas. Tai iliustracinė situacija, ne nustatytas „Kumulus Vape“ incidento scenarijus.",
+        "Jeigu kyla įtarimas dėl įsilaužimo, administratoriui verta išsaugoti pasiekiamus serverio žurnalus ir failų būklės duomenis, suderinti sistemų izoliavimą su hostingo specialistu, ištirti netikėtus administratorių paskyrų, modulių bei failų pakeitimus. Pakeisti atskleistus prieigos duomenis saugioje aplinkoje ir patikrinti atkūrimo kopijas svarbu, tačiau vien spragos pašalinimas neįrodo, kad sistemoje neliko neteisėtos prieigos. Pasak žiniasklaidos, „Kumulus Vape“ atliko platesnį infrastruktūros auditą ir informavo Prancūzijos duomenų apsaugos instituciją CNIL.",
+        "Kontrolinis sąrašas savininkui: dokumentuoti modulius ir jų versijas; pašalinti nereikalingus komponentus; laiku diegti pataisas; riboti administravimo prieigą ir suteikti darbuotojams tik būtinas teises; naudoti dviejų veiksnių autentifikavimą, jei palaikomas; stebėti neįprastą veiklą; laikyti atsargines kopijas atskirai nuo parduotuvės serverio ir patikrinti atkūrimą. Paveiktiems klientams rekomenduojama pasikeisti slaptažodį oficialioje parduotuvėje bei kitose vietose, kur jis buvo kartojamas, ir netikėti netikėtomis žinutėmis vien todėl, kad jose nurodyta tikra užsakymo informacija.",
+        "BlackCore išvada: modulių saugumas nėra vien programavimo komandos rūpestis. Parduotuvės vadovas turi žinoti, kas veikia jo serveryje, kas atsakingas už pataisas ir kaip būtų aptiktas bei suvaldytas incidentas. Pirmas žingsnis – šiandien sudaryti visų modulių sąrašą ir paskirti atsakingą asmenį. Jei reikalinga pagalba vertinant savos e. parduotuvės saugumą ar galimą incidentą, naudokitės BlackCore pagalbos forma."
+      ],
+      "sources": [
+        {
+          "name": "Fuites Infos – klientų pranešimo reprodukcija",
+          "url": "https://fuitesinfos.fr/article/2027-01-01-kumulus-vape"
+        },
+        {
+          "name": "Cyberattaque.org – incidento techninės aplinkybės",
+          "url": "https://www.cyberattaque.org/kumulus-vape-victime-dune-cyberattaque-apres-lexploitation-de-deux-failles-prestashop/"
+        },
+        {
+          "name": "PrestaShop Project – oficiali parduotuvių saugumo atmintinė",
+          "url": "https://build.prestashop-project.org/news/2026/security-hygiene-for-prestashop-stores/"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-galeries-lafayette-pirkimu-istorijos-incidentas",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-31",
+      "category": "Duomenų nutekėjimai",
+      "region": "Prancūzija / ES",
+      "title": "„Galeries Lafayette“ pranešė apie klientų duomenų incidentą: paveikta ir pirkimų istorija",
+      "summary": "Prancūzijos prekybos tinklas informavo klientus apie gruodžio 29 d. įvykusį duomenų saugumo incidentą. Užsakymų ir pristatymo informacija didina tikslinio sukčiavimo riziką, nors banko duomenys bei slaptažodžiai, bendrovės teigimu, nepaveikti.",
+      "body": [
+        "2026 m. gruodžio 31 d. du Prancūzijos kibernetinio saugumo leidiniai paskelbė informaciją iš „Galeries Lafayette“ klientams išsiųsto pranešimo. Jame bendrovė nurodė, kad gruodžio 29 d. įvyko saugumo incidentas, susijęs su internetinės prekybos klientų informacija, ir buvo imtasi veiksmų jam sustabdyti.",
+        "Pranešime tarp paveiktų duomenų išvardytos klientų tapatybės ir kontaktinės informacijos kategorijos, pristatymo bei sąskaitų adresai, lojalumo kortelių numeriai ir pirkinių sąrašai. Bendrovė teigia, jog slaptažodžiai ir bankiniai duomenys nepaveikti. Kiek žmonių incidentas palietė, neatskleista; taip pat nėra patvirtinta, ar paveikti duomenys buvo nukopijuoti.",
+        "Užsakymų istorija kelia specifinę riziką: netikras klientų aptarnavimo ar siuntų pristatymo pranešimas gali atrodyti patikimas, jeigu jame pateikiama gavėjui pažįstama informacija apie pirkinį. Tai vertintina kaip galima sukčiavimo rizika, o ne įrodymas, kad tokios atakos jau vykdomos prieš šios bendrovės klientus.",
+        "Pirkėjams rekomenduojama užsakymų būklę tikrinti patiems atsidarant oficialią parduotuvę, nesinaudoti netikėtose žinutėse pateiktomis prisijungimo ar mokėjimo nuorodomis ir neatskleisti banko patvirtinimo kodų tariamam parduotuvės darbuotojui. Kilus įtarimams, susisiekti su prekybininku reikėtų savarankiškai surastais oficialiais kontaktais.",
+        "Lietuvos e. parduotuvėms šis incidentas primena būtinybę riboti prieigą prie pirkimų istorijos ir reguliariai patikrinti, kuriems darbuotojams bei išoriniams paslaugų tiekėjams prieinami klientų kontaktai. Taip pat verta parengti klientų informavimo procedūrą, kad incidento atveju pirkėjai aiškiai žinotų, kaip atpažinti oficialius įmonės pranešimus."
+      ],
+      "sources": [
+        {
+          "name": "FrenchBreaches – klientams pateikto pranešimo apžvalga",
+          "url": "https://frenchbreaches.com/alertes/galeries-lafayette-incident-securite-donnees-clients-mybhlcbo478erbfd"
+        },
+        {
+          "name": "Cyberattaque.org – incidento patvirtinimas ir duomenų kategorijos",
+          "url": "https://www.cyberattaque.org/galeries-lafayette-les-historiques-dachats-des-clients-en-fuite/"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-a2a-italijos-energetikos-klientu-duomenu-incidentas",
       "published": "2027-01-01",
       "sourceDate": "2027-01-01",

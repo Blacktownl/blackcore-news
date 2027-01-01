@@ -2,6 +2,74 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-praktinis-mokymas-duomenu-incidento-72-valandos",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-30",
+      "category": "BlackCore analizė",
+      "region": "Lietuva",
+      "title": "Praktinis mokymas: ką mažoji įmonė turi padaryti per pirmąsias 72 valandas nustačiusi klientų duomenų pažeidimą",
+      "summary": "VDAI gruodžio 30 d. įspėjo apie išaugusį pranešimų dėl duomenų pažeidimų skaičių. BlackCore pateikia praktinę veiksmų seką mažoms įmonėms, kuriai svarbu ne tik sustabdyti incidentą, bet ir apsaugoti klientus nuo tolesnės žalos.",
+      "body": [
+        "2026 m. gruodžio 30 d. Valstybinė duomenų apsaugos inspekcija (VDAI) pranešė apie gruodį išryškėjusią tendenciją: daugėja su kibernetiniais įvykiais susijusių asmens duomenų saugumo pažeidimų pranešimų, ypač finansų ir turizmo srityse. Inspekcija jau pastebėjo bandymų panaudoti paveiktą informaciją sukčiavimui. Tai svarbi pamoka ir Lietuvos elektroninėms parduotuvėms, servisams bei kitoms mažosioms įmonėms, saugančioms užsakymų, sąskaitų, klientų kontaktų ar registracijos duomenis.",
+        "Pažeidimo nustatymas nėra vien techninio gedimo šalinimas. Įmonei tenka vienu metu stabdyti neleistiną prieigą, išsiaiškinti, kas galėjo būti paveikta, ir spręsti, kaip informuoti klientus. VDAI primena BDAR 33 straipsnio taisyklę: kai apie pažeidimą būtina pranešti priežiūros institucijai, tai daroma be nepagrįsto delsimo ir, jei įmanoma, per 72 valandas nuo sužinojimo. Ne kiekvienam pažeidimui taikoma ši pranešimo pareiga. Esant didelei rizikai žmonių teisėms ir laisvėms gali tekti operatyviai informuoti ir pačius žmones pagal 34 straipsnį, atsižvelgiant į jame numatytas išimtis.",
+        "Pirmoji valanda: paskirkite vieną atsakingą asmenį, užrašykite, kada gauta informacija, kas ją pateikė ir kokiais požymiais ji grindžiama. Jei matyti neleistina veikla, kartu su sistemos prižiūrėtoju apribokite pažeistą paskyrą ar integraciją. Nepanaikinkite įvykių žurnalų ir aklai neperrašykite serverio: svarbu išsaugoti įrodymus, kurie padės įvertinti incidento mastą. Jeigu tai išorinio tiekėjo paslauga, įtraukite jo saugumo komandą oficialiu kanalu ir paprašykite išsaugoti susijusius žurnalus.",
+        "Pirmosios 24 valandos: sudarykite lentelę, kurioje kiekvienai paveiktai sistemai pažymėkite keturis dalykus: kokie duomenys joje laikomi, kas turėjo prieigą, koks laikotarpis tiriamas ir kokie įrodymai turimi. Prie kiekvieno teiginio įrašykite statusą – patvirtinta, įtariama arba nežinoma. Atskirai įvertinkite, ar tarp duomenų galėjo būti prisijungimo informacijos, dokumentų, užsakymo detalių arba finansinių duomenų. Šis skirstymas padės nuspręsti, kokios konkrečios pagalbos klientams reikia, o ne išsiųsti visiems vienodą bendro pobūdžio įspėjimą.",
+        "Pirmosios 48 valandos: peržiūrėkite savo sistemų administravimo teises, išorės rangovų paskyras, masinio duomenų eksporto įvykius ir neįprastus prisijungimus. Patikrinkite, ar pažeistos prieigos tikrai atšauktos ir ar pakeisti susiję prisijungimo duomenys. Jei informacijos trūksta, neatidėkite rizikos vertinimo iki galutinės techninės išvados. Dokumentuokite, kodėl nutarta pranešti arba nepranešti priežiūros institucijai, o esant neaiškumui kreipkitės į duomenų apsaugos specialistą.",
+        "Klientams išsiųstas pranešimas turi būti suprantamas žmogui, neturinčiam techninių žinių: kokia informacija galėjo būti paveikta, kas jau padaryta, ką pats klientas turi atlikti ir kur gauti patikimą atsakymą. Pranešime nenaudokite nereikalingų prisijungimo ar mokėjimo nuorodų; klientui rekomenduokite savarankiškai atverti įprastą svetainę ar programėlę. Pateikite aiškų perspėjimą, kad žinutėje esantis tikras užsakymo numeris dar neįrodo siuntėjo tapatybės.",
+        "Hipotetinis pavyzdys: elektroninės parduotuvės darbuotojas pastebi neįprastą klientų eksporto įvykį. Įmonė išjungia konkrečią integraciją, išsaugo žurnalus ir su hostingo tiekėju aiškinasi, ar buvo skaityti užsakymų įrašai. Kol neaišku, ar nukentėjo mokėjimo duomenys, įmonė neteigia nei kad kortelių informacija pavogta, nei kad ji neabejotinai saugi. Jei patvirtinama rizika klientams, jiems pateikiamas aktualus perspėjimas. Tai iliustracija, o ne konkrečios įmonės incidentas.",
+        "Kontrolinis sąrašas iki 72 valandų: ar užfiksuotas sužinojimo momentas; ar sustabdyta žalinga veikla; ar išsaugoti įrodymai; ar nustatytos paveiktos duomenų kategorijos; ar pagrįstai įvertinta rizika žmonėms; ar įvykdytos taikomos informavimo pareigos; ar įmonė turi kanalą klientų klausimams; ar paskirta kita peržiūros data. Nepavykus laiku surinkti visų faktų, pasitarkite dėl pirminio pranešimo ir papildomos informacijos pateikimo vėliau.",
+        "BlackCore išvada: incidentas nesibaigia uždarius spragą. Įmonės užduotis – kuo greičiau sumažinti realią žalą, išlaikyti įrodymus ir sudaryti klientams sąlygas apsisaugoti. Dar prieš incidentą verta išbandyti šią seką naudojant išgalvotą scenarijų. Jei įmonei reikia pagalbos įvertinant techninę problemą, galima kreiptis per BlackCore svetainės pagalbos formą."
+      ],
+      "sources": [
+        {
+          "name": "VDAI – oficialus perspėjimas, 2026-12-30",
+          "url": "https://vdai.lrv.lt/lt/naujienos/vdai-ispeja-daugejant-kibernetiniu-incidentu-finansu-ir-turizmo-sektoriuose-gyventojai-ir-duomenu-valdytojai-raginami-buti-itin-budrus-3v3/"
+        },
+        {
+          "name": "VDAI – rekomendacijos duomenų valdytojams, 2026-12-30",
+          "url": "https://vdai.lrv.lt/public/canonical/1798622297/1717/2026-12-30_Rekomendacijos%20duomenu%20valdytojams.pdf"
+        },
+        {
+          "name": "VDAI – rekomendacijos gyventojams, 2026-12-30",
+          "url": "https://vdai.lrv.lt/public/canonical/1798622308/1718/2026-12-30_Rekomendacijos%20gyventojams.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-scylladb-cryptocom-debesijos-atakos-anatomija",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-31",
+      "category": "BlackCore analizė",
+      "region": "Pasaulis",
+      "title": "Atakos anatomija: „Scylla Cloud“ incidentas atskleidė debesijos valdymo riziką „Crypto.com“ ir kitiems klientams",
+      "summary": "Gruodžio 31 d. „Crypto.com“ perspėjo, kad per jos duomenų bazių tiekėjo incidentą galėjo būti paveikti biržos klientų sandorių įrašai. Ankstesnis „ScyllaDB“ ir incidentą tyrusios „NebuSec“ atskleidimas parodo, kodėl kūrimo aplinkos turi būti atskirtos nuo klientų infrastruktūros.",
+      "body": [
+        "2026 m. gruodžio 31 d. apie galimą sandorių informacijos atskleidimą pranešė kriptoturto prekybos platforma „Crypto.com“. Pasak jos pareiškimą apžvelgusios „Crypto.news“, bendrovė susisiekė su potencialiai paveiktais „Exchange“ klientais ir teigia, kad jų lėšoms incidentas grėsmės nekėlė. Kiek žmonių gavo pranešimus ir kokie tiksliai sandorių įrašų laukai buvo pasiekti, viešai neįvardyta. Todėl galimo atskleidimo negalima prilyginti patvirtintai visų biržos klientų duomenų vagystei.",
+        "Duomenų bazių tiekėjas „ScyllaDB“ gruodžio 19 d. viešai paskelbė apie ataką, kuri, pagal vėliau patikslintą tyrimą, vyko gruodžio 16–19 dienomis. Bendrovės užsakymu incidentą tyrusi „NebuSec“ gruodžio 22 d. paskelbė techninę ataskaitą. Tiekėjo teigimu, problemos priežastis buvo jo debesijos infrastruktūra, o ne pati „ScyllaDB“ duomenų bazės programinė įranga. Savarankiškai valdoma atvirojo kodo ir „Enterprise“ programinė įranga į šio incidento apimtį nepateko.",
+        "Pirminės prieigos tipas buvo iki tol nežinomas pažeidžiamumas vidinėje programinės įrangos kūrimo stebėjimo paslaugoje. Tyrėjai jį susiejo su SSRF klase – situacija, kai serverio atliekamos tinklo užklausos nėra tinkamai apribotos. Saugumo požiūriu esminė problema buvo ta, kad kūrimo infrastruktūroje pasiekiami privilegijuoti prisijungimo duomenys leido plėsti prieigą ir į kitas aplinkas. Nereikia žinoti konkretaus pažeidžiamumo išnaudojimo būdo, kad būtų galima suprasti pagrindinę apsaugos pamoką.",
+        "Konceptuali schema: pažeista kūrimo paslauga → neteisėta prieiga prie privilegijuotų paskyrų → rizika debesijos valdymo sistemai → dalies klientų duomenų bazių prieigos pažeidimas. Tai supaprastinta incidento schema gynybai suprasti, o ne instrukcija. Pavojingiausias ryšys čia buvo tarp aplinkų, kurios turėtų turėti kuo mažiau tarpusavio priklausomybių: programos kūrimo sistemos neturėtų automatiškai suteikti plačios prieigos prie realių klientų duomenų.",
+        "Incidentas aptiktas pastebėjus netikėtus debesijos tinklo prieigos nustatymų pakeitimus. Bendrovė įtraukė išorės tyrėjus, pašalino neleistinas prieigas, pakeitė kompromituotus prisijungimo duomenis ir laikinai apribojo valdymo portalo veikimą. Tiekėjo tyrimas parodė neįprastą duomenų skaitymą dalyje klientų infrastruktūros. Tai svarbus skirtumas: atvertas prieigos kelias savaime neįrodo, kad visi ten saugoti duomenys buvo perskaityti, todėl kiekvieno kliento poveikis vertinamas atskirai.",
+        "Ką tai reiškia mažoms įmonėms? Net nesinaudojant „ScyllaDB“, panaši rizika egzistuoja, kai svetainės kūrėjas, hostingo teikėjas ar automatizavimo platforma turi plačias teises jūsų elektroninės parduotuvės duomenų bazėje. Hipotetinis pavyzdys: bandomajai parduotuvei naudojama ta pati administratoriaus paskyra kaip veikiančiai svetainei. Pažeidus bandymų aplinką gali būti paveikta ir reali parduotuvė. Tai nėra šio incidento dalyvio pavyzdys, bet leidžia suprasti, kodėl izoliacija svarbi net mažai komandai.",
+        "Praktinė patikra savo infrastruktūroje: surašykite kūrimo, bandymų ir gamybinės aplinkos paskyras; patikrinkite, ar jos naudoja atskirus prisijungimo duomenis bei atskiras prieigos teises; peržiūrėkite administravimo sąsajų prieinamumą iš interneto; patikrinkite, ar gaunate pranešimus apie netikėtus teisių ir tinklo nustatymų pakeitimus. Kiekvienam išoriniam tiekėjui iš anksto numatykite, kaip atšauktumėte jo prieigą nesustabdydami visos veiklos.",
+        "„Crypto.com“ klientams verta savarankiškai atidaryti įprastą programėlę arba svetainę, peržiūrėti paskyros pranešimus ir įtartiną veiklą. Nesinaudokite neplanuotame laiške pateikta nuoroda, neatskleiskite patvirtinimo kodų ir neperkelkite lėšų tariamam pagalbos darbuotojui prašant. Net jei informacija apie jūsų sandorį pranešime teisinga, ji nėra siuntėjo tapatybės įrodymas.",
+        "BlackCore išvada: debesijos paslaugos patikimumo negalima vertinti vien pagal duomenų bazės technologiją ar šifravimą. Tikroji gynyba prasideda nuo aiškaus privilegijų atskyrimo, stebėsenos ir gebėjimo atšaukti kompromituotą prieigą. Šiandien pirmiausia patikrinkite, ar bandomosios sistemos ir išorinių partnerių paskyros negali be būtinybės pasiekti veikiančios klientų infrastruktūros. Jei reikia pagalbos vertinant savo sistemų atskyrimą, naudokitės BlackCore svetainės pagalbos forma."
+      ],
+      "sources": [
+        {
+          "name": "Crypto.news – „Crypto.com“ pareiškimo apžvalga, 2026-12-31",
+          "url": "https://crypto.news/crypto-com-scylladb-transaction-data-security-incident/"
+        },
+        {
+          "name": "ScyllaDB – oficialus incidento pranešimas ir atnaujinimai, nuo 2026-12-19",
+          "url": "https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/"
+        },
+        {
+          "name": "NebuSec – incidento tyrimas, 2026-12-22",
+          "url": "https://nebusec.ai/research/scylladb-security-incident/"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-woolworths-kibernetiniu-incidentu-pardavimu-poveikis",
       "published": "2027-01-01",
       "sourceDate": "2026-12-31",

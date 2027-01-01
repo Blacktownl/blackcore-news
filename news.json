@@ -2,6 +2,33 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-mykolo-romerio-universiteto-kibernetinis-incidentas",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-31",
+      "category": "Įsilaužimai",
+      "region": "Lietuva",
+      "title": "Mykolo Romerio universitetas patvirtino neteisėtą prieigą prie informacinių sistemų",
+      "summary": "Gruodžio 29 dieną universitete aptiktas kibernetinis incidentas, dėl kurio izoliuota dalis informacinių sistemų. Tyrėjai dar aiškinasi, ar buvo paveikti asmens duomenys.",
+      "body": [
+        "2026 m. gruodžio 31 d. Mykolo Romerio universitetas (MRU) oficialiai paskelbė apie dviem dienomis anksčiau aptiktą saugumo incidentą. Universitetas nustatė neteisėtą prieigą prie dalies savo informacinės infrastruktūros ir ėmėsi priemonių grėsmei apriboti.",
+        "Paveikti ištekliai buvo atjungti nuo kitų sistemų. Dėl šios priežasties kai kurios universiteto elektroninės paslaugos gali būti laikinai nepasiekiamos. Apie incidentą žino Nacionalinis kibernetinio saugumo centras, policija ir Valstybinė duomenų apsaugos inspekcija, pradėtas ikiteisminis tyrimas.",
+        "Kol kas nėra paskelbta, kokiu būdu buvo gauta neteisėta prieiga, kokia konkreti informacija galėjo būti pasiekta ar ar ji buvo nukopijuota. Todėl šio įvykio dar negalima vadinti patvirtinta studentų ar darbuotojų duomenų vagyste. Universitetas numato atskirai informuoti asmenis, kuriems tyrimo išvados rodys didesnę riziką.",
+        "Studentams ir darbuotojams svarbu saugotis laiškų, kuriuose prisidengiant universiteto vardu raginama skubiai atnaujinti paskyrą, įvesti slaptažodį ar patvirtinti prisijungimą. Oficialias slaptažodžių keitimo instrukcijas reikia tikrinti universiteto svetainėje, o ne naudotis netikėtai atsiųstomis nuorodomis. Jei tas pats slaptažodis naudojamas kitose paskyrose, jį ten verta pakeisti į unikalų.",
+        "Šis incidentas primena ir mažoms įmonėms aktualų principą: atskyrus informacines sistemas bei apribojus paskyrų teises, galima sumažinti vieno pažeidimo poveikį visai organizacijai. Administratoriams naudinga iš anksto numatyti, kaip izoliuoti įtartiną sistemą, išsaugoti audito žurnalus ir saugiai atkurti paslaugas.",
+        "BlackCore rekomenduoja MRU bendruomenės nariams sekti oficialius universiteto pranešimus, o pastebėjus neįprastų prisijungimų ar įtartiną susirašinėjimą kreiptis į universiteto IT specialistus. Iki tyrimo pabaigos svarbu neplatinti nepatvirtintų teiginių apie galimai nutekėjusią informaciją."
+      ],
+      "sources": [
+        {
+          "name": "Mykolo Romerio universitetas – oficialus pranešimas (2026-12-31)",
+          "url": "https://www.mruni.eu/news/informacija-apie-kibernetinio-saugumo-incidenta-mykolo-romerio-universitete/"
+        },
+        {
+          "name": "LRT / ELTA (2027-01-01)",
+          "url": "https://archyvai.lrt.lt/naujienos/mokslas-ir-it/11/3162035/neteisetai-prisijungta-prie-mru-sistemu-pradetas-ikiteisminis-tyrimas"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-kumulus-vape-prestashop-moduliu-atakos-anatomija",
       "published": "2027-01-01",
       "sourceDate": "2027-01-01",

@@ -2,6 +2,64 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-foxit-admin-console-entra-incidentas",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-31",
+      "category": "Įsilaužimai",
+      "region": "Pasaulis",
+      "title": "„Foxit“ patvirtino įsilaužimą: įmonėms būtina atšaukti „Microsoft Entra“ integracijos raktus",
+      "summary": "„Foxit“ paskelbė, kad užpuolikai pasiekė dalį klientų integracijų nustatymų ir autentifikavimo duomenų. Skubi platformos pataisa nepanaikina jau nutekėjusių prieigos raktų.",
+      "body": [
+        "2026 m. gruodžio 31 d. dokumentų valdymo platformos „Foxit“ kūrėjai paskelbė oficialų pranešimą apie saugumo incidentą, susijusį su „Foxit Admin Console“. Tyrimas atskleidė netinkamą skirtingų klientų aplinkų prieigos atskyrimą, dėl kurio neįgalioti asmenys galėjo pasiekti tam tikrus integracijų nustatymus ir autentifikavimo duomenis.",
+        "Incidentas susijęs su SAML vieningo prisijungimo duomenimis bei dalimi „Microsoft Entra ID“ katalogų sinchronizavimo prieigos raktų. „Foxit“ taip pat užfiksavo neteisėtus prisijungimus prie „Entra ID“ programų. Kibernetinio saugumo bendrovė „Huntress“ pranešė, kad pirminės patikros metu sėkmingų įtartinų prisijungimų aptiko 75 iš 100 aplinkų, kuriose nustatė bandymus. Tai nėra bendras visų nukentėjusių „Foxit“ klientų skaičius.",
+        "Poveikis kiekvienai organizacijai priklauso nuo integracijai suteiktų teisių. Vienur pavojus gali apsiriboti darbuotojų ir grupių katalogo informacija, kitur platesnės pašto ar debesijos administravimo teisės gali kelti didesnę riziką. Vien neteisėtas autentifikavimas dar neįrodo, kad konkretūs dokumentai ar laiškai buvo perskaityti; incidento mastas tebetiriamas.",
+        "Gamintojas įdiegė skubią pataisą gruodžio 30 d., tačiau ji automatiškai neatšaukia anksčiau sukurtų prieigos raktų. Organizacijų administratoriai turėtų pašalinti „Foxit“ katalogų sinchronizavimo raktus, įskaitant senus ir pakeistus raktus, ir neatnaujinti sinchronizavimo, kol gamintojas patvirtins, kad tai saugu. SAML prisijungimo nustatymus reikia įvertinti atskirai.",
+        "Patikrinkite „Entra“ programų prisijungimų ir audito žurnalus, išsaugokite jų kopijas, peržiūrėkite programų teises ir neautorizuotus jų pakeitimus. Jei integracijai suteikta prieiga prie pašto, duomenų keitimo arba „Azure“ administravimo funkcijų, incidentui suteikite aukštą prioritetą. IT paslaugų teikėjams verta patikrinti kiekvieną prižiūrimą klientų aplinką.",
+        "BlackCore rekomenduoja įmonėms neapsiriboti slaptažodžių keitimu ar įprastu PDF programos atnaujinimu: šiame incidente svarbiausia patikrinti centralizuotas dokumentų platformos integracijas ir atšaukti galimai paveiktus jų autentifikavimo duomenis."
+      ],
+      "sources": [
+        {
+          "name": "Foxit – oficialus saugumo pranešimas, 2026-12-31",
+          "url": "https://www.foxit.com/support/security-advisories/"
+        },
+        {
+          "name": "Foxit – oficiali incidento būklė",
+          "url": "https://status.foxit.com/history/inci_EjaXR3OZucx42A"
+        },
+        {
+          "name": "Huntress – incidento tyrimas, 2026-12-31",
+          "url": "https://support.huntress.io/hc/en-us/articles/59151618217235-2026-December-Foxit"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-zapier-looker-klientu-duomenu-incidentas",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-31",
+      "category": "Duomenų nutekėjimai",
+      "region": "Pasaulis",
+      "title": "„Zapier“ atskleidė duomenų incidentą: automatizacijose įrašyti API raktai laikytini kompromituotais",
+      "summary": "„Zapier“ pranešė apie neteisėtą prieigą prie vidinės analitikos sistemos ir klientų automatizacijų konfigūracijos duomenų. Įmonės, kurios prieigos raktus įrašė tiesiai į automatizacijų žingsnius, turėtų juos pakeisti.",
+      "body": [
+        "2026 m. gruodžio 31 d. automatizavimo platforma „Zapier“ paskelbė saugumo biuletenį apie incidentą, įvykusį anksčiau tais pačiais metais. Bendrovės teigimu, neįgaliotas asmuo pasinaudojo darbuotojo paskyra ir nuo kovo 30 iki liepos 27 d. vidinėje analitikos sistemoje „Looker“ vykdė užklausas, susijusias su klientų įrašais bei automatizacijų nustatymais.",
+        "Užklausos apėmė klientų vardus, el. pašto adresus, slaptažodžių maišos reikšmes ir dalį pagalbos bilietų turinio. Tyrimas dar vyksta, todėl tikslus paveiktų klientų skaičius ir visų paveiktų duomenų apimtis nėra patvirtinti. Bendrovė uždarė pažeistos paskyros prieigą ir sustiprino vidinės analitikos autentifikavimą.",
+        "Didžiausia praktinė rizika smulkiajam verslui kyla tuomet, kai API raktai, prieigos žetonai ar slaptažodžiai buvo tiesiogiai įrašyti į automatizacijų parametrus. Tokie prisijungimo duomenys gali suteikti prieigą prie CRM, e. parduotuvės ar kitų prijungtų sistemų. „Zapier“ rekomenduoja laikyti šiuos duomenis atskleistais net jei nepavyko nustatyti, ar konkreti reikšmė buvo panaudota.",
+        "Svarbi išlyga: bendrovė iki šiol nerado požymių, kad būtų paveikta standartinė šifruota „App Connections“ prisijungimo duomenų saugykla arba automatizacijų vykdymo metu apdoroti duomenys. Todėl nereikia automatiškai laikyti visų platformos integracijų kompromituotomis. Tačiau ta pati prieigos reikšmė galėjo būti įrašyta ir nesaugiai, tiesiogiai į automatizacijos žingsnį.",
+        "Naudokite platformos „Credential Cleanup Tool“, bet patikrinkite ir senas, sustabdytas bei ištrintas automatizacijas pagal savo integracijų apskaitą. Įrankis neapima visų senų versijų ir gali nepastebėti kai kurių neįprastai saugomų reikšmių. Pakeiskite galimai paveiktus raktus juos išdavusioje paslaugoje, atnaujinkite priklausomas automatizacijas ir panaikinkite senų raktų galiojimą.",
+        "BlackCore rekomenduoja peržiūrėti prijungtų sistemų veiklos žurnalus, įjungti dviejų veiksnių autentifikavimą ir ateityje naudoti specialiai prisijungimo duomenims skirtą saugyklą. Automatizacijos ištrynimas nėra pakaitalas prieigos rakto atšaukimui."
+      ],
+      "sources": [
+        {
+          "name": "Zapier – oficialus saugumo biuletenis, 2026-12-31",
+          "url": "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool"
+        },
+        {
+          "name": "TMC Insight – incidento apžvalga, 2026-12-31",
+          "url": "https://insight.tmcnet.com/insight/intruder-queried-zapier-customer-records-for-four-months-265498"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-digger-nuotolinio-valdymo-programu-piktnaudziavimas",
       "published": "2027-01-01",
       "sourceDate": "2026-12-31",

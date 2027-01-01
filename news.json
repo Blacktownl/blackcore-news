@@ -2,6 +2,67 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-plaud-garso-irasu-debesijos-incidentas",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-31",
+      "category": "Duomenų nutekėjimai",
+      "region": "Pasaulis / ES",
+      "title": "„Plaud“ debesijos incidentas: neteisėtai pasiekti klientų pokalbių įrašai ir DI santraukos",
+      "summary": "DI užrašų platforma „Plaud“ patvirtino, kad pašalinis asmuo pasiekė dalies klientų garso įrašus, transkripcijas ir santraukas. Įmonėms verta įvertinti, kokia konfidenciali informacija galėjo būti įrašyta į paveiktas darbo erdves.",
+      "body": [
+        "2026 m. gruodžio 31 d. paskelbtame saugumo pranešime „Plaud“ nurodė, kad gruodžio 15 d. aptiko įtartiną veiklą ribotoje savo „Amazon Web Services“ (AWS) duomenų saugyklos dalyje. Gruodžio 31 d. bendrovė nustatė, kad incidentas paveikė dalies klientų darbo erdvių failus, ir pradėjo informuoti naudotojus.",
+        "Tyrimo duomenimis, neteisėtai pasiekti kai kurie garso įrašai, pokalbių tekstinės transkripcijos ir dirbtinio intelekto parengtos santraukos. Paveiktų klientų skaičius ir konkretus prieigos būdas nepaskelbti. Bendrovė teigia šiuo metu neturinti duomenų, patvirtinančių neteisėtą pasiektos informacijos panaudojimą; tai nereiškia, kad tokios rizikos nėra.",
+        "Pasak „Plaud“, neteisėta prieiga sustabdyta, apie incidentą informuota teisėsauga, o pasitelkti nepriklausomi specialistai patvirtino, kad prieigos problema pašalinta. Paslaugos nenutrūko, fiziniai įrenginiai, bendrovės teigimu, išlieka saugūs.",
+        "Skirtingai nuo įprasto kontaktinių duomenų nutekėjimo, susitikimų įrašuose gali būti komercinių paslapčių, klientų duomenų ar privačių pokalbių. Tai galimo poveikio pavyzdžiai, o ne patvirtintos konkrečių klientų žalos ataskaita. Incidentas ypač aktualus įmonėms, kurios DI stenogramas naudoja kasdieniame darbe.",
+        "Naudotojams rekomenduojama savarankiškai atverti oficialią „Plaud“ paskyrą ir patikrinti pranešimus, o komandos nariams kreiptis į darbo erdvės administratorių. Pranešimai siunčiami etapais, todėl negautas laiškas dar nepatvirtina, kad paskyra nepaveikta. Neatskleiskite slaptažodžių, patvirtinimo kodų ar mokėjimo duomenų tariamai pagalbos tarnybai; įjunkite dviejų žingsnių autentifikavimą, jei dar nenaudojate.",
+        "BlackCore rekomenduoja paveiktoms įmonėms išsaugoti gautą pranešimą, inventorizuoti galimai jautrių įrašų turinį ir informuoti už informacijos saugą bei duomenų apsaugą atsakingus asmenis. Dviejų žingsnių autentifikavimas padeda apsaugoti paskyrą, tačiau savaime nepanaikina tiekėjo infrastruktūros incidento pasekmių."
+      ],
+      "sources": [
+        {
+          "name": "Plaud – oficialus incidento pranešimas, 2026-12-31",
+          "url": "https://security.plaud.ai/notice"
+        },
+        {
+          "name": "Cyberattaque.org – 2027-01-01",
+          "url": "https://www.cyberattaque.org/cyberattaque-de-plaud-des-enregistrements-audio-et-des-conversations-confidentielles-compromis/"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-forgejo-cve-2026-159194-atakos-anatomija",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-28",
+      "category": "BlackCore analizė",
+      "region": "Pasaulis / ES",
+      "title": "Atakos anatomija: kritinė „Forgejo“ spraga ir automatizuoto programų diegimo pasitikėjimo ribos",
+      "summary": "CERT-FR perspėjo apie CVE-2026-159194, leidusią pažeisti „Forgejo“ automatizuotų užduočių saugumą ir kelti grėsmę saugyklų paslaptims. Šis atvejis parodo, kodėl programinio kodo saugyklos ir diegimo sistemos turi būti apsaugotos kaip kritinė verslo infrastruktūra.",
+      "body": [
+        "Kas nutiko? 2026 m. gruodžio 28 d. Prancūzijos kibernetinio saugumo incidentų valdymo centras CERT-FR paskelbė perspėjimą apie „Forgejo“ pažeidžiamumą CVE-2026-159194, o gruodžio 29 d. patikslino paveiktų versijų informaciją. Spragos pavojingumas CVSS 3.1 skalėje įvertintas 9,9 balo iš 10. CERT-FR nurodo turintis pagrįstą informaciją apie išnaudojimą nuo gruodžio 24 d. Tai nėra šiandien įvykęs įsilaužimas: kalbame apie gruodžio pabaigoje atskleistą problemą, kuri išlieka aktuali neatnaujinusiems administratoriams.",
+        "Technologijos esmė. „Forgejo“ skirta programiniam kodui saugoti ir komandų darbui organizuoti. Ji taip pat leidžia automatizuoti testus, programų surinkimą ir leidinių parengimą. Tokia automatizavimo sistema turi vykdyti patikimas užduotis, išlaikydama aiškią ribą tarp išorės dalyvių pateikto kodo ir organizacijos kontroliuojamų privilegijuotų procesų. CVE įraše nurodoma, kad dėl spragos ši riba galėjo būti pažeista ir vykdoma užpuoliko valdoma užduotis, turinti prieigą prie saugyklos paslapčių. Tai paaiškina, kodėl pažeidžiamumas svarbus net tuomet, kai pati saugykla nekaupia klientų asmens duomenų.",
+        "Konceptuali rizikos schema: nepatikimas programinio kodo pakeitimas → pažeista automatizavimo pasitikėjimo riba → pavojus saugomiems prieigos duomenims → galimas poveikis susijusioms sistemoms. Ši schema vaizduoja pažeidžiamumo sukurtas rizikas, o ne patvirtintą kiekvienos atakos eigą. Vieši CVE ir CERT-FR dokumentai nėra išsamios nukentėjusių organizacijų tyrimų ataskaitos; iš jų negalima nustatyti, kiek prieigos raktų buvo pavogta ar kiek klientų sistemų nukentėjo.",
+        "Kodėl tai svarbu smulkiam verslui? Jeigu įmonė automatiškai diegia savo interneto svetainę, e. parduotuvę ar vidinę aplikaciją, jos kodo saugykla gali būti susieta su debesijos paslaugomis, serveriu ir programų paketų registru. Vienas netinkamai apsaugotas diegimo raktas gali turėti gerokai platesnes teises nei reikia vienam testui atlikti. Todėl administratoriui būtina žinoti ne tik saugyklos naudotojų skaičių, bet ir kokius išteklius gali pasiekti automatizavimo sistemos. Rizika aktuali ir išorės programuotojų projektus prižiūrinčioms agentūroms.",
+        "Pirminė gynybinė patikra. Nustatykite, ar organizacija pati administruoja „Forgejo“, užfiksuokite įdiegtą versiją ir palyginkite ją su gamintojo pranešimais. CERT-FR nurodo pataisytas 15.0.15 ir 17.0.5 versijas, išleistas gruodžio 23 d.; neprižiūrimų šakų naudotojams reikia pereiti į palaikomą šaką. Prieš atnaujinant pasirūpinkite duomenų ir konfigūracijos kopija, patikrinkite atkūrimo galimybes. Jei skubiai atnaujinti neįmanoma, įvertinkite laikiną rizikingų automatizuotų funkcijų sustabdymą ir išorinės prieigos apribojimą.",
+        "Incidentų aptikimas ir suvaldymas. Jeigu buvo naudojama pažeidžiama versija, neapsiribokite naujos versijos įdiegimu. Išsaugokite audito bei automatizavimo žurnalus prieš pakeisdami konfigūraciją. Peržiūrėkite netikėtai vykdytas užduotis, saugyklų teisių pakeitimus, nežinomas prieigas ir neplanuotus programų diegimus. Radę nukrypimų įtraukite atsakingą administratorių ar incidentų tyrėją, izoliuokite paveiktą aplinką ir koordinuotai atšaukite galimai atskleistus raktus. Pataisa sumažina tolesnio spragos išnaudojimo pavojų, tačiau negali automatiškai atšaukti anksčiau nutekėjusio prisijungimo rakto.",
+        "Hipotetinis pavyzdys. Nedidelė Lietuvos skaitmeninių paslaugų agentūra prižiūri dešimt klientų svetainių ir automatizuotam diegimui naudoja vieną bendrą aukštų teisių raktą. Įvykus automatizavimo aplinkos kompromitavimui, šis raktas teoriškai sukeltų riziką visoms dešimčiai svetainių. Jeigu kiekvienam klientui būtų suteiktas atskiras ribotų teisių raktas, o testavimo aplinka būtų atskirta nuo gamybinės, galimą žalą būtų lengviau apriboti. Tai iliustracinė situacija, ne pranešimas apie tikrą Lietuvos įmonę.",
+        "Kontrolinis sąrašas administratoriui: patikrinta ir palaikoma serverio versija; nereikalingos automatizavimo funkcijos išjungtos; testavimo ir gamybinė aplinkos atskirtos; prieigos raktai suteikia tik būtinas teises ir turi atsakingus savininkus; išorės pateiktas kodas negauna jautrių gamybinių paslapčių; saugos žurnalai prieinami tyrimui; parengtas raktų keitimo ir patikimo diegimo atkūrimo planas. Kiekvieną punktą reikia patvirtinti realiu patikros rezultatu, o ne vien pasitikėjimu numatytaisiais nustatymais.",
+        "BlackCore išvada. Kodo saugykla ir jos automatizavimas yra svarbi programinės įrangos tiekimo grandinės dalis, kurią reikia inventorizuoti taip pat atidžiai kaip serverius ir mokėjimų integracijas. Pagrindiniai prioritetai dabar yra pataisyta versija, minimalios automatizavimo teisės ir galimai paveiktų raktų įvertinimas. Jeigu neturite galimybių patys patikrinti diegimo grandinės ar įtariate neteisėtą prieigą, galite kreiptis per BlackCore pagalbos formą."
+      ],
+      "sources": [
+        {
+          "name": "CERT-FR – CERTFR-2026-AVI-1754",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/"
+        },
+        {
+          "name": "CVE Program – CVE-2026-159194",
+          "url": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/159xxx/CVE-2026-159194.json"
+        },
+        {
+          "name": "Forgejo – oficialios versijos",
+          "url": "https://forgejo.org/releases/"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-anthropic-claude-sift-pokalbiu-pavadinimai",
       "published": "2027-01-01",
       "sourceDate": "2027-01-01",

@@ -2,6 +2,62 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-pexip-infinity-cve-2026-156884",
+      "published": "2027-01-01",
+      "sourceDate": "2027-01-01",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis / ES",
+      "title": "Kritinė „Pexip Infinity“ spraga kelia pavojų vaizdo konferencijų serveriams",
+      "summary": "Sausio 1 d. paskelbtas CVE-2026-156884 įrašas: spraga įvertinta 9,8 balo iš 10. Organizacijoms rekomenduojama nedelsiant patikrinti konferencijų serverių versijas ir įdiegti gamintojo pataisas.",
+      "body": [
+        "2027 m. sausio 1 d. viešame pažeidžiamumų registre paskelbtas CVE-2026-156884 įrašas apie „Pexip Infinity“ vaizdo konferencijų infrastruktūrą. Gamintojas apie šią saugumo problemą jau informavo gruodžio mėnesio biuletenyje. Tai nėra pranešimas apie šiandien įvykusią ataką, tačiau naujas CVE įrašas leidžia tiksliau įvertinti riziką.",
+        "Spraga susijusi su nepakankamu į sistemą patenkančių duomenų tikrinimu. Išnaudojus pažeidžiamumą nuotoliniu būdu gali sutrikti konferencijų mazgo veikimas arba būti vykdomas kodas neprivilegijuoto naudotojo teisėmis. Gamintojo pateiktame pagrindiniame CVSS 3.1 vertinime nurodytas 9,8 balo kritinis pavojus.",
+        "Gamintojo duomenimis, paveiktos versijos iki 41.3 ir 42.0 bei 42.1. Šią konkrečią spragą ir kitą kritinį gruodžio biuletenyje aprašytą pažeidžiamumą CVE-2026-138585 pašalina 41.3 ir 42.2 versijos. Vis dėlto 42.2 reikalinga ir atskirai naujai registruotai paslaugos sutrikdymo spragai CVE-2026-138584 pašalinti, todėl svarbu įvertinti visą biuletenį, o ne vien pirmąjį CVE.",
+        "IT specialistams reikėtų inventorizuoti visus savo konferencijų mazgus, pirmiausia atkreipiant dėmesį į internetu pasiekiamas sistemas. Suderinus atnaujinimo laiką ir pasirengus galimam paslaugos sutrikimui, įdiegti gamintojo rekomenduojamą palaikomą versiją ir patikrinti, ar visų mazgų atnaujinimas užbaigtas sėkmingai. Vien dalyvių programėlių atnaujinimas šios serverio problemos neišspręs.",
+        "Jeigu infrastruktūrą prižiūri išorinis tiekėjas, organizacijai verta paprašyti patvirtinimo, kada atnaujinti visi susiję serveriai. Neįprasti tarnybų sustojimai ar netikėti procesų persileidimai turėtų būti tiriami, tačiau savaime neįrodo įsilaužimo. Patikrintuose šaltiniuose nėra patvirtinto šios spragos išnaudojimo realiose atakose."
+      ],
+      "sources": [
+        {
+          "name": "Cloudflare Radar – CVE-2026-156884 įrašas, 2027-01-01",
+          "url": "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-156884"
+        },
+        {
+          "name": "Pexip – oficialūs gruodžio saugumo biuleteniai",
+          "url": "https://docs.pexip.com/admin/security_bulletins.htm"
+        },
+        {
+          "name": "CVE Brief – CVE-2026-156884 registracijos ir pataisų duomenys",
+          "url": "https://cvedato.com/cve/CVE-2026-156884"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-haproxy-cve-2026-158615",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-23",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis / ES",
+      "title": "„HAProxy“ spraga kelia paslaugų sutrikimo ir konfidencialių TLS duomenų atskleidimo riziką",
+      "summary": "Sausio 1 d. paskelbtas CVE-2026-158615 įrašas, susijęs su jau gruodžio 23 d. aprašyta HTTP/2 spraga. Didžiausią dėmesį atnaujinimams turėtų skirti bendro naudojimo hostingo ir debesijos infrastruktūros valdytojai.",
+      "body": [
+        "2026 m. gruodžio 23 d. „HAProxy Technologies“ paskelbtame saugumo biuletenyje aptariami keturi pažeidžiamumai, tarp jų – 2027 m. sausio 1 d. į CVE registrą įtrauktas CVE-2026-158615. „HAProxy“ naudojamas srautui paskirstyti tarp serverių, todėl jo sutrikimas gali paveikti daugiau negu vieną svetainę ar programą.",
+        "HTTP/2 duomenų persiuntimo klaida gali sukelti proceso atminties pažeidimą. Gamintojas pabrėžia, kad šiai konkrečiai spragai išnaudoti būtina kontroliuoti ne tik klientą, bet ir vieną iš serverių, į kuriuos „HAProxy“ nukreipia užklausas. Todėl didesnę riziką patiria aplinkos, kuriose skirtingi klientai savarankiškai valdo jiems priklausančius serverius.",
+        "Dažniausia galima pasekmė yra nutrūkęs „HAProxy“ veikimas ir prarasti aktyvūs ryšiai. Retomis sąlygomis tyrėjai ARM64 sistemose pademonstravo galimybę perskaityti atmintyje esančius TLS slaptus duomenis. Tai nereiškia, kad tokių duomenų vagystė jau įvyko realioje infrastruktūroje. Gamintojo vertinimu, spraga nesuteikia galimybės vykdyti savavališko kodo.",
+        "Administratoriai turėtų patikrinti naudojamų paketų ir konteinerių versijas. Atnaujintame gamintojo biuletenyje „Community Edition“ rekomenduojamos pataisytos 3.2.31, 3.3.21, 3.4.11 ir 3.5.2 versijos pagal naudojamą šaką. „Enterprise“, „ALOHA“ ir Kubernetes produktams būtina vadovautis atskira tame pačiame biuletenyje pateikta versijų lentele.",
+        "Atnaujinimą reikėtų pradėti nuo bendro naudojimo infrastruktūros, patikrinti apkrovos paskirstymą ir stebėti netikėtus procesų sustojimus. Jeigu įtariamas atmintyje buvusių slaptų duomenų atskleidimas, saugos specialistai turėtų įvertinti TLS raktų pakeitimo bei sertifikatų atšaukimo poreikį. Kitų gruodžio biuletenyje nurodytų QUIC spragų pataisas taip pat verta įtraukti į atnaujinimo planą."
+      ],
+      "sources": [
+        {
+          "name": "HAProxy Technologies – oficialus 2026-12-23 saugumo biuletenis",
+          "url": "https://www.haproxy.com/blog/december-2026-cve-security-bulletin-2"
+        },
+        {
+          "name": "CVE Brief – CVE-2026-158615 įrašas, paskelbtas 2027-01-01",
+          "url": "https://cvedato.com/cve/CVE-2026-158615"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-meilisearch-cloud-pagrindiniu-raktu-incidentas",
       "published": "2027-01-01",
       "sourceDate": "2026-12-31",

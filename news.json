@@ -2,6 +2,58 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-michelin-kibernetinis-incidentas",
+      "published": "2027-01-01",
+      "sourceDate": "2027-01-01",
+      "category": "Įsilaužimai",
+      "region": "Prancūzija / ES",
+      "title": "„Michelin“ patvirtino kibernetinį incidentą: izoliuotos paveiktos informacinės sistemos",
+      "summary": "Prancūzijos padangų gamintoja „Michelin“ pranešė apie kibernetinį incidentą, paveikusį dalį įmonės informacinių sistemų. Grupė perspėja apie galimus paslaugų sutrikimus, tačiau duomenų vagystės kol kas nepatvirtino.",
+      "body": [
+        "2027 m. sausio 1 d. „Michelin“ paskelbtame oficialiame pranešime patvirtino, kad susidūrė su kibernetinio saugumo incidentu. Aptikus problemą buvo atskirtos paveiktos sistemos ir imtasi apsaugos priemonių.",
+        "Bendrovė įspėjo, kad dėl šių veiksmų gali sutrikti kai kurių programų ir paslaugų veikimas. Jos komandos siekia mažinti poveikį klientams ir palaipsniui atkurti įprastą veiklą.",
+        "Pranešime nenurodyta incidento priežastis, paveiktų sistemų skaičius ar atsigavimo terminas. Taip pat nepateikta patvirtinimo, kad buvo pavogti duomenys arba panaudota išpirkos reikalaujanti programa. Apie incidentą papildomai pranešė „Reuters“.",
+        "Lietuvos įmonėms, bendradarbiaujančioms su tarptautiniais gamintojais, tai priminimas, kad tiekimo grandinės veikla priklauso ir nuo partnerių IT infrastruktūros. Galimas paslaugų vėlavimas nėra įrodymas, kad nukentėjo konkretaus Lietuvos kliento sistemos.",
+        "Verslo klientams rekomenduojama pasitikrinti nebaigtų užsakymų būklę oficialiais kanalais, turėti alternatyvų ryšio su tiekėju būdą ir papildomai patvirtinti netikėtus prašymus keisti mokėjimo rekvizitus. Savo sistemose verta iš anksto numatyti tinklo segmentus, kuriuos prireikus būtų galima izoliuoti nestabdant visos įmonės veiklos."
+      ],
+      "sources": [
+        {
+          "name": "Michelin – oficialus pranešimas (GlobeNewswire)",
+          "url": "https://www.globenewswire.com/fr/news-release/2027/01/01/3429004/0/en/michelin-information-concerning-a-cybersecurity-incident.html"
+        },
+        {
+          "name": "Reuters (Boursorama)",
+          "url": "https://www.boursorama.com/bourse/actualites/incident-de-cybersecurite-chez-michelin-annonce-le-groupe-42f02b50f4f60b5a824f37f23d2b834e"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-suomijos-kela-darbuotoju-duomenu-incidentas",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-31",
+      "category": "Duomenų nutekėjimai",
+      "region": "Suomija / ES",
+      "title": "Suomijos socialinio draudimo įstaigoje „Kela“ įsilaužimas sukėlė riziką maždaug 8 000 darbuotojų duomenims",
+      "summary": "Suomijos socialinio draudimo įstaiga „Kela“ patvirtino įsilaužimą į vidinę informacinę sistemą. Galėjo būti atskleisti maždaug 8 000 darbuotojų kontaktiniai duomenys, tačiau įstaigos klientų informacija paveiktoje sistemoje nebuvo saugoma.",
+      "body": [
+        "2026 m. gruodžio 31 d. Suomijos socialinio draudimo įstaiga „Kela“ pranešė apie neteisėtą prieigą prie vidinės sistemos, kurioje buvo saugoma darbuotojų informacija. Institucija nurodė, kad dalis šių duomenų galėjo patekti už jos ribų.",
+        "Tarp paveiktų duomenų yra darbuotojų vardai bei darbo elektroninio pašto adresai. Pasak įstaigos, nebuvo pažeisti slaptažodžiai, kiti darbuotojų asmens duomenys ar su darbo santykiais susijusi informacija. Galimo nutekėjimo faktinė apimtis dar tikslinama.",
+        "Aptikusi įsilaužimą „Kela“ išjungė paveiktą paslaugą, pateikė pranešimus policijai ir duomenų apsaugos priežiūros institucijai. Tyrimas tęsiamas kartu su specialistais. Šiuo metu darbuotojams įstaiga nenurodė imtis specialių veiksmų.",
+        "Darbuotojų vardai ir darbo adresai savaime nesuteikia prieigos prie įmonės paskyrų, tačiau gali padaryti apgaulingus laiškus įtikinamesnius. Pavyzdžiui, gavęs tariamą administratoriaus ar personalo skyriaus pranešimą, darbuotojas turėtų patikrinti prašymo tikrumą nepriklausomu ryšio kanalu.",
+        "Lietuvos organizacijoms verta peržiūrėti, kas turi teisę matyti ar eksportuoti darbuotojų kontaktų sąrašus, įjungti daugiafaktorį tapatybės patvirtinimą ir stebėti neįprastą naudojimąsi vidinėmis sistemomis. Incidento metu reikėtų išsaugoti tyrimui reikalingus žurnalus, apriboti paveiktų sistemų prieigą ir informuoti atitinkamus atsakingus asmenis."
+      ],
+      "sources": [
+        {
+          "name": "Kela – oficialus pranešimas (STT)",
+          "url": "https://www.sttinfo.fi/tiedote/72623823/kelan-sisaiseen-tietojarjestelmaan-tehty-tietomurto-henkiloston-tietoja-vaarantunut?lang=fi&publisherId=69820426"
+        },
+        {
+          "name": "Yle – Suomijos visuomeninis transliuotojas",
+          "url": "https://yle.fi/a/74-20264703"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-wetu-kelioniu-duomenu-atakos-anatomija",
       "published": "2027-01-01",
       "sourceDate": "2027-01-01",

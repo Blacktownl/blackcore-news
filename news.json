@@ -2,6 +2,37 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-craft-cms-cve-2026-163604-graphql",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-31",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis / ES",
+      "title": "Kritinė „Craft CMS“ spraga kelia pavojų svetainėms, naudojančioms „GraphQL“ sąsają",
+      "summary": "Gruodžio 31 d. paskelbta kritinė turinio valdymo sistemos „Craft CMS“ spraga CVE-2026-163604. Administratoriams rekomenduojama įdiegti 5.12.9 arba naujesnę savo versijų šakai skirtą pataisą.",
+      "body": [
+        "2026 m. gruodžio 31 d. viešame CVE įraše užregistruotas CVE-2026-163604 pažeidžiamumas. Vengrijos nacionalinis kibernetinio saugumo institutas tą pačią dieną paskelbė perspėjimą: spraga vertinama 9,3 balo pagal CVSS 4.0 ir 9,8 balo pagal CVSS 3.1.",
+        "Problema susijusi su nepakankamu GraphQL užklausų parametrų tikrinimu. Ši sąsaja naudojama svetainės turiniui perduoti kitoms programoms, pavyzdžiui, atskirai sukurtai svetainės vartotojo sąsajai. Pažeidžiamoje aplinkoje neautorizuotos užklausos gali kelti neleistino poveikio duomenų bazei ir nuotolinio kodo vykdymo riziką.",
+        "Rizika priklauso nuo svetainės konfigūracijos ir sąsajai suteiktų teisių. Įmonėms, kurių sistemos valdo klientų duomenis arba naudojamos elektroninei prekybai, galimas poveikis apima svetainės veikimo sutrikdymą, duomenų atskleidimą ar pakeitimą. Patikrintuose šaltiniuose nėra viešo patvirtinimo, kad būtent ši spraga jau išnaudojama realiose atakose.",
+        "Gamintojo gruodžio 30 d. išleistos stabilios 5.12.9 versijos pastabose patvirtintas šios kritinės spragos ir kelių kitų reikšmingų pažeidžiamumų pataisymas. Vartotojams rekomenduojama rinktis bent 5.12.9 versiją 5.x šakoje; 6.x bandomosios šakos naudotojams – bent 6.0.0-beta.7, arba naujesnį atitinkamos šakos leidimą.",
+        "Jeigu atnaujinti iš karto neįmanoma, laikinai išjunkite viešą GraphQL schemą arba apribokite anoniminę prieigą prie šios sąsajos. Tai sumažina riziką, bet nepakeičia pataisos, ypač kai prieigą tebeturi integracijos su autentifikavimo raktais. Prieš pakeitimus patikrinkite, ar nuo sąsajos nepriklauso svarbios klientų funkcijos.",
+        "BlackCore rekomenduoja patikrinti visas veikiančias ir testines Craft CMS svetaines, sukurti atkuriamą atsarginę kopiją, atnaujinti sistemą ir jos priklausomybes bei patikrinti svetainės ir GraphQL integracijų veikimą. Jei kyla įtarimas dėl ankstesnės neteisėtos prieigos, išsaugokite serverio žurnalus, įvertinkite netikėtus failų ar paskyrų pakeitimus ir tik tada planuokite incidento suvaldymą."
+      ],
+      "sources": [
+        {
+          "name": "Vengrijos nacionalinis kibernetinio saugumo institutas – CVE-2026-163604, 2026-12-31",
+          "url": "https://nki.gov.hu/figyelmeztetesek/serulekenysegek/cve-2026-163604/"
+        },
+        {
+          "name": "Craft CMS – oficialios 5.12.9 leidimo pastabos, 2026-12-30",
+          "url": "https://github.com/craftcms/cms/releases/tag/5.12.9"
+        },
+        {
+          "name": "OSV – CVE įrašo duomenys, 2026-12-31",
+          "url": "https://osv.dev/vulnerability/CVE-2026-163604"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-auckland-airport-prekiu-atsiemimo-duomenu-incidentas",
       "published": "2027-01-01",
       "sourceDate": "2026-12-31",

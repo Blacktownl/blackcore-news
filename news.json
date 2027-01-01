@@ -2,6 +2,64 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-lietuvos-elektroniniu-valdzios-vartu-viisp-incidentas",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-31",
+      "category": "Įsilaužimai",
+      "region": "Lietuva",
+      "title": "Įsilaužta į Lietuvos „Elektroninius valdžios vartus“: gyventojai raginami saugotis sukčių",
+      "summary": "Valstybės skaitmeninių sprendimų agentūra gruodžio 31 d. patvirtino neteisėtą prieigą prie valstybės elektroninių paslaugų platformos. Kokie gyventojų ir įmonių duomenys iš tiesų buvo pasiekti, dar tiriama.",
+      "body": [
+        "2026 m. gruodžio 31 d. vakare paskelbta apie kibernetinį incidentą Valstybės informacinių išteklių sąveikumo platformoje (VIISP), visuomenei žinomoje kaip „Elektroniniai valdžios vartai“. Valstybės skaitmeninių sprendimų agentūros (VSSA) teigimu, neteisėta prieiga sustabdyta ir įdiegtos papildomos apsaugos priemonės.",
+        "Agentūra tikrina, ar atakos metu buvo pasiekti vardai, pavardės, asmens kodai, kontaktinė informacija ir juridinių asmenų pavadinimai. Kol kas tiksli paveiktų vartotojų apimtis nenustatyta. Galimybė neteisėtai peržiūrėti informaciją nėra tas pats, kas patvirtintas visų šių duomenų nutekinimas.",
+        "Pasak VSSA, preliminarūs tyrimo duomenys leidžia įtarti intensyvų automatizuotų dirbtinio intelekto priemonių naudojimą. Tai nėra galutinė techninė išvada: nei panaudotos priemonės, nei tikslus patekimo į sistemą būdas viešai nepatvirtinti. Apie incidentą informuotos atsakingos Lietuvos saugumo, duomenų apsaugos ir teisėsaugos institucijos.",
+        "Agentūra nurodo, kad vien nurodytų asmens duomenų nepakanka prisijungti prie banko ar kitų asmeninių paskyrų, todėl dėl šio incidento savaime nereikia imtis papildomų veiksmų. Tačiau tikslūs kontaktiniai ir tapatybės duomenys gali padėti sukčiams įtikinamiau apsimesti valstybės institucijos darbuotojais.",
+        "BlackCore rekomenduoja nepatvirtinti netikėtai gautų „Smart-ID“ ar mobiliojo parašo užklausų, neatskleisti PIN kodų ir nesinaudoti SMS žinutėse pateiktomis tariamomis paskyrų patikros nuorodomis. Jei kyla abejonių, institucijos svetainę atidarykite savarankiškai, o susisiekti naudokite oficialiai skelbiamus kontaktus.",
+        "Įmonėms verta įspėti buhalterijos ir klientų aptarnavimo darbuotojus apie tikslinių apgaulingų laiškų riziką. Net jei laiške nurodyta teisinga įmonės informacija, mokėjimo rekvizitų pakeitimus ir prašymus pateikti konfidencialius duomenis tikrinkite kitu patikimu ryšio kanalu. Agentūra žadėjo išsamesnį tyrimo atnaujinimą sausio 1 dieną."
+      ],
+      "sources": [
+        {
+          "name": "LRT – VSSA pranešimas, 2026-12-31",
+          "url": "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3161380/isilauzta-i-elektroninius-valdzios-vartus-galejo-buti-pasiekti-gyventoju-duomenys"
+        },
+        {
+          "name": "15min – VSSA pranešimo žiniasklaidai apžvalga, 2026-12-31",
+          "url": "https://www.15min.lt/verslas/naujiena/mokslas-it/kibernetine-ataka-isilauzta-i-elektroninius-valdzios-vartus-1290-2840142"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-lietuvos-geologijos-tarnybos-registru-centro-incidentas",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-31",
+      "category": "Įsilaužimai",
+      "region": "Lietuva",
+      "title": "Kibernetinis incidentas Lietuvos geologijos tarnyboje: Registrų centras apribojo duomenų mainus",
+      "summary": "Gruodžio 31 d. Lietuvos geologijos tarnybos informacinių sistemų veikla laikinai sustabdyta. Registrų centras prevenciškai apribojo tarnybos integracines prieigas, kad sumažintų galimo incidento išplitimo riziką.",
+      "body": [
+        "2026 m. gruodžio 31 d. Aplinkos ministerijos pranešime patvirtinta, kad dėl kibernetinio incidento laikinai išjungtos Lietuvos geologijos tarnybos (LGT) informacinės sistemos. Tarnyba perspėjo, jog dėl to gali sutrikti elektroninių paslaugų prieinamumas. Apie jų atkūrimą bus pranešta atskirai; kol kas darbuotojus galima pasiekti telefonu.",
+        "Registrų centras, gavęs informaciją apie incidentą LGT infrastruktūroje, apribojo šios įstaigos paskyrų ir prieigos raktų naudojimą duomenų mainų sistemose. Taip siekiama neleisti, kad galimas vienos įstaigos sistemų pažeidimas paveiktų kitos organizacijos infrastruktūrą.",
+        "Svarbi aplinkybė: pirminė Registrų centro duomenų mainų stebėsena neparodė įtartinos veiklos. Todėl prieigų apribojimas laikytinas prevencine priemone, o ne įrodymu, kad įsilaužta ir į Registrų centro sistemas. Viešai nepaskelbtas nei incidento techninis mechanizmas, nei patvirtinto duomenų nutekėjimo mastas.",
+        "Šis atvejis aktualus ir smulkiajam verslui. Elektroninės parduotuvės, apskaitos sistemos ar klientų valdymo platformos dažnai apsikeičia informacija per integracijas. Jeigu vienos sistemos prieigos raktas pažeidžiamas, pernelyg plačios jo teisės gali padidinti žalą ir kitose sistemose.",
+        "BlackCore rekomenduoja įmonėms turėti visų išorinių integracijų ir jų atsakingų asmenų sąrašą, kiekvienai integracijai skirti atskirus minimalių teisių prisijungimo duomenis ir iš anksto numatyti jų skubaus atšaukimo procedūrą. Kilus įtarimui dėl kompromitavimo, svarbu išsaugoti įvykių žurnalus ir su atsakingais specialistais įvertinti galimą poveikį prieš atkuriant duomenų mainus.",
+        "Registrų centras nurodė, kad ribojimų atšaukimą vertins gavęs oficialią incidento informaciją ir įsitikinęs, jog duomenimis galima vėl keistis saugiai. Toks atsargus veiklos atkūrimas padeda išvengti rizikos, kad dar neišspręstas incidentas išplistų į susijusias sistemas."
+      ],
+      "sources": [
+        {
+          "name": "Aplinkos ministerijos pranešimas per ELTA, 2026-12-31",
+          "url": "https://elta.lt/lt/pranesimai-spaudai/laikinai-sustabdyta-lietuvos-geologijos-tarnybos-informaciniu-sistemu-veikla-271445"
+        },
+        {
+          "name": "Registrų centro pranešimas per 15min, 2026-12-31",
+          "url": "https://www.15min.lt/verslas/naujiena/mokslas-it/kibernetinio-incidento-gresme-registru-centras-laikinai-sustabde-dali-prieigu-1290-2839876"
+        },
+        {
+          "name": "LRT / BNS – incidento apžvalga, 2026-12-31",
+          "url": "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3161235/del-kibernetinio-incidento-sustabdyta-geologijos-tarnybos-informaciniu-sistemu-veikla"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-movable-type-cve-2026-139968",
       "published": "2027-01-01",
       "sourceDate": "2026-12-30",

@@ -2,6 +2,40 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-wetu-kelioniu-duomenu-atakos-anatomija",
+      "published": "2027-01-01",
+      "sourceDate": "2027-01-01",
+      "category": "BlackCore analizė",
+      "region": "Tarptautinė rinka / ES",
+      "title": "Atakos anatomija: „Wetu“ incidentas atskleidė kelionių duomenų ir išorinių integracijų riziką",
+      "summary": "Kelionių planavimo platforma „Wetu“ sausio 1 d. papildė informaciją apie gruodį nustatytą įsilaužimą. Pirminiu vertinimu incidentas apėmė 350–400 tūkst. keliautojų įrašų, tačiau unikalių nukentėjusių asmenų skaičius dar nenustatytas.",
+      "body": [
+        "2026 m. gruodžio 28 d. kelionių verslui skirtos programinės įrangos tiekėjas „Wetu“ nustatė neteisėtą sistemų naudojimą ir informacijos atsisiuntimą. Gruodžio 30 d. paskelbta preliminari tyrimo ataskaita, o 2027 m. sausio 1 d. klientams pateiktas papildomas vadovas, padedantis įvertinti galimai atskleistus kelionių duomenis. Tai tebesitęsiantis tyrimas, o ne šiandien prasidėjusi ataka. Svarbu, kad tiekėjo klientai gali būti turizmo įmonės, kurios pačios nepatyrė tiesioginio įsilaužimo į savo darbo kompiuterius.",
+        "Anksčiausi nustatyti neteisėtos prieigos požymiai siekia gruodžio 1 d. Tiekėjas tiria per klaidą pasiekiamais tapusių vidinių diagnostikos žurnalų ir galimo darbuotojo prisijungimo sesijos panaudojimo ryšį su incidentu. Tyrėjai taip pat nustatė neteisėtą klientų API raktų naudojimą ir papildomos paskyrų valdymo spragos išnaudojimą. Pastaroji buvo pataisyta, tačiau nėra aišku, kiek paskyrų per ją buvo užvaldytos. Nėra pagrindo kaltinti konkretaus darbuotojo ar tvirtinti, kad pirminės prieigos grandinė jau įrodyta.",
+        "Konceptuali gynybos schema: diagnostikos informacijos prieinamumo problema ir galimas sesijos kompromitavimas → neteisėta prieiga prie platformos bei integracijų → kelionių informacijos atsisiuntimas → galimybė piktnaudžiauti gautais duomenimis. Pirmųjų dviejų rizikų tarpusavio ryšys dar tiriamas. Ši schema padeda suprasti, kodėl žurnalų apsauga, sesijų kontrolė ir ribotos API teisės yra atskiri saugumo sluoksniai. Pašalinus vieną spragą, anksčiau atskleistas prieigos priemones vis tiek reikia įvertinti.",
+        "Pirminė statistika rodo 3 616 pasiektų operatorių paskyrų ir apie 350–400 tūkst. keliautojų įrašų. Tai skirtingi apskaitos vienetai, kurie negali būti sudedami. Kelionių informacija gali apimti kontaktus, kelionės datas, viešbučius, skrydžius bei dokumentus. Tiekėjas kol kas nenustatė, kad būtų pažeisti specialiai pasų, mokėjimo kortelių ar medicininiams duomenims skirti laukai, tačiau neatmeta, kad tokios informacijos galėjo būti dokumentuose ar pastabose.",
+        "Praktinė rizika Lietuvos turizmo įmonėms yra ne tik konfidencialumo praradimas. Svetimoje paslaugų platformoje laikoma informacija gali apimti būsimų klientų keliones, todėl vartotojo saugumas gali priklausyti nuo to, kaip greitai įmonė sugebės nustatyti konkrečius paveiktus dokumentus ir perspėti klientus. Rizikos vertinimo metu verta patikrinti ir ankstesnių užsakymų informaciją bei nebeaktyvias paskyras. Vien tai, kad klientas dar negavo asmeninio tiekėjo pranešimo, savaime nereiškia, jog jo duomenys nebuvo pasiekti.",
+        "Hipotetinis pavyzdys: nedidelė Lietuvos kelionių agentūra maršruto dokumentuose kaupia klientų rezervacijų numerius, telefono numerius ir būsimų atostogų datas. Neturėdama atskiro paslaugų tiekėjų sąrašo, ji po incidento nežino, kuriems klientams galėjo kilti rizika. Gavęs apgaulingą pranešimą su teisingu rezervacijos numeriu, klientas gali klaidingai laikyti jį autentišku. Tokios situacijos prevencijai agentūra dar prieš incidentą turėtų nustatyti, kuriuo patikimu kanalu klientai gali savarankiškai pasitikrinti neįprastą mokėjimo prašymą.",
+        "Kontrolinis sąrašas įmonei: nustatykite, kurios jūsų sistemos susietos su „Wetu“; atnaujinkite paskyrų slaptažodžius pagal tiekėjo nurodymus ir patikrinkite administratorių sąrašą; su tiekėju suderinkite galimai atskleistų API raktų atšaukimą ir saugų pakeitimą; peržiūrėkite prisijungimų bei integracijų žurnalus; išsiaiškinkite, kokie keliautojų dokumentai ir pastabos buvo saugomi; užregistruokite atliktus veiksmus ir įvertinkite duomenų pažeidimo pranešimo pareigas. Jei kyla abejonių, kreipkitės į duomenų apsaugos ar incidentų valdymo specialistus ir nelaukite galutinės tiekėjo ataskaitos, kad pradėtumėte savo vertinimą.",
+        "Kelionę užsisakiusiems žmonėms rekomenduojama informacijos apie rezervaciją nepatvirtinti vien pagal tai, kad žinutėje pateikiami teisingi kelionės duomenys. Apie mokėjimo pakeitimus teiraukitės iš anksto žinomu agentūros ar viešbučio telefonu, ne tuo, kurį pateikia netikėtas laiškas. Nesiųskite papildomų asmens dokumentų, jei nepatikrinote gavėjo ir prašymo pagrįstumo. Jeigu tas pats slaptažodis naudotas įvairiose paslaugose, pakeiskite jį visur, kur jis kartojamas.",
+        "BlackCore išvada: išorinio tiekėjo apsaugos spragos gali tapti jūsų pačių klientų saugumo problema. Sutartyse ir veiklos procesuose verta numatyti incidentų pranešimo tvarką, prieigos apribojimus, duomenų saugojimo terminus ir veiksmus praradus integracijos raktus. „Wetu“ atvejis primena, kad jautrios kelionių informacijos nereikėtų kaupti vien dėl patogumo. Jei įmonei reikia pagalbos nustatant paveiktas sistemas ar organizuojant incidento pirminę patikrą, galima kreiptis per BlackCore pagalbos formą."
+      ],
+      "sources": [
+        {
+          "name": "Wetu – 2027-01-01 incidento atnaujinimas",
+          "url": "https://knowledge.wetu.com/wetu-security-incident-updates"
+        },
+        {
+          "name": "Wetu – preliminari incidento ataskaita (2026-12-30)",
+          "url": "https://knowledge.wetu.com/hubfs/Wetu%20Security%20Incident_Dec%202026/Wetu%20Preliminary%20Security%20Incident%20Report.pdf?hsLang=en"
+        },
+        {
+          "name": "Wetu – klientų duomenų poveikio vertinimo vadovas",
+          "url": "https://knowledge.wetu.com/hubfs/Wetu%20Security%20Incident_Dec%202026/Wetu-assess-your-potential-data-exposure.pdf?hsLang=en"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-craft-cms-cve-2026-163604-graphql",
       "published": "2027-01-01",
       "sourceDate": "2026-12-31",

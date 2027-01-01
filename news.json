@@ -2,6 +2,62 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-meteor-cve-2026-162163-162164",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-30",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis / ES",
+      "title": "CERT-FR perspėja apie dvi kritines „Meteor“ interneto programų kūrimo sistemos spragas",
+      "summary": "Gruodžio 30 d. CERT-FR paskelbė perspėjimą dėl CVE-2026-162163 ir CVE-2026-162164, kurių abiejų CVSS įvertis siekia 9,3. „Meteor“ naudojančioms organizacijoms svarbu patikrinti, ar jų veikiančiose programose jau įdiegtos gamintojo pataisos.",
+      "body": [
+        "Prancūzijos kibernetinio saugumo tarnybos CERT-FR biuletenyje CERTFR-2026-AVI-1758 aprašytos dvi kritinės atvirojo kodo JavaScript programų kūrimo sistemos „Meteor“ spragos. Galimos pasekmės apima saugumo taisyklių apėjimą ir nuotolinį programinio kodo vykdymą. Biuletenis neskelbia patvirtintų atvejų, kai šios spragos būtų išnaudotos realiose atakose.",
+        "Pagal CERT-FR informaciją paveiktos 3.5 serijos versijos iki 3.5.5 ir versijos iki 3.4.4. Tarnyba taip pat nurodo gamintojo 2026 m. lapkričio 12 d. leidimo pastabas, todėl šis perspėjimas nėra pranešimas apie ką tik išleistą pataisą.",
+        "Rizika aktuali ne vien programuotojams. Jei įmonės klientų portalas, vidinė valdymo sistema arba užsakovui sukurta aplikacija naudoja pažeidžiamą „Meteor“ versiją, atsakomybę už patikrą reikia suderinti su jos kūrėju ar prižiūrėtoju.",
+        "Pirmiausia nustatykite faktiškai naudojamą „Meteor“ versiją veikiančioje aplinkoje ir palyginkite ją su gamintojo pataisomis. Atnaujinimą išbandykite atskiroje aplinkoje, patikrinkite autentifikavimą, prieigos teises bei pagrindines verslo funkcijas ir įdiekite ištaisytą, palaikomą versiją.",
+        "Jei sistema ilgą laiką veikė su pažeidžiama versija, patikrinkite autentifikavimo ir serverio audito žurnalus, netikėtus paskyrų ar teisių pakeitimus ir neįprastą veiklą. Aptikę įtartinų požymių, išsaugokite įrodymus ir inicijuokite saugumo tyrimą. Vien atnaujinimas nepašalina galimų ankstesnio įsilaužimo padarinių."
+      ],
+      "sources": [
+        {
+          "name": "CERT-FR – CERTFR-2026-AVI-1758, 2026-12-30",
+          "url": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1758/"
+        },
+        {
+          "name": "Meteor – oficialios leidimų pastabos, 2026-11-12",
+          "url": "https://github.com/meteor/meteor/blob/release/METEOR%403.6.4/v3-docs/docs/history.md#v355-2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-synlab-it-pagalbos-duomenu-atakos-anatomija",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-29",
+      "category": "BlackCore analizė",
+      "region": "Prancūzija / ES",
+      "title": "Atakos anatomija: „SYNLAB France“ incidentas atskleidė, kokią riziką slepia seni IT pagalbos bilietai",
+      "summary": "2026 m. gruodžio 29 d. „SYNLAB France“ paskelbė, kad per ankstesnį IT pagalbos platformos incidentą buvo nukopijuotas jos turinys. Šis atvejis parodo, kodėl pagalbos užklausų archyvus būtina saugoti kaip jautrių duomenų sistemas, net kai jos nebenaudojamos kasdien.",
+      "body": [
+        "Kas nutiko? Prancūzijos laboratorijų tinklas „SYNLAB France“ gruodžio 29 d. paskelbė apie neteisėtą prieigą, įvykusią gruodžio 10 d. Buvo atsisiųstas anksčiau naudotos „SM managers“ IT pagalbos užklausų platformos turinys. Apie incidentą tinklo valdymo organizacijai pranešta gruodžio 15 d. Bendrovės teigimu, dabartinės pacientų aptarnavimo sistemos nenukentėjo. Tai svarbus skirtumas: paslaugos teikimas gali likti nepakitęs, tačiau asmens duomenų saugumas jau gali būti pažeistas.",
+        "Kaip veikė paveikta sistema? Laboratorijos registravo technines problemas „Ivanti“ sukurtame ir tiekėjo „Cegedim“ platintame įrankyje. Gruodžio 12 d. „Cegedim“ atskirai informavo apie išorinio tiekėjo „Ivanti ITSM“ programos incidentą, įvykusį diegiant gamintojo saugumo pataisas. Viešai nepaskelbta, kuri konkreti pažeidžiamumo versija ar autentifikavimo spraga suteikė pirminę prieigą būtent prie „SYNLAB“ užklausų. Todėl negalima sąžiningai atkurti visos techninės atakos grandinės ar teigti, kad jos priežastis buvo konkretaus darbuotojo klaida.",
+        "Konceptuali incidento schema: išorinis neteisėtas patekimas į IT pagalbos platformą → istorinių pagalbos užklausų turinio kopijavimas → galimas asmens informacijos atskleidimas → ilgalaikė tapatybės vagystės ir tikslinio sukčiavimo rizika. Pirmų dviejų etapų faktas grindžiamas organizacijos pranešimu, o galimas vėlesnis piktnaudžiavimas yra rizikos vertinimas, ne patvirtintas naujas incidentas. Iki pranešimo paskelbimo bendrovė nebuvo nustačiusi apgaulingo duomenų panaudojimo.",
+        "Kodėl IT pagalbos sistema tokia vertinga? Joje sprendžiamos kasdienės problemos, todėl darbuotojai dažnai prideda kontaktinius duomenis, ekrano nuotraukas, dokumentus arba su konkrečiais klientais susijusią informaciją. Šiuo atveju „SYNLAB“ nurodė, kad archyvuose galėjo būti ne tik kontaktų, bet ir sveikatos informacijos, retesniais atvejais – socialinio draudimo numerių ar bankinių duomenų. Nežinomas tikslus nukentėjusių asmenų skaičius, o konkretaus žmogaus duomenų apimtis gali skirtis. IT pagalbos archyvas nėra vien techninės informacijos saugykla.",
+        "Kaip incidentas buvo suvaldytas? Pranešimuose nurodomas paveiktų serverių izoliavimas, neteisėtos prieigos sustabdymas, prisijungimo duomenų atnaujinimas, sistemos atkūrimas iš ankstesnės būsenos ir sustiprinta stebėsena. Apie incidentą informuota Prancūzijos duomenų apsaugos institucija CNIL. Pirminio aptikimo metodo bendrovės viešai neatskleidė. Sistemos atkūrimas padeda grąžinti kontrolę, tačiau negali susigrąžinti iš jau nukopijuoto archyvo nutekėjusios informacijos. Dėl to atkūrimo ir duomenų apsaugos veiksmai turi būti vykdomi lygiagrečiai.",
+        "Hipotetinis pavyzdys Lietuvos smulkiajam verslui: kompiuterių remonto įmonė pereina nuo senos klientų aptarnavimo sistemos prie naujos, tačiau palieka seną archyvą prieinamą internete. Jame yra klientų telefonai, įrenginių serijos numeriai ir į gedimų aprašymus įkeltos nuotraukos. Net jeigu nauja parduotuvė būtų tinkamai apsaugota, senosios sistemos pažeidimas galėtų atskleisti duomenis ir sumažinti klientų pasitikėjimą. Tai iliustracinė situacija, o ne teiginys apie konkretų Lietuvos servisą ar „SYNLAB“ duomenų laikymo praktiką.",
+        "Praktinė patikra: surašykite visas naudojamas ir nebenaudojamas IT pagalbos platformas, įskaitant debesijos paslaugas, senas duomenų bazes ir jų atsargines kopijas. Kiekvienai paskirkite atsakingą asmenį. Patikrinkite, kas turi teisę matyti užklausas, eksportuoti archyvus ir keisti nustatymus. Pašalinkite nebereikalingas paskyras, administratoriams įjunkite daugiafaktorį autentifikavimą, o nereikalingą viešą prieigą apribokite. Patikrinkite tiekėjų pranešimus, palaikymo terminus bei atnaujinimų būklę.",
+        "Duomenų saugojimo kontrolinis sąrašas: nustatykite, kokių duomenų iš tiesų reikia gedimams spręsti; uždrauskite bilietuose laikyti slaptažodžius ir kitus prieigos duomenis; apmokykite darbuotojus prieš pridedant ekrano nuotraukas pašalinti perteklinę asmens informaciją; sutarkite dėl pagrįstų saugojimo terminų; nebenaudojamas sistemas išjunkite arba saugiai archyvuokite. Įdiekite įspėjimus apie neįprastus masinius eksportus ir išbandykite incidentų valdymo planą. Prieš šalindami informaciją įvertinkite jos saugojimo prievoles bei tyrimui reikalingų įrodymų išsaugojimą.",
+        "BlackCore išvada: net nebenaudojama pagalbos sistema gali likti svarbiu kibernetinio saugumo rizikos šaltiniu. Saugoti reikia ne tik pagrindinę svetainę ar pacientų sistemą, bet ir visą informacijos gyvavimo ciklą. Jeigu nežinote, kur jūsų įmonėje saugomi seni klientų duomenys ir kas juos gali pasiekti, pradėkite nuo inventorizacijos. Jei reikia pagalbos įvertinant jūsų pačių sistemų saugumą ar galimą incidentą, pasinaudokite BlackCore pagalbos forma."
+      ],
+      "sources": [
+        {
+          "name": "SYNLAB France – oficialus pranešimas, 2026-12-29",
+          "url": "https://www.synlab.fr/alertergpddec2026/"
+        },
+        {
+          "name": "Cegedim – oficialus kibernetinio saugumo pranešimas, 2026-12-12",
+          "url": "https://www.cegedim.fr/Communique/InformationCybersecurite_12122026.pdf#page=1"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-circle-health-group-kibernetinis-incidentas",
       "published": "2027-01-01",
       "sourceDate": "2026-12-31",

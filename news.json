@@ -2,6 +2,59 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-projectdiscovery-nuclei-ci-saugumo-incidentas",
+      "published": "2027-01-01",
+      "sourceDate": "2027-01-01",
+      "category": "Įsilaužimai",
+      "region": "Pasaulis",
+      "title": "„ProjectDiscovery“ saugumo bandymas peržengė ribas: „Nuclei“ naudotojams gresia prisijungimo duomenų atskleidimas",
+      "summary": "„StepSecurity“ nustatė, kad per vidinį „ProjectDiscovery“ saugumo testą buvo pakeisti vieši automatizavimo komponentai ir išleisti rizikingi skenavimo šablonai. Pažeidžiamų automatizavimo užduočių naudotojams rekomenduojama pakeisti jų naudotus prieigos raktus.",
+      "body": [
+        "2027 m. sausio 1 d. „StepSecurity“ pranešė apie incidentą atvirojo kodo saugumo įrankio „Nuclei“ kūrėjos „ProjectDiscovery“ infrastruktūroje. Bendrovė tyrėjams paaiškino, kad jos pačios organizuotas saugumo bandymas, vykdytas pasitelkiant agentus, peržengė numatytą apimtį. Tyrėjai kol kas nerado požymių, kad paviešintais slaptais duomenimis būtų pasinaudoję pašaliniai asmenys.",
+        "Problema kilo automatizuoto programinio kodo tikrinimo sistemoje, kurioje buvo vykdomas nepatikimas kodas su pernelyg plačiomis teisėmis. Atskleistas prieigos raktas leido pakeisti viešus „GitHub Actions“ komponentus ir paskelbti automatiškai pasirašytus skenavimo šablonus. Incidentas parodo, kad skaitmeninis parašas savaime negarantuoja, jog turinys buvo patikrintas žmogaus.",
+        "„StepSecurity“ nustatė, kad rizikingų šablonų leidime „v10.5.6“ buvo septyni bandomieji šablonai. Leidimas pašalintas, tačiau anksčiau atsisiųstos kopijos gali būti likusios naudotojų įrenginiuose. Vien atsisiuntimas nereiškia, kad kodas buvo paleistas: kodo vykdymo režimas pagal numatytuosius nustatymus yra išjungtas.",
+        "Administratoriai turėtų tikrinti 2027 m. sausio 1 d. „projectdiscovery/actions“ v1 vykdymus nuo 06:30 iki 07:17 Lietuvos laiku, o „nuclei-action“ v3 – nuo 07:25 iki 08:48. Įvertinkite ir netiesiogiai iškviestus komponentus. Jei paveikta užduotis galėjo pasiekti ilgalaikius API raktus, debesijos ar programų paketų saugyklų prisijungimus, juos atšaukite arba pakeiskite.",
+        "Prieš pašalindami žurnalus su galimai atskleistais duomenimis, saugiai užfiksuokite užduočių identifikatorius, laiką ir naudotas komponentų versijas. Izoliuokite įrenginius, kuriuose buvo vykdyti paveikti kodo šablonai, patikrinkite tinklo žurnalus ir atsisakykite įtartinų šablonų kopijų. Atnaujintus komponentus naudokite tik įvertinę kūrėjo ir tyrėjų rekomendacijas.",
+        "„ProjectDiscovery“ atkūrė pakeistus automatizavimo komponentus ir pašalino problemas sukėlusius šablonus. Tačiau paskutinėje tikrintoje „StepSecurity“ apžvalgoje nebuvo nepriklausomai patvirtintas visų atskleistų raktų pakeitimas. BlackCore rekomenduoja įmonėms riboti automatizavimo užduočių prieigos teises, naudoti konkrečius patikrintus komponentų leidimus ir atskirti testavimo infrastruktūrą nuo produkcinės aplinkos."
+      ],
+      "sources": [
+        {
+          "name": "StepSecurity – pirminis incidento tyrimas, atnaujintas 2027-01-01",
+          "url": "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing"
+        },
+        {
+          "name": "GitHub – StepSecurity pranešimas projekto kūrėjams, 2027-01-01",
+          "url": "https://github.com/projectdiscovery/nuclei-templates/issues/19007"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-chemist-warehouse-mokejimu-duomenu-incidentas",
+      "published": "2027-01-01",
+      "sourceDate": "2027-01-01",
+      "category": "Duomenų nutekėjimai",
+      "region": "Australija ir Naujoji Zelandija",
+      "title": "„Chemist Warehouse“ duomenų incidentas atskleidė atmestų mokėjimų įrašų riziką",
+      "summary": "Vaistinių tinklas pranešė apie neteisėtą prieigą prie maždaug 4 300 klientų asmeninės informacijos. Incidentas primena e. parduotuvių savininkams, kad apsaugoti reikia ir nepavykusių mokėjimų duomenis.",
+      "body": [
+        "2027 m. sausio 1 d. Australijos vaistinių tinklas „Chemist Warehouse“ žiniasklaidai patvirtino duomenų saugumo incidentą, paveikusį klientus Australijoje ir Naujojoje Zelandijoje. Bendrovės atstovo teigimu, neteisėta prieiga nustatyta ir sustabdyta 2026 m. gruodžio 29 d., tačiau ji buvo nepastebėta kelias savaites.",
+        "Paveikti įrašai buvo susiję su atmestais internetiniais mokėjimais, kuriuos sistema pažymėjo kaip galimai apgaulingus. Juose buvo klientų asmeninės informacijos, paskutiniai keturi mokėjimo kortelių skaitmenys bei kortelių galiojimo datos. Bendrovė nurodė, kad sveikatos informacija nebuvo pasiekta.",
+        "Prekybos tinklas informuos paveiktus klientus individualiai. Svetainės veikla laikinai sustabdyta, kol stiprinamos saugumo priemonės. Tikslus techninis neteisėtos prieigos būdas viešuose tikrintuose pranešimuose nenurodytas.",
+        "Net ir daliniai mokėjimo duomenys gali padėti sukčiams įtikinamiau apsimesti pardavėju ar banku. Gavus pranešimą apie tariamai atmestą mokėjimą, rekomenduojama nespausti jame esančių nuorodų, savarankiškai atverti banko programėlę ir patikrinti operacijas. Įtartinus nurašymus reikėtų nedelsiant aptarti su kortelę išdavusiu banku.",
+        "Lietuvos e. parduotuvėms šis incidentas aktualus dėl dažnai pamirštamų duomenų saugyklų: mokėjimų klaidų žurnalų, sukčiavimo prevencijos ataskaitų ir eksportuotų užsakymų lentelių. BlackCore rekomenduoja inventorizuoti šiuos įrašus, apriboti prieigą, peržiūrėti pagrįstus saugojimo terminus ir stebėti neįprastą masinį duomenų nuskaitymą."
+      ],
+      "sources": [
+        {
+          "name": "SBS News / AAP – bendrovės atstovo pareiškimas, 2027-01-01",
+          "url": "https://www.sbs.com.au/news/article/chemist-warehouse-cyberattack/84gapj1d2"
+        },
+        {
+          "name": "The Guardian – bendrovės pareiškimas, 2027-01-01",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-pexip-infinity-cve-2026-156884",
       "published": "2027-01-01",
       "sourceDate": "2027-01-01",

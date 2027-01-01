@@ -2,6 +2,55 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-a2a-italijos-energetikos-klientu-duomenu-incidentas",
+      "published": "2027-01-01",
+      "sourceDate": "2027-01-01",
+      "category": "Duomenų nutekėjimai",
+      "region": "Italija / ES",
+      "title": "Italijos energetikos bendrovė „A2A“ patvirtino klientų duomenų vagystę: elektroninės paslaugos vis dar neveikia",
+      "summary": "Po 2026 m. gruodžio 24 d. kibernetinės atakos „A2A“ patvirtino, kad buvo pavogti dalies klientų asmens duomenys. Bendrovė įspėja apie sukčiavimo riziką ir individualiai informuoja paveiktus klientus.",
+      "body": [
+        "2027 m. sausio 1 d. „Reuters“ paskelbė Italijos energetikos ir komunalinių paslaugų bendrovės „A2A“ pareiškimą dėl per Kalėdas įvykusios atakos. Incidentas paveikė serverius, aptarnaujančius bendrovės svetainę, klientų savitarną ir „MyA2A“ programėlę. Šios elektroninės paslaugos sausio 1 d. vis dar buvo neprieinamos.",
+        "Bendrovė patvirtino asmens duomenų vagystę, įskaitant vardus, pavardes, mokesčių mokėtojų identifikatorius ir kontaktinius duomenis. Pasak gruodžio 31 d. leidinio „Giornale di Brescia“, klientams išsiųstame bendrovės pranešime taip pat minimi naudotojų vardai bei šifruotu formatu saugoti slaptažodžiai. Paveiktų asmenų skaičius neatskleistas.",
+        "„A2A“ nurodė, kad atakoje panaudotas dirbtinis intelektas, tačiau nepaskelbė techninių detalių, kurios leistų patikrinti jo vaidmenį. Nėra pagrindo daryti išvados, jog DI savarankiškai įvykdė ataką arba kad buvo sutrikdytas pats energijos tiekimas.",
+        "Vartotojams aktualiausia rizika yra apgaulingi pranešimai apie tariamą sutarties pakeitimą, skolą ar vartotojo paskyros atkūrimą. Net tiksliai įvardytas kliento vardas ar sutarties informacija savaime neįrodo, kad skambinantysis atstovauja bendrovei. Kilus įtarimui, susisiekti su paslaugos teikėju reikėtų savarankiškai, pasitelkiant anksčiau patikrintus kontaktus.",
+        "BlackCore rekomenduoja paveiktiems klientams pakeisti kitur pakartotinai naudotus slaptažodžius, o atkūrus savitarną – ir jos prisijungimo duomenis. Įmonėms šis incidentas primena, kad incidentų valdymo planas turi apimti alternatyvius klientų aptarnavimo kanalus ir aiškų perspėjimą apie sukčiavimą net tada, kai pagrindinė svetainė laikinai neveikia."
+      ],
+      "sources": [
+        {
+          "name": "Reuters – bendrovės pareiškimas, 2027-01-01",
+          "url": "https://www.reuters.com/legal/litigation/italian-utility-a2a-says-customer-data-stolen-ai-assisted-cyberattack-2027-01-01/"
+        },
+        {
+          "name": "Giornale di Brescia – pranešimas klientams, 2026-12-31",
+          "url": "https://www.giornaledibrescia.it/cronaca/a2a-sito-app-attacco-informatico-dati-personali-sottratti-n555hwrl"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-freshdesk-klientu-aptarnavimo-duomenu-incidentas",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-30",
+      "category": "Duomenų nutekėjimai",
+      "region": "Pasaulis",
+      "title": "„Freshdesk“ saugumo incidentas: galėjo būti pasiekti klientų aptarnavimo pokalbiai ir autentifikavimo duomenys",
+      "summary": "„Freshworks“ patvirtino neteisėtą prieigą prie „Freshdesk“ produkcinių duomenų bazių. Įmonėms patariama įvertinti galimai atskleistą informaciją, pakeisti rizikingus prieigos raktus ir stebėti įtartiną paskyrų veiklą.",
+      "body": [
+        "Gruodžio 30 d. atnaujintoje oficialioje „Freshdesk“ incidento informacijoje „Freshworks“ nurodo, kad neteisėtą prieigą prie duomenų bazių nustatė 2026 m. gruodžio 20–21 d. Nustatyta spraga buvo pašalinta, o gruodžio 23–24 d. galimai paveiktiems klientams išsiųsti individualūs pranešimai. Tyrimas tebevyksta.",
+        "Patvirtinta, kad pašalinis asmuo vykdė užklausas klientų informacijai gauti. Galimai pasiekti autentifikavimo duomenys, aptarnavimo užklausų temos, jų tekstai ir susiję pokalbiai. Turimi veiklos žurnalai neleidžia tiksliai nustatyti, kokie įrašai buvo paimti. Bendrovė dar neturi įrodymų apie duomenų išgabenimą ar viešą paskelbimą, bet rekomenduoja imtis atsargumo priemonių.",
+        "Tai aktualu ir mažosioms įmonėms, naudojančioms klientų aptarnavimo sistemas kartu su e. parduotuvėmis, užsakymų apskaita arba kitomis automatizuotomis paslaugomis. Aptarnavimo pokalbiuose kartais atsiduria daugiau konfidencialios informacijos, nei reikia užklausai išspręsti. Tokių duomenų atskleidimas gali sudaryti sąlygas įtikinamoms apgaulėms.",
+        "Administratoriai turėtų patikrinti, ar organizacija gavo pranešimą iš paslaugos teikėjo, ir peržiūrėti integracijas, kurioms suteikta prieiga prie „Freshdesk“. Prieš keičiant API raktą reikia nustatyti, kurios sistemos jį naudoja, nes ankstesnis raktas iškart nustos veikti. Įtartinus ar galimai atskleistus raktus būtina atšaukti, atnaujinti susijusias integracijas ir patikrinti jų veikimą.",
+        "Papildomai rekomenduojama įjungti dviejų veiksnių autentifikavimą darbuotojams, peržiūrėti paskyrų teises ir, jei prieinama, audito istoriją. Netikėti prisijungimai, pasikeitusios teisės ar neįprastai didelis užklausų bei duomenų eksportų skaičius yra signalai pradėti išsamesnį tyrimą.",
+        "BlackCore išvada: klientų aptarnavimo sistema neturi tapti nevaldomu slaptažodžių ar prieigos raktų archyvu. Verta nustatyti aiškią taisyklę, kad tokia informacija nepatektų į aptarnavimo pokalbius, o visos kritinės integracijos turėtų atskirus, ribotų teisių ir lengvai pakeičiamus prieigos raktus."
+      ],
+      "sources": [
+        {
+          "name": "Freshdesk – oficialūs incidento klausimai ir atsakymai, atnaujinti 2026-12-30",
+          "url": "https://support.freshdesk.com/support/solutions/articles/50000014592-freshdesk-security-notification-faq"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-mycar-rezervaciju-platformos-duomenu-incidentas",
       "published": "2027-01-01",
       "sourceDate": "2026-12-31",

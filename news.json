@@ -2,6 +2,62 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-02-suez-prancuzijos-vandens-klientu-portalu-incidentas",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "Įsilaužimai",
+      "region": "Prancūzija, ES",
+      "title": "„SUEZ“ kibernetinis incidentas Prancūzijoje sutrikdė vandens tiekėjų klientų portalus",
+      "summary": "Gruodžio pabaigoje „SUEZ“ sustabdė prieigą prie dalies klientų skaitmeninių paslaugų, o sausio 1 d. paskelbta informacija apie paveiktą regioninį operatorių. Vandens tiekimas, bendrovių teigimu, nesutriko, tačiau galimas asmens duomenų pažeidimas tebetiriamas.",
+      "body": [
+        "2026 m. gruodžio 31 d. specializuotas Prancūzijos leidinys „FrenchBreaches“ paskelbė iš „SUEZ“ klientų aptarnavimo tarnybos gautą informaciją apie kibernetinį incidentą. Bendrovė pranešė apie skaitmeninių paslaugų prieigos sustabdymą ir informavo šalies duomenų apsaugos instituciją CNIL. Sausio 1 d. tas pats leidinys paskelbė ir Mozelio regione veikiančios bendrovės „Société des Eaux de l’Est“ klientams skirtą informaciją.",
+        "Incidentas paveikė internetines klientų savitarnos paslaugas ir mobiliąją programėlę „Tout sur mon eau“. Gruodžio 29 d. sektoriaus leidinys „Smart Water Magazine“ taip pat pranešė apie su incidentu susijusius regioninius portalų veikimo sutrikimus. Tai riboja galimybes tvarkyti sąskaitas, peržiūrėti vartojimo informaciją ir administruoti sutartis internetu.",
+        "Svarbus skirtumas: tiek „SUEZ“, tiek regioninio operatoriaus pranešimuose nurodoma, kad vandens tiekimas ir nuotekų tvarkymo infrastruktūra nenukentėjo. Kol kas nepatvirtinta, kad klientų asmens duomenys buvo pavogti; galimai paveiktų duomenų kategorijos ir žmonių skaičius viešai neįvardyti. Pats pranešimas priežiūros institucijai nėra duomenų vagystės įrodymas.",
+        "Klientams svarbu saugotis apgaulingų pranešimų, kuriuose paslaugų sutrikimas naudojamas kaip pretekstas prašyti banko duomenų arba prisijungimo slaptažodžių. Informacijos apie sąskaitas reikėtų ieškoti savarankiškai atidarytais oficialiais kanalais, o netikėtus mokėjimo prašymus patikrinti susisiekus su paslaugos teikėju patikimu numeriu.",
+        "Lietuvos komunalinių paslaugų įmonėms šis incidentas primena, kad klientų portalų ir technologinių valdymo sistemų atskyrimas turi didelę reikšmę. Tikslinga patikrinti, ar elektroninių paslaugų sutrikimo atveju išlieka kiti klientų aptarnavimo kanalai, ar ribojamos administravimo teisės ir ar reguliariai išbandomas paslaugų atkūrimas."
+      ],
+      "sources": [
+        {
+          "name": "FrenchBreaches – regioninio operatoriaus pranešimas, 2027-01-01",
+          "url": "https://frenchbreaches.com/alertes/societe-eaux-est-moselle-cyberattaque-cnil-myd0g8kkamkihrlieu"
+        },
+        {
+          "name": "FrenchBreaches – SUEZ klientų aptarnavimo pranešimas, 2026-12-31",
+          "url": "https://frenchbreaches.com/blog/suez-cyberattaque-confirmee-cnil"
+        },
+        {
+          "name": "Smart Water Magazine – sektoriaus apžvalga, 2026-12-29",
+          "url": "https://smartwatermagazine.com/news/newsroom/suez-suspends-its-french-water-customer-websites-after-a-cyberattack"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-liuksemburgo-atviru-duomenu-portalo-incidentas",
+      "published": "2027-01-02",
+      "sourceDate": "2026-12-31",
+      "category": "Įsilaužimai",
+      "region": "Liuksemburgas, ES",
+      "title": "Liuksemburgas po kibernetinės atakos laikinai išjungė nacionalinį atvirų duomenų portalą",
+      "summary": "Liuksemburgo institucijos gruodžio 31 d. patvirtino saugumo incidentą nacionaliniame atvirų duomenų portale. Prieiga iš interneto sustabdyta atsargumo sumetimais, kol specialistai vertina incidento kilmę, mastą ir poveikį.",
+      "body": [
+        "2026 m. gruodžio 31 d. Liuksemburgo vyriausybės krizių informacijos svetainėje paskelbtas oficialus pranešimas apie kibernetinės atakos paveiktą nacionalinį atvirų duomenų portalą „data.public.lu“. Institucijos nusprendė laikinai apriboti viešą prieigą, kad būtų galima patikrinti susijusių sistemų saugumą ir vientisumą.",
+        "Į incidento tyrimą įsitraukė vyriausybinė reagavimo į kompiuterinius incidentus komanda GOVCERT.lu, informacijos ir spaudos tarnyba bei kadastro ir topografijos administracija. Pastaroji atsakinga už portalo techninį eksploatavimą ir priežiūrą. Pranešime nenurodyta atakos technika, galimas pažeidžiamumas ar patvirtintas duomenų praradimas.",
+        "Atvirų duomenų portalai reikalingi ne tik gyventojams ir tyrėjams: jų duomenų rinkinius gali automatiškai naudoti įmonių programos, analitiniai įrankiai ir skaitmeninės paslaugos. Sutrikus prieigai, tokios sistemos gali nebegauti atnaujinimų. Tai potencialus paslaugos neprieinamumo poveikis, o ne įrodymas, kad vieši duomenys buvo pakeisti ar pavogti.",
+        "Vietos verslo leidinys „Paperjam“ atkreipė dėmesį į ankstesnį gruodžio mėnesio incidentą Kadastro ir topografijos administracijoje. Nors institucija techniškai prižiūri ir atvirų duomenų portalą, valdžios atstovai viešai nepatvirtino, kad abu incidentai yra susiję. Todėl jų negalima laikyti viena ataka.",
+        "Lietuvoje organizacijoms, naudojančioms valstybinių ar kitų išorinių sistemų duomenis, verta numatyti saugų darbą nutrūkus integracijos veikimui: registruoti duomenų atnaujinimo klaidas, pažymėti paskutinio sėkmingo atnaujinimo laiką ir vengti pasenusių duomenų pateikimo kaip aktualių. Atkūrus ryšį, svarbu patikrinti duomenų vientisumą bei įsitikinti, kad automatizuotos užklausos ir toliau pasiekia oficialų šaltinį."
+      ],
+      "sources": [
+        {
+          "name": "Liuksemburgo vyriausybė, GOVCERT.lu – oficialus pranešimas, 2026-12-31",
+          "url": "https://infocrise.public.lu/fr/actualites/2026/mise-hors-ligne-portail-data-public-lu.html"
+        },
+        {
+          "name": "Paperjam – incidento kontekstas, 2026-12-31",
+          "url": "https://en.paperjam.lu/article/cyberattacks-luxembourg-ends-the-year-under-pressure"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-michelin-kibernetinis-incidentas",
       "published": "2027-01-01",
       "sourceDate": "2027-01-01",

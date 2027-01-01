@@ -2,6 +2,67 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-01-orlando-health-artex-atakos-anatomija",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-31",
+      "category": "BlackCore analizė",
+      "region": "JAV / pasaulis",
+      "title": "Atakos anatomija: „Orlando Health“ atkūrė elektroninius pacientų įrašus po DI paremtos atakos",
+      "summary": "Gruodžio 31 d. JAV sveikatos priežiūros tinklas patvirtino atkūręs pagrindinę pacientų įrašų sistemą po atakos, siejamos su ARTEX. Incidentas parodo, kodėl sistemos izoliavimas, veiklos tęstinumas ir kontroliuojamas atkūrimas turi būti planuojami dar prieš įsilaužimą.",
+      "body": [
+        "2026 m. gruodžio 20 d. „Orlando Health“ ėmėsi apsaugos priemonių ir laikinai atjungė dalį informacinių sistemų. Gruodžio 31 d. organizacija kartu su „Baptist Health“ paskelbė, kad pagrindinė elektroninių sveikatos įrašų sistema „Epic“ vėl prieinama Floridos ir Alabamos gydymo įstaigų tinkle. Tačiau tai nebuvo visiško incidento užbaigimo pranešimas: papildomų vaistinių, vaizdinimo ir laboratorijų platformų prijungimas vis dar vyko etapais. Šio incidento svarba neapsiriboja medicinos sektoriumi: jis atskleidžia, kaip organizacijos gebėjimas tęsti pagrindinę veiklą priklauso nuo pasiruošimo technologiniams sutrikimams.",
+        "Kas žinoma apie ataką? Organizacija gruodžio 24 d. pranešė, kad ginasi nuo atakos, kurioje naudojama ARTEX – su dirbtinio intelekto agentais susijusi priemonė. Kaip paaiškino kibernetinio saugumo leidinys „BleepingComputer“, tokios sistemos gali automatizuoti įvairius saugumo pažeidimų paieškos ir neteisėtos veiklos etapus. Vis dėlto nėra viešai pateiktų pakankamų techninių duomenų nustatyti, kokiu būdu užpuolikai pirmą kartą pasiekė „Orlando Health“ sistemas, kokie konkretūs pažeidžiamumai buvo išnaudoti ar kokius veiksmus atliko atskiri agentai. Taip pat negalime patvirtinti pacientų duomenų vagystės pagal turimus šaltinius. Šiuos klausimus svarbu palikti atvirus, užuot technologijos pavadinimą pavertus spėjimu apie visą ataką.",
+        "Kodėl automatizacija keičia gynybos užduotį? Tradicinėse aplinkose administratorius neretai vieną įspėjimą peržiūri darbo dienos pabaigoje. Automatizuotas priešininkas gali vienu metu vykdyti daug veiksmų, todėl net labai gerai žinomos ir techniškai nesudėtingos saugumo problemos gali tapti pavojingos, jei organizacija reaguoja lėtai. Tai bendras rizikos paaiškinimas, o ne patvirtintas konkrečios ligoninės techninis scenarijus. Gynybai svarbu riboti pasiekiamas administravimo sąsajas, centralizuotai stebėti įspėjimus, sekti privilegijuotų paskyrų veiklą ir numatyti, kas spręs dėl paveiktos sistemos izoliavimo ne darbo metu.",
+        "Patvirtintos gynybinės eigos schema: nustatytas kibernetinis įvykis → pasirinktos sistemos laikinai atjungtos → tyrimas ir grėsmės suvaldymas → duomenų suderinimas bei sistemų patikrinimai → pagrindinės „Epic“ sistemos atkūrimas → etapinis likusių platformų prijungimas. Tai atspindi organizacijos viešai aprašytus veiksmus, o ne nenustatytą užpuolikų veiksmų seką. Incidento metu gydymo įstaigos liko veikiančios, tačiau darbuotojams teko naudotis alternatyviomis procedūromis. Kai kurios elektroninių paslaugų funkcijos buvo laikinai neprieinamos. Gruodžio 26 d. organizacija pranešė mananti, kad incidentas suvaldytas, ir nurodė, kad prieš sistemos atkūrimą dirba su išoriniais konsultantais.",
+        "Ypač svarbus buvo duomenų suderinimas: atkuriant elektroninius pacientų įrašus neužtenka įjungti serverį ir pamatyti prisijungimo langą. Reikia įsitikinti, kad atkurtos sistemos duomenys atitinka tikrąją veiklos būklę, o laikinai rankiniu būdu surinkta informacija nėra pamesta ar dubliuojama. Gruodžio 30 d. organizacija pranešė užbaigusi pacientų apskaitos suderinimą visame tinkle. Gruodžio 31 d. pagrindinės sistemos atkūrimas buvo reikšmingas pasiekimas, tačiau priklausomų platformų prijungimas liko atskira užduotis. Lietuvos įmonei tai priminimas, kad po incidento būtina tikrinti ir užsakymus, sąskaitas, sandėlio likučius, mokėjimų būsenas bei integracijų veikimą.",
+        "Hipotetinis Lietuvos pavyzdys: nedidelis elektronikos remonto servisas dėl įtartinos veiklos izoliuoja pagrindinį kompiuterį, kuriame pasiekiama klientų užsakymų sistema. Jeigu darbuotojai turi iš anksto sutartą saugią užsakymų registravimo alternatyvą, jie gali priimti naujus įrenginius ir informuoti klientus apie remonto būseną. Atkūrus sistemą atsakingas darbuotojas palygina naujus įrašus su atsargine kopija, patikrina mokėjimų būsenas ir tik tada vėl įjungia integracijas. Jeigu alternatyvios procedūros nėra, net viena diena be įprastos sistemos gali sukelti painiavą, neišsiųstus užsakymus ir pasitikėjimo praradimą. Tai iliustracinė situacija, o ne teiginys apie konkretų Lietuvos servisą.",
+        "Praktiniai prevencijos veiksmai: sudarykite kritinių sistemų ir jų priklausomybių sąrašą; patikrinkite, ar administratoriai naudojasi atskiromis paskyromis ir kelių veiksnių autentifikavimu; paskirkite atsakingą asmenį incidentams; pasitikrinkite, ar išorinės administravimo paslaugos nėra nepagrįstai prieinamos internetu; turėkite nuo pagrindinės sistemos atskirtas atsargines kopijas; išbandykite atkūrimą izoliuotoje aplinkoje. Užregistruokite, kiek laiko užtruko procedūra, ir nustatykite, kiek duomenų daugiausia galite leisti prarasti. CISA atsako į incidentus gairės taip pat pabrėžia kontroliuojamą paveiktų sistemų izoliavimą ir svarbiausių paslaugų atkūrimo prioritetų nustatymą.",
+        "Kontrolinis sąrašas incidento valdymo pratyboms: ar darbuotojai žino, kam pranešti apie įtartiną veiklą? Ar pasiekiamas IT paslaugų tiekėjas, kai įmonės paštas neveikia? Ar galima sustabdyti paveiktą paslaugą neparalyžiuojant visų kitų? Ar žinomas paskutinės patikrintos atsarginės kopijos laikas? Ar įmanoma saugiai dokumentuoti naujus užsakymus be įprastos sistemos? Ar iš anksto nustatyti kriterijai, pagal kuriuos sistema laikoma tinkama grąžinti į darbą? Po incidento neištrinkite žurnalų ir neperrašykite paveiktų sistemų nepasitarę su atsakingais specialistais – šie duomenys gali padėti nustatyti įvykio priežastį.",
+        "BlackCore išvada: svarbiausia pamoka iš „Orlando Health“ incidento yra ne pats DI priemonės pavadinimas, o atsparumas sutrikimams. Organizacija turi planuoti ne vien, kaip užkirsti kelią atakai, bet ir kaip išlaikyti veiklą, išsaugoti duomenų vientisumą bei saugiai atkurti sistemas po incidento. Šiandien verta surengti trumpas pratybas: įsivaizduokite, kad svarbiausia jūsų sistema rytoj neveiks, ir užrašykite, ką konkrečiai darys kiekvienas darbuotojas. Jei nežinote, nuo ko pradėti grėsmės vertinimą ar veiklos tęstinumo patikrą, kreipkitės per BlackCore pagalbos formą."
+      ],
+      "sources": [
+        {
+          "name": "Orlando Health – oficialus pranešimas ir incidento atnaujinimai, 2026-12-31",
+          "url": "https://www.orlandohealth.com/updates"
+        },
+        {
+          "name": "BleepingComputer – techninio konteksto apžvalga, 2026-12-26",
+          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+        },
+        {
+          "name": "CISA ir MS-ISAC – incidentų valdymo ir atkūrimo gairės",
+          "url": "https://www.cisa.gov/sites/default/files/publications/CISA_MS-ISAC_Ransomware%20Guide_S508C_.pdf#page=11"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-easypanel-cve-2026-160308-valdymo-spragos",
+      "published": "2027-01-01",
+      "sourceDate": "2026-12-28",
+      "category": "Pažeidžiamumai",
+      "region": "ES / pasaulis",
+      "title": "CERT-FR perspėja apie „Easypanel“ spragas: būtina patikrinti serverių valdymo paneles",
+      "summary": "Prancūzijos CERT gruodžio 28 d. paskelbė perspėjimą dėl keturių „Easypanel“ saugumo spragų, veikiančių senesnes nei 2.32.2 versijas. Vienos spragos kritiškumas siekia 9,4 balo pagal CVSS, o pataisymai prieinami nuo liepos.",
+      "body": [
+        "Prancūzijos kibernetinio saugumo reagavimo centras CERT-FR 2026 m. gruodžio 28 d. paskelbė saugumo biuletenį CERTFR-2026-AVI-1756 apie keturias „Easypanel“ spragas. Ši administravimo platforma naudojama interneto aplikacijoms ir serverių paslaugoms valdyti. Perspėjimas aktualus svetainių bei programų administratoriams, kurie vis dar naudoja senesnes programinės įrangos versijas.",
+        "Biuletenyje nurodyti keturi identifikatoriai: CVE-2026-160308 (9,4 balo), CVE-2026-160309, CVE-2026-160310 ir CVE-2026-160325 (po 8,6 balo). CERT-FR nurodo galimą nuotolinį savavališko kodo vykdymą ir saugumo ribojimų apėjimą. Biuletenis taip pat mini birželį paskelbtą demonstracinį spragų išnaudojimo pavyzdį. Tai nereiškia, kad patvirtintos atakos prieš konkrečias aukas.",
+        "Gamintojo 2026 m. liepos 8 d. išleistos 2.32.2 versijos pastabose nurodyti projektų prieigos kontrolės, failų įkėlimo, žurnalų ir „WordPress“ administravimo veiksmų saugumo patobulinimai. Gruodžio perspėjimas nėra pranešimas, kad pataisa išleista tik dabar: atnaujinti senas sistemas buvo galima jau anksčiau.",
+        "Jeigu vienoje valdymo panelėje administruojamos kelios klientų svetainės, vienos bendros platformos saugumo problema gali turėti neproporcingai didelį poveikį. Todėl reikia patikrinti įdiegtą versiją, pasidaryti konfigūracijos ir duomenų atsargines kopijas, įdiegti naujausią palaikomą versiją, kurioje ištaisytos šios spragos, ir patikrinti, ar visos valdomos paslaugos veikia tinkamai.",
+        "Jei naudojate seną versiją, papildomai peržiūrėkite administratorių paskyras, prieigos žurnalus, netikėtus projektų pakeitimus ir administravimo sąsajos pasiekiamumą iš interneto. Aptikę įtartinų požymių, išsaugokite tyrimui reikalingus duomenis ir įvertinkite, ar reikia izoliuoti paveiktą sistemą bei pakeisti prisijungimo raktus iš patikimos aplinkos.",
+        "BlackCore rekomenduoja šios problemos neatidėlioti vien todėl, kad pataisos nėra naujos: ilgai neatnaujinta serverių valdymo programinė įranga yra praktinė rizika smulkiajam verslui ir svetainių prieglobos paslaugų teikėjams."
+      ],
+      "sources": [
+        {
+          "name": "CERT-FR – CERTFR-2026-AVI-1756, 2026-12-28",
+          "url": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/"
+        },
+        {
+          "name": "Easypanel – oficialios 2.32.2 versijos pastabos, 2026-07-08",
+          "url": "https://easypanel.io/changelog/2-32-2"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-meteor-cve-2026-162163-162164",
       "published": "2027-01-01",
       "sourceDate": "2026-12-30",

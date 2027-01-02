@@ -2,6 +2,63 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-02-clickdimensions-debesijos-integraciju-atakos-anatomija",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "BlackCore analizė",
+      "region": "ES / Tarptautinė",
+      "title": "Atakos anatomija: „ClickDimensions“ incidentas atskleidė debesijos integracijų prieigos riziką",
+      "summary": "Sausio 1 d. „ClickDimensions“ patvirtino, kad rinkodaros platformos paslaugos vis dar sustabdytos. Tyrėjai nustatė, kad neteisėtai naudoti programų autentifikavimo duomenys suteikė prieigą prie dalies klientų debesijos aplinkų.",
+      "body": [
+        "Incidentas prasidėjo ne šiandien. 2026 m. gruodžio 21 d. „ClickDimensions“, su „Microsoft Dynamics 365“ integruojamos rinkodaros automatizavimo platformos tiekėjas, sustabdė paslaugas dėl neįprasto prisijungimo duomenų naudojimo. 2027 m. sausio 1 d. oficialiai informuota, kad tyrimas tęsiamas, o platforma tebėra išjungta. Incidentas aktualus ir Europos klientams: tarp paveiktų paslaugų regionų nurodyta ES. Bendrovė nėra paskelbusi galutinės incidento priežasties ar visų paveiktų organizacijų sąrašo.",
+        "Technologinė problema – ne vien darbuotojo slaptažodis. Kai įmonė sujungia išorinę paslaugą su savo debesijos sistema, ji dažnai suteikia programai atskirą tapatybę. „Microsoft Entra ID“ aplinkoje programa gali autentifikuotis naudodama jai skirtą slaptą reikšmę (client secret). Toks prisijungimas skiriasi nuo žmogaus prisijungimo: įprastas darbuotojo daugiafaktorės autentifikacijos patvirtinimas kiekvieno programos prisijungimo metu nėra taikomas. Todėl darbuotojų MFA savaime neapsaugo nuo teisėtai išduoto, bet pašalinio asmens naudojamo programos rakto.",
+        "„eSentire“ specialistai pranešė, kad nuo gruodžio 18 d. kelių klientų aplinkose pastebėjo neteisėtą galiojančių „ClickDimensions“ programų autentifikavimo duomenų naudojimą. Tyrėjų vertinimu, kai kuriose aplinkose buvo pasiekti ir atsisiųsti „Dynamics 365“ failai. Viešai neatskleista, kaip pašaliniai asmenys iš pradžių gavo šiuos duomenis. Tai svarbi riba: patvirtintas jų piktnaudžiavimas, bet nėra pagrindo teigti, kad žinomas visas išorinio tiekėjo pažeidimo mechanizmas ar kiekvieno kliento patirta žala.",
+        "Konceptuali incidento schema: išorinės integracijos autentifikavimo duomenys tampa prieinami pašaliniam asmeniui → pasinaudojama programos tapatybe → prieinami debesijos ištekliai pagal suteiktas teises → kyla duomenų peržiūros ar kopijavimo rizika. Poveikis priklauso nuo konkrečios įmonės konfigūracijos. Vienoje tyrėjų aprašytoje organizacijoje taip pat perimta tik slaptažodžiu saugota programos savininko paskyra. Tai parodo, kodėl incidento tyrimas turi apimti ne tik pirminį raktą, bet ir vėliau atsiradusias naujas programų prieigos priemones.",
+        "Gruodžio 30 d. tiekėjas paprašė klientų tirti veiklą nuo gruodžio 16 d. ir pabrėžė, kad jo galimybės matyti klientų aplinkose vykusius veiksmus ribotos. Be to, įspėjimas apima ne vien „Dynamics 365“ ryšį: peržiūrėti rekomenduojama ir prijungtas trečiųjų šalių paslaugas, įskaitant „Shopify“, „Zoom“, „Google Analytics“ ir „Google Search Console“, jei jos naudojamos su „ClickDimensions“. Nėra pagrindo manyti, kad visi šių paslaugų naudotojai ar visi „ClickDimensions“ klientai nukentėjo.",
+        "Praktiniai reagavimo veiksmai prasideda nuo integracijų inventorizacijos. Pirmiausia nustatykite, ar jūsų organizacija naudoja paveiktą paslaugą ir kuriomis tapatybėmis ji jungiasi prie kitų sistemų. Vadovaudamiesi oficialia tiekėjo instrukcija, atšaukite senas autentifikavimo priemones, pakeiskite susijusius slaptažodžius ar raktus ir neskubėkite iš naujo jungti sustabdytos integracijos, kol tiekėjas nepateikė saugaus atkūrimo gairių. Atskirai patikrinkite, ar neatsirado nepažįstamų programų, jų savininkų, sertifikatų ir papildomų leidimų. Prieš pašalindami įtartinus įrašus, išsaugokite tyrimui reikalingą informaciją.",
+        "IT administratoriui svarbu patikrinti ne tik įprastų vartotojų prisijungimus. „Microsoft Entra ID“ programų tapatybių prisijungimų žurnaluose galima ieškoti netipinės integracijų veiklos, o audito žurnaluose – teisių ir autentifikavimo priemonių pakeitimų. CRM ir kitų prijungtų sistemų žurnalai padeda įvertinti galimą informacijos prieigą. Eksportuokite aktualius žurnalus nelaukdami, kol pasibaigs jų saugojimo laikotarpis. Vien tai, kad neradote tiekėjo paskelbtų įtartinos veiklos požymių, dar nėra įrodymas, jog incidentas jūsų organizacijos nepaveikė.",
+        "Hipotetinis pavyzdys: Lietuvos įmonė sujungė klientų valdymo sistemą su rinkodaros paslauga. Darbuotojai naudoja MFA, tačiau integracijai suteiktos plačios teisės, o jos raktas nebuvo peržiūrėtas kelerius metus. Jei toks raktas patektų pašaliniam asmeniui, grėsmė kiltų ne tik pačiai rinkodaros sistemai. Įmonės apsaugą sustiprintų ribotos teisės, atskira kiekvienos integracijos tapatybė, periodinė žurnalų peržiūra ir parengtas raktų atšaukimo planas. Šis scenarijus iliustracinis, o ne patvirtintas konkrečios Lietuvos įmonės incidentas.",
+        "BlackCore kontrolinis sąrašas: 1) sudaryti integracijų ir jų savininkų sąrašą; 2) patikrinti suteiktas teises ir pašalinti nereikalingas; 3) įjungti MFA administratorių paskyroms; 4) dokumentuoti senų autentifikavimo duomenų atšaukimą; 5) išsaugoti audito žurnalus; 6) patikrinti prijungtų paslaugų veiklą; 7) numatyti saugų paslaugų atkūrimą. Esant įtarimų dėl duomenų atskleidimo, su incidentų valdymo specialistais įvertinti poveikį ir taikomas pranešimo pareigas. Jei reikia pagalbos, naudokitės BlackCore pagalbos forma.",
+        "BlackCore išvada: išorinei programai patikėta tapatybė turi būti valdoma taip pat atsakingai kaip privilegijuota darbuotojo paskyra. Integracijų saugumas nėra vien tiekėjo atsakomybė. Mažoms įmonėms verta jau dabar dokumentuoti, kas gali pasiekti jų duomenis per automatizavimo paslaugas, ir įsitikinti, kad prireikus šią prieigą galima greitai panaikinti. Toks pasiruošimas mažina incidento mastą net tada, kai jo priežastis slypi už įmonės tinklo ribų."
+      ],
+      "sources": [
+        {
+          "name": "ClickDimensions – oficialus incidento pranešimas, atnaujintas 2027-01-01",
+          "url": "https://status.clickdimensions.com/incidents/ssjkfrq1f1h4"
+        },
+        {
+          "name": "eSentire – tyrėjų saugumo biuletenis, 2026-12-21",
+          "url": "https://www.esentire.com/security-advisories/clickdimensions-application-secrets-abused-to-access-microsoft-cloud-environments"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-commsec-au10tix-tapatybes-dokumentu-incidentas",
+      "published": "2027-01-02",
+      "sourceDate": "2026-12-31",
+      "category": "Duomenų nutekėjimai",
+      "region": "Australija / Tarptautinė",
+      "title": "„CommSec“ klientų asmens dokumentų kopijos pavogtos iš išorinio tapatybės tikrinimo tiekėjo",
+      "summary": "Gruodžio 31 d. paskelbta, kad Australijos investavimo platformos „CommSec“ klientų dokumentų duomenys buvo pavogti per lapkritį įvykusį „AU10TIX“ incidentą. Paveikti asmenys informuojami apie galimą tapatybės pasisavinimo riziką.",
+      "body": [
+        "Australijos visuomeninis transliuotojas ABC News 2026 m. gruodžio 31 d., remdamasis „CommSec“ klientams siunčiamais pranešimais bei bendrovės atsakymu, informavo apie asmens tapatybės dokumentų kopijų vagystę. Incidentas susijęs su dalimi klientų, naudojančių tarptautinės prekybos akcijomis paslaugą. Bendras paveiktų žmonių skaičius viešai nepaskelbtas.",
+        "Duomenys buvo pasiekti ne pačioje „CommSec“ platformoje, o jos tarptautinio brokerio naudojamoje išorinėje tapatybės patvirtinimo paslaugoje „AU10TIX“. Tiekėjas oficialiai pranešė lapkričio 25 d. nustatęs saugumo pažeidimą. Gruodžio 5 d. atnaujintame pranešime jis nurodė, kad buvo neteisėtai pasiekta kelių klientų organizacijų informacija ir spraga pašalinta per kelias valandas nuo aptikimo.",
+        "ABC News duomenimis, bent vienam nukentėjusiam klientui nurodyta, kad pavogta paso kopija ir kartu pateikta asmenukė. Tai nereiškia, kad tokios pačios rūšies duomenys buvo paimti iš visų klientų. Tiekėjas teigia, jog paveiktos informacijos apimtis skiriasi priklausomai nuo konkrečios tapatybės tikrinimo procedūros.",
+        "Tapatybės dokumentų nutekėjimas pavojingas tuo, kad dokumento kopija gali būti naudojama bandant apsimesti kitu asmeniu, o tikri asmens duomenys – įtikinamesniems sukčiavimo pranešimams. Paveikti žmonės turėtų susisiekti su dokumentą išdavusia institucija, pasitikrinti galimas apsaugos priemones, stebėti savo finansinių paskyrų veiklą ir neteikti papildomos informacijos netikėtai susisiekusiems asmenims.",
+        "BlackCore rekomenduoja įmonėms, naudojančioms išorines tapatybės tikrinimo paslaugas, nustatyti, kokie dokumentai perduodami tiekėjui, kiek laiko jie saugomi, ar būtina laikyti originalias kopijas ir kaip būtų informuojami klientai incidento atveju. Svarbu atskirti tiekėjo jau pašalintą techninę spragą nuo ilgiau išliekančios anksčiau pavogtos informacijos panaudojimo rizikos."
+      ],
+      "sources": [
+        {
+          "name": "ABC News – „CommSec“ pranešimų klientams apžvalga, 2026-12-31",
+          "url": "https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210"
+        },
+        {
+          "name": "AU10TIX – oficialus incidento pranešimas, 2026-12-05",
+          "url": "https://www.au10tix.com/blog/security-incident-update/"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-hcl-bigfix-server-automation-kritines-spragos",
       "published": "2027-01-02",
       "sourceDate": "2026-12-30",

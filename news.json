@@ -2,6 +2,66 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-02-nocobase-cve-2026-163905",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis",
+      "title": "Kritinė „NocoBase“ spraga kelia pavojų verslo aplikacijų duomenims ir administratoriaus teisėms",
+      "summary": "Paskelbta informacija apie kritinę „NocoBase“ saugumo spragą CVE-2026-163905. Naudotojams rekomenduojama atnaujinti platformą iki 2.2.59 arba naujesnės versijos ir patikrinti paskyrų teises.",
+      "body": [
+        "2027 m. sausio 1 d. JAV nacionalinėje pažeidžiamumų duomenų bazėje paskelbta informacija apie „NocoBase“ platformos spragą CVE-2026-163905. Pažeidžiamumą registravusi organizacija „VulnCheck“ jai skyrė 9,3 iš 10 balų pagal CVSS 4.0 skalę.",
+        "„NocoBase“ yra platforma, skirta verslo aplikacijoms kurti. Spraga susijusi su nepakankamu naudotojų teisių tikrinimu duomenų bazės komponente. Įgijęs įprastą paskyrą asmuo galėtų pasiekti jam nepriklausančius duomenis arba neteisėtai įgyti administratoriaus vaidmenį.",
+        "Ypatingas dėmesys reikalingas sistemoms, kuriose leidžiama savarankiškai registruotis. Priklausomai nuo sukurtos aplikacijos paskirties, pavojus gali kilti klientų duomenims, vidiniams dokumentams bei verslo procesams. Viešas pažeidžiamumo įrašas nepatvirtina konkrečių realių įsilaužimų.",
+        "Administruojantiems „NocoBase“ reikėtų nustatyti naudojamą versiją, pasidaryti patikrintą atsarginę kopiją ir įdiegti 2.2.59 arba naujesnę palaikomą versiją. Jei atnaujinti iš karto nepavyksta, verta laikinai apriboti viešą prieigą ir nereikalingą savarankišką registraciją; tai nepakeičia pataisos.",
+        "Po atnaujinimo peržiūrėkite administratorių sąrašą, naujai sukurtas paskyras, vaidmenų pakeitimus ir neįprastą prieigą prie įrašų. Radus įtartinų veiksmų, išsaugokite audito žurnalus ir pradėkite incidento tyrimą."
+      ],
+      "sources": [
+        {
+          "name": "NVD – CVE-2026-163905",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-163905"
+        },
+        {
+          "name": "GitHub Advisory Database",
+          "url": "https://github.com/advisories/GHSA-w4fp-8fph-xqfr"
+        },
+        {
+          "name": "NocoBase – v2.2.59",
+          "url": "https://github.com/nocobase/nocobase/releases/tag/v2.2.59"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-agentbox-cve-2026-163684",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis",
+      "title": "Kritinė „AgentBox“ spraga: DI programavimo agentų izoliacija gali būti pažeista",
+      "summary": "Sausio 1 d. „GitHub Advisory Database“ paskelbė kritinę „AgentBox“ spragą CVE-2026-163684, leidžiančią vykdyti komandas už izoliuotos aplinkos ribų. Programavimo agentų naudotojams būtina patikrinti versiją ir pagrindinės sistemos apsaugą.",
+      "body": [
+        "2027 m. sausio 1 d. „GitHub“ saugumo pranešimų duomenų bazėje paskelbta informacija apie CVE-2026-163684, įvertintą 9,3 balo pagal CVSS 4.0. Tyrėjai apie spragą pranešė dar 2026 m. gruodį, o pataisyta „AgentBox“ 0.39.0 versija išleista gruodžio 31 d.",
+        "Pažeidžiamumas susijęs su tarpininku, kuriuo izoliuotoje aplinkoje veikiantis agentas gali atlikti „Git“ operacijas pagrindinėje sistemoje. Nepakankamai tikrinami perduodami duomenys gali lemti pašalinės komandos vykdymą pagrindinio kompiuterio, o ne vien izoliuotos aplinkos kontekste.",
+        "Ši problema svarbi įmonėms ir kūrėjams, kurie leidžia DI agentams savarankiškai apdoroti išorinio kodo saugyklas, užduotis ar kitą nepatikimą turinį. Jeigu pagrindinės sistemos naudotojo paskyra turi prieigą prie konfidencialių dokumentų ar programų diegimo raktų, galimos pasekmės gali būti platesnės nei vienos užduoties sutrikimas.",
+        "Tyrėjai rekomenduoja atnaujinti „AgentBox“ iki 0.39.0 arba naujesnės versijos. Iki tol agentus reikėtų vykdyti atskiroje virtualioje mašinoje be prieigos prie jautrių pagrindinės sistemos prisijungimo duomenų. Viešas spragos aprašas savaime nepatvirtina, kad ji buvo išnaudota prieš konkrečius klientus.",
+        "Patikrinkite agentų naudojamas paskyras, saugyklų leidimus ir automatizuoto diegimo raktus. Jei nustatote nepaaiškinamą veiklą, išsaugokite žurnalus, izoliuokite paveiktą aplinką ir pakeiskite galimai kompromituotus raktus iš patikimos sistemos. Konteinerių naudojimas neturėtų pakeisti mažiausių būtinų teisių principo."
+      ],
+      "sources": [
+        {
+          "name": "GitHub Advisory Database – CVE-2026-163684",
+          "url": "https://github.com/advisories/GHSA-9gh2-542c-q5m2"
+        },
+        {
+          "name": "Aeon – saugumo tyrimas",
+          "url": "https://www.aeon.fun/security/advisories/agentbox-relay-git-remote-host-command-execution"
+        },
+        {
+          "name": "AgentBox – v0.39.0",
+          "url": "https://github.com/madarco/agentbox/releases/tag/v0.39.0"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-translatepress-cve-2026-156503-paskyru-peremimas",
       "published": "2027-01-02",
       "sourceDate": "2027-01-01",

@@ -2,6 +2,66 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-02-hcl-bigfix-server-automation-kritines-spragos",
+      "published": "2027-01-02",
+      "sourceDate": "2026-12-30",
+      "category": "Pažeidžiamumai",
+      "region": "Tarptautinė / ES",
+      "title": "Kritinės „HCL BigFix Server Automation“ spragos: būtina atnaujinti serverių automatizavimo komponentus",
+      "summary": "Gruodžio 30 d. „HCL Software“ paskelbė apie keturis „BigFix Server Automation“ pažeidžiamumus, iš kurių trys įvertinti kaip kritiniai. Vokietijos CERT-Bund perspėjimą atnaujino gruodžio 31 d.",
+      "body": [
+        "„HCL Software“ 2026 m. gruodžio 30 d. saugumo biuletenyje KB0136181 nurodė kelias serverių automatizavimo sistemos spragas. Vokietijos federalinio CERT-Bund perspėjime WID-SEC-2026-5621, atnaujintame gruodžio 31 d., nurodytas aukščiausias 9,8 balo CVSS įvertinimas, todėl paveiktų sistemų administratoriai turėtų skubiai planuoti atnaujinimus.",
+        "Vienas pažeidžiamumas, CVE-2026-103161 (9,1 balo), susijęs su nešifruotu jautrios informacijos perdavimu per REST API. Tinklo srautą galintis stebėti pašalinis asmuo tam tikromis aplinkybėmis galėtų perimti autentifikavimo informaciją. Biuletenyje taip pat įvardijami Java JSSE komponento pažeidžiamumas CVE-2026-91403 bei dvi „Axios“ spragos CVE-2026-101898 ir CVE-2026-101901.",
+        "Paveikta „BigFix Server Automation“ 9.5.77 ir senesnės versijos. Gamintojas pataisas pateikia „Server Automation“ svetainės (site) 104 versijoje: „SA Plan Engine“, „SA Plan Distribution Service“ ir „SA REST API“ turi būti atnaujinti iki 9.5.78. Biuletenyje nepateikta atskiro gamintojo patvirtinto laikino sprendimo vietoje pataisos.",
+        "Centralizuotai serverius valdanti sistema turi didelę reikšmę įmonės infrastruktūrai, nes jos sutrikimas gali paveikti daugelio sistemų priežiūrą. Todėl net ir vidiniame tinkle veikiančių automatizavimo komponentų nereikėtų laikyti savaime saugiais. Šiuose šaltiniuose nepatvirtinta, kad konkrečios spragos jau aktyviai išnaudojamos realiose atakose.",
+        "BlackCore rekomenduoja patikrinti visų dieginių versijas, suderinti atnaujinimo laiką ir po pataisų įdiegimo patikrinti automatizavimo užduočių veikimą. Iki atnaujinimo protinga sumažinti administravimo sąsajų pasiekiamumą iki būtinų tinklo segmentų, tačiau tai nėra pataisos pakaitalas. Aptikus įtartinų prisijungimų ar konfigūracijos pakeitimų, išsaugokite audito įrašus ir įvertinkite, ar reikia atšaukti galimai atskleistus prieigos duomenis."
+      ],
+      "sources": [
+        {
+          "name": "HCL Software – oficialus saugumo biuletenis KB0136181, 2026-12-30",
+          "url": "https://support.hcl-software.com/csm?id=kb_article&sysparm_article=KB0136181"
+        },
+        {
+          "name": "CERT-Bund – perspėjimas WID-SEC-2026-5621, atnaujintas 2026-12-31",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5621"
+        },
+        {
+          "name": "Tenable – CVE-2026-103161",
+          "url": "https://www.tenable.com/cve/CVE-2026-103161"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-smiggle-peter-alexander-klientu-duomenu-incidentai",
+      "published": "2027-01-02",
+      "sourceDate": "2026-12-31",
+      "category": "Duomenų nutekėjimai",
+      "region": "Australija / Naujoji Zelandija",
+      "title": "„Smiggle“ ir „Peter Alexander“ patvirtino klientų kontaktinių duomenų saugumo pažeidimus",
+      "summary": "Gruodžio 31 d. du mažmeninės prekybos tinklai paskelbė apie neteisėtą prieigą prie dalies klientų kontaktinių duomenų. Nors mokėjimo duomenys, bendrovių teigimu, nebuvo pasiekti, klientai perspėjami dėl tikslinio sukčiavimo.",
+      "body": [
+        "Australijos mažmeninės prekybos tinklai „Smiggle“ ir „Peter Alexander“ 2026 m. gruodžio 31 d. paskelbė atskirus pranešimus, patvirtindami neleistiną trečiųjų asmenų prieigą prie informacijos apie klientus Australijoje ir Naujojoje Zelandijoje. Įmonės priklauso tai pačiai verslo grupei, tačiau kol kas neaišku, ar pažeidimus sieja viena ataka.",
+        "Abiejų bendrovių pranešimuose nurodoma, kad buvo pasiekti klientų vardai ir el. pašto adresai, o tais atvejais, kai klientai pateikė papildomos informacijos, ir pavardės bei mobiliųjų telefonų numeriai. Bendrovės nurodo, kad slaptažodžiai, gimimo datos, mokėjimo informacija, pristatymo ir atsiskaitymo adresai bei išsamūs užsakymų duomenys nebuvo pasiekti.",
+        "Prekybininkai pranešė ėmęsi sistemų apsaugos priemonių, pasitelkę kibernetinio saugumo specialistus ir informavę abiejų šalių priežiūros institucijas. Klientams, kurių informaciją, kaip manoma, pasiekė pašaliniai asmenys, išsiųsti individualūs laiškai. Bendras paveiktų asmenų skaičius viešuose pranešimuose nepateiktas.",
+        "Kontaktinių duomenų nutekėjimas pavojingas net tada, kai nenutekėjo slaptažodžiai ar kortelių numeriai. Žinodami žmogaus vardą ir tai, su kokiu prekybos tinklu jis susijęs, sukčiai gali kurti įtikinamą bendravimą prekybininko, lojalumo programos ar klientų aptarnavimo vardu. Toks sukčiavimo scenarijus yra galima pasekmė, o ne patvirtintas šių incidentų tęsinys.",
+        "BlackCore rekomenduoja netikėtus prašymus patvirtinti paskyrą, sumokėti mokestį ar persiųsti vienkartinį banko kodą tikrinti nepriklausomai, susisiekiant su įmone per oficialią svetainę. Lietuvos elektroninėms parduotuvėms šis atvejis primena, kad verta riboti saugomus klientų duomenis iki reikalingo minimumo, reguliariai tikrinti darbuotojų prieigas ir iš anksto parengti klientų informavimo dėl duomenų incidento tvarką."
+      ],
+      "sources": [
+        {
+          "name": "Smiggle – oficialus pranešimas klientams, 2026-12-31",
+          "url": "https://help.smiggle.com.au/hc/en-au/articles/51551246417677-Data-security-breach-Customer-update"
+        },
+        {
+          "name": "Peter Alexander – oficialus pranešimas klientams, 2026-12-31",
+          "url": "https://help.peteralexander.com.au/hc/en-au/articles/51551030862733-Data-security-breach-Customer-update"
+        },
+        {
+          "name": "ABC News – incidentų apžvalga, 2027-01-01",
+          "url": "https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-wordpress-contest-gallery-cve-2026-160013",
       "published": "2027-01-02",
       "sourceDate": "2027-01-01",

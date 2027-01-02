@@ -2,6 +2,68 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-02-translatepress-cve-2026-156503-paskyru-peremimas",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis",
+      "title": "Kritinė „TranslatePress“ spraga kelia pavojų „WordPress“ administratorių paskyroms",
+      "summary": "2027 m. sausio 1 d. paviešinta CVE-2026-156503 spraga įvertinta 9,8 balo iš 10. Daugiakalbių svetainių ir „WooCommerce“ parduotuvių administratoriams rekomenduojama nedelsiant atnaujinti įskiepį.",
+      "body": [
+        "„Wordfence“ vardu paskelbtame CVE įraše nurodoma, kad „TranslatePress“ įskiepio versijos iki 3.4.3 imtinai turi kritinį jautrios informacijos atskleidimo pažeidžiamumą. Šis įskiepis naudojamas svetainių turiniui versti, įskaitant elektroninių parduotuvių puslapius. Oficialiame „WordPress“ kataloge nurodoma daugiau nei 400 tūkst. aktyvių įdiegimų, tačiau šis skaičius nerodo, kiek svetainių iš tikrųjų pažeidžiamos.",
+        "Spraga susijusi su slaptažodžio atkūrimo informacijos saugojimu vertimų duomenyse. Tam tikromis aplinkybėmis neprisijungęs asmuo galėtų pasiekti slaptažodžio atkūrimo nuorodą ir perimti naudotojo, įskaitant administratorių, paskyrą. CVE aprašyme išskiriamos svetainės, naudojančios „Apache“, įprastą „WordPress“ konfigūracijos struktūrą ir bent vieną papildomą vertimo kalbą.",
+        "Administratoriaus paskyros praradimas gali reikšti ne vien prisijungimo sutrikimą: neteisėtą svetainės turinio keitimą, prieigą prie el. parduotuvės duomenų bei papildomų kenkėjiškų komponentų įdiegimą. Tai galimos pasekmės, o ne patvirtinti šios konkrečios spragos išnaudojimo atvejai. Peržiūrėti šaltiniai tokių atakų nepatvirtina.",
+        "Pirmas žingsnis – patikrinti įdiegtą „TranslatePress“ versiją. Kūrėjo pakeitimų žurnale 3.4.4 versijoje nurodyta jautrios informacijos atskleidimo pataisa, o kataloge jau pateikiama 3.4.5 versija su papildomais saugumo taisymais. Padarykite atsarginę kopiją ir atnaujinkite į naujausią palaikomą versiją; jei to negalite atlikti, apsvarstykite laikiną įskiepio išjungimą, įvertinę svetainės veikimo pasekmes.",
+        "Po atnaujinimo patikrinkite administratorių sąrašą, neįprastus slaptažodžių atkūrimo įvykius ir prisijungimų žurnalus, taip pat įskiepių bei svetainės failų netikėtus pakeitimus. Jei randama kompromitacijos požymių, išsaugokite tyrimui reikalingus žurnalus, nutraukite nepatikimas sesijas ir saugiai pakeiskite paveiktų paskyrų prisijungimo duomenis.",
+        "BlackCore rekomenduoja įtraukti vertimo ir kitus pagalbinius įskiepius į tą pačią atnaujinimų kontrolę kaip mokėjimo modulius bei pagrindinę „WordPress“ sistemą. Įskiepio funkcija gali atrodyti nekalta, tačiau jo prieiga prie bendrų duomenų lemia realią riziką visai svetainei."
+      ],
+      "sources": [
+        {
+          "name": "OSV – CVE-2026-156503, 2027-01-01",
+          "url": "https://osv.dev/vulnerability/CVE-2026-156503"
+        },
+        {
+          "name": "WordPress.org – oficialus įskiepio katalogas ir versijų pakeitimų žurnalas",
+          "url": "https://wordpress.org/plugins/translatepress-multilingual/"
+        },
+        {
+          "name": "GitHub Advisory Database – CVE-2026-156503",
+          "url": "https://github.com/advisories/GHSA-wwf6-2456-rjmv"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-mindlistic-scc-konsultaciju-duomenu-incidentas",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "Duomenų nutekėjimai",
+      "region": "Singapūras",
+      "title": "„Mindlistic“ incidentas: nutekėjo dalies Singapūro psichologinių konsultacijų centro klientų duomenys",
+      "summary": "Singapūro konsultacijų centras patvirtino, kad iš išorinės rezervavimo platformos buvo nukopijuoti klientų duomenys, įskaitant dalį konsultacijų įrašų. Incidentas parodo, kokia svarbi jautrius duomenis tvarkančių paslaugų tiekėjų kontrolė.",
+      "body": [
+        "2027 m. sausio 1 d. Singapūro konsultacijų centras (SCC) paskelbė pranešimą apie incidentą trečiosios šalies platformoje „Mindlistic“, naudojamoje klientams registruoti ir konsultacijoms rezervuoti. Neteisėta prieiga įvyko 2026 m. gruodžio 28 d., o kitą dieną buvo aptikta ir nutraukta. Kompromituotas prieigos raktas išjungtas, platforma laikinai sustabdyta.",
+        "Pasak centro, daugumai paveiktų asmenų nutekėjo tik elektroninio pašto adresai arba informacija apie darbdavio programą, kurioje jie dalyvavo. Kitų žmonių atveju nukopijuoti papildomi profilio, vizitų ar atsiskaitymo dokumentų duomenys. Mažesnei klientų grupei incidentas palietė registracijos anketas ar konsultacijų įrašus. Centro atsakyme leidiniui „The Straits Times“ nurodyta, kad iš viso paveikta apie 8 700 klientų.",
+        "SCC teigia, kad pagrindinė organizacijos informacinė sistema nenukentėjo. Centras taip pat patvirtino gavęs 50 tūkst. JAV dolerių išpirkos reikalavimą, tačiau pinigų nesumokėjo. Apie incidentą informuota Singapūro duomenų apsaugos institucija ir policija; CNA sausio 2 d. pranešė, kad vyksta tyrimas.",
+        "Papildoma rizika kilo dėl to, kad dalies „Mindlistic“ naudotojų slaptažodžiai buvo nukopijuoti perskaitomu pavidalu. Centras nurodo juos iš naujo nustatęs ir rekomenduoja žmonėms pakeisti tuos pačius slaptažodžius kitose paslaugose, jei jie buvo pakartotinai naudojami. Nukentėję klientai informuojami individualiai.",
+        "Paveiktiems žmonėms svarbu nepasikliauti netikėtais laiškais ar skambučiais, kuriuose minimos tikros konsultacijos, registracijos detalės ar prašoma sumokėti už duomenų pašalinimą. Susisiekite su paslaugos teikėju savarankiškai surastais oficialiais kontaktais, išsaugokite galimo šantažo įrodymus ir įjunkite papildomą prisijungimo apsaugą ten, kur ji prieinama.",
+        "Lietuvos klinikoms, konsultacijų kabinetams ir kitoms mažoms įmonėms šis incidentas primena, kad rezervavimo sistema nėra vien kalendorius. Vertėtų inventorizuoti išorės tiekėjų tvarkomus duomenis, riboti jų prieigą, reikalauti saugaus slaptažodžių saugojimo, reguliariai tikrinti prieigos raktus ir iš anksto sutarti dėl operatyvaus informavimo apie incidentus."
+      ],
+      "sources": [
+        {
+          "name": "Singapore Counselling Centre – oficialus pranešimas, 2027-01-01",
+          "url": "https://scc.sg/e/statement-on-mindlistic-security-incident/"
+        },
+        {
+          "name": "CNA – incidento ir tyrimo apžvalga, atnaujinta 2027-01-02",
+          "url": "https://www.channelnewsasia.com/singapore/singapore-counselling-centre-data-breach-mindlistic-incident-ransom-6745726"
+        },
+        {
+          "name": "The Straits Times – centro pateikta informacija apie paveiktus klientus",
+          "url": "https://www.straitstimes.com/singapore/data-stolen-sold-on-dark-web-spore-counselling-centre-hit-by-cyberbreach-ransom-demand"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-dolibarr-erp-crm-cve-2026-163740",
       "published": "2027-01-02",
       "sourceDate": "2027-01-01",

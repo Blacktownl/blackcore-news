@@ -2,6 +2,68 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-02-dolibarr-erp-crm-cve-2026-163740",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis / ES",
+      "title": "Kritinė „Dolibarr ERP CRM“ spraga kelia pavojų verslo sistemoms, naudojančioms LDAP autentifikaciją",
+      "summary": "VulnCheck sausio 1 d. paskelbė apie kritinį autentifikacijos pažeidžiamumą CVE-2026-163740, įvertintą 9,3 balo iš 10 pagal CVSS 4.0. Įmonėms būtina patikrinti LDAP prisijungimų konfigūraciją ir įsidiegti patvirtintą pataisą.",
+      "body": [
+        "„Dolibarr“ yra atvirojo kodo verslo valdymo sistema, kurioje įmonės gali tvarkyti klientų informaciją, sąskaitas, užsakymus, dokumentus ir kitus veiklos duomenis. 2027 m. sausio 1 d. VulnCheck paskelbtas CVE-2026-163740 aprašymas atskleidžia kritinę autentifikacijos problemą, susijusią su išorine naudotojų katalogų paslauga LDAP.",
+        "Spraga atsiranda, kai aplikacija netinkamai interpretuoja LDAP katalogo pateiktą neautentifikuoto prisijungimo rezultatą. Tam tikrose konfigūracijose neteisėtai gauta naudotojo sesija galėtų suteikti prieigą prie informacijos bei veiksmų, kuriuos leidžia to naudotojo teisės. Ypač didelis pavojus kyla privilegijuotoms paskyroms.",
+        "VulnCheck nurodo paveiktas 8.0.0–24.0.4 versijas. Tačiau pats „Dolibarr“ kūrėjų pataisos aprašymas įspėja ir apie 24.0.5 bei kuriamą šaką iki pataisymo. Pataisa į 24.0 šaką įtraukta 2026 m. gruodžio 29 d. Dėl šio versijų neatitikimo negalima laikyti 24.0.5 automatiškai saugia: reikia patikrinti konkretaus įdiegto leidimo pataisų sudėtį.",
+        "Administratoriams rekomenduojama nedelsiant inventorizuoti „Dolibarr“ diegimus, nustatyti, ar naudojamas LDAP arba „Active Directory“, ir laikinai riboti prieigą prie potencialiai pažeidžiamos sistemos iki patikimo atnaujinimo. Kreipkitės į sistemos tiekėją arba diegėją, kad būtų įdiegta oficiali versija, kurioje įtraukta pataisa. Prieš atnaujinant pasirūpinkite atkuriama atsargine kopija.",
+        "Peržiūrėkite prisijungimų ir administracinių veiksmų žurnalus, ypač neįprastų privilegijuotų sesijų, klientų duomenų eksportų ar konfigūracijos pakeitimų įrašus. Radę įtartiną veiklą, išsaugokite įrodymus, atšaukite įtartinas sesijas ir pradėkite incidento tyrimą. Patikrintuose šaltiniuose nėra patvirtinimo, kad ši spraga jau naudojama realiose atakose.",
+        "BlackCore išvada: jei verslo valdymo sistema integruota su bendru įmonės naudotojų katalogu, slaptažodžių politika viena pati neapsaugo nuo pačios autentifikacijos programinės klaidos. Svarbu tikrinti ir integracijų saugumo būklę."
+      ],
+      "sources": [
+        {
+          "name": "VulnCheck – oficialus CVE-2026-163740 biuletenis, 2027-01-01",
+          "url": "https://www.vulncheck.com/advisories/CVE-2026-163740"
+        },
+        {
+          "name": "Dolibarr – oficialus pataisos aprašymas, 2026-12-29",
+          "url": "https://github.com/Dolibarr/dolibarr/pull/44939"
+        },
+        {
+          "name": "NIST NVD – CVE-2026-163740",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-163740"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-hijackloader-snappyclient-netikru-programu-atakos-anatomija",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "BlackCore analizė",
+      "region": "Pasaulis",
+      "title": "Atakos anatomija: netikra „NVIDIA Broadcast“ atsisiuntimo svetainė ir pasirašyto diegiklio pavojus",
+      "summary": "SANS ISC sausio 1 d. paskelbė tyrimą apie netikras programų atsisiuntimo svetaines, platinančias „Windows“ kenkėjiškus diegiklius. „Unit 42“ tyrimas padeda suprasti, kodėl skaitmeninis parašas ir įprastai atrodantis diegimo vedlys negarantuoja saugumo.",
+      "body": [
+        "2026 m. gruodžio 31 d. „Palo Alto Networks Unit 42“ aprašė kampaniją, kurioje netikri atsisiuntimų portalai imitavo garso, vaizdo kodekų ir transliavimo programas. Kitą dieną SANS Internet Storm Center tyrėjas Brad Duncan paskelbė papildomą laboratorinį tyrimą apie svetainę, apsimetusią „NVIDIA Broadcast“ platintoja. Tyrėjas nustatė tą patį kenkėjišką diegimo paketą, kuris siejamas su ankstesne kampanija. Tai nėra patvirtintas įsilaužimas į pačios NVIDIA sistemas, o jos produkto vardo panaudojimas apgaulei.",
+        "Pirminė prieiga šiuo atveju priklauso nuo žmogaus sprendimo. Užuot tiesiogiai puolę kompiuterį, nusikaltėliai privilioja naudotoją į svetainę, kurioje šis tikisi rasti visiškai teisėtą programą. Tikroviškai atrodantis puslapis ir pažįstamas produkto pavadinimas sumažina įtarumą. Ypač pažeidžiami žmonės, kurie skuba įdiegti draiverį, garso įrankį ar vaizdo transliavimo programą ir nepatikrina, kas iš tiesų platina pasirinktą failą.",
+        "„Unit 42“ aprašytoje kampanijoje atsisiunčiamuose ZIP archyvuose buvo skaitmeniniu parašu pasirašytas diegiklis, kuris įdiegdavo kenkėjiškai modifikuotą „Electron“ technologijos aplikaciją. „Electron“ yra teisėta ir plačiai naudojama programų kūrimo technologija; problema atsiranda ne dėl jos pavadinimo, o dėl konkrečios aplikacijos elgesio ir kilmės. Skaitmeninis parašas padeda patikrinti failo vientisumą bei pasirašiusį subjektą, tačiau savaime neįrodo, kad programa yra saugi.",
+        "Toliau tyrėjai stebėjo programos gebėjimą išlikti sistemoje ir susisiekti su išoriniais serveriais. „Unit 42“ išskyrė dvi kenkėjiškos veiklos kryptis: viena susijusi su „HijackLoader“ ir infrastruktūra, anksčiau sieta su „SnappyClient“, kita – su atskira „WebView2“ pagrindu veikiančia programa. Dėl šių papildomų komponentų rizika neapsiriboja pradiniu atsisiuntimu. SANS laboratorijoje taip pat stebėtas programų išlikimas ir ryšiai su išorine infrastruktūra. Tai techniniai kompromitavimo požymiai, tačiau viešuose tyrimuose nepateiktas patvirtintas visų nukentėjusių žmonių skaičius ar konkrečių pavogtų duomenų sąrašas.",
+        "Konceptuali atakos schema: netikras programos puslapis → naudotojo atsisiųstas diegiklis → nepageidaujama aplikacija → ilgalaikis išlikimas kompiuteryje ir ryšys su išorine infrastruktūra. Gynybos galimybės egzistuoja kiekviename etape: svetainės kilmės tikrinimas, patvirtintų programų diegimo kontrolė, galinių įrenginių stebėsena ir įtartinų tinklo ryšių aptikimas. Vien antivirusinės programos patikros prieš diegiant nepakanka, nes žalingas elgesys gali atsirasti ir vėliau.",
+        "Lietuvos smulkiosioms įmonėms tai aktualu, nes darbuotojai dažnai patys įsidiegia dokumentų, vaizdo, garso ar nuotolinio darbo programas. Įmonėje verta turėti trumpą patvirtintų programų sąrašą ir patikimą atsisiuntimo vietų katalogą. Kasdieniam darbui naudokite standartines, ne administratoriaus teises turinčias paskyras. Svarbiuose įrenginiuose įdiekite programų vykdymo kontrolę, jei ją leidžia jūsų operacinė sistema ir licencija, bei centralizuotai stebėkite apsaugos perspėjimus.",
+        "Jeigu programa jau buvo įdiegta iš įtartinos svetainės, nebandykite jos pakartotinai paleisti ar savarankiškai analizuoti darbo kompiuteryje. Esant aktyvios infekcijos požymiams, izoliuokite įrenginį nuo tinklo ir išsaugokite atsisiuntimo informaciją, saugumo pranešimus bei žurnalus. Kreipkitės į specialistą dėl aplinkos patikros ir saugaus atkūrimo. Jei yra pagrįstas paskyrų kompromitavimo įtarimas, iš patikimo įrenginio atšaukite aktyvias sesijas ir pakeiskite svarbius prisijungimo duomenis.",
+        "Hipotetinis pavyzdys: nedidelės įmonės darbuotojas prieš vaizdo konferenciją ieško garso gerinimo programos ir įdiegia pirmą rastą paketą. Diegimas atrodo sėkmingas, tačiau vėliau apsaugos sistema užfiksuoja neįprastą naujos programos veiklą. Įmonė, turinti centralizuotą stebėseną ir aiškią reagavimo tvarką, gali greitai izoliuoti vieną kompiuterį nepalikdama darbuotojų spręsti incidento savarankiškai. Šis scenarijus yra iliustracija, o ne tyrėjų patvirtintas konkrečios įmonės incidentas.",
+        "Kontrolinis sąrašas: patikrinkite, ar darbuotojai žino oficialius programų atsisiuntimo šaltinius; ar naršyklėje atidžiai vertinami nepažįstami domenai; ar programų diegimas kontroliuojamas; ar veikia galinių įrenginių apsauga; ar peržiūrimi netikėti programų automatinio paleidimo įrašai ir tinklo perspėjimai; ar nustatyta atsakingo asmens informavimo ir įrenginio izoliavimo tvarka. Jei trūksta galimybių savarankiškai įvertinti galimą infekciją, naudokite BlackCore pagalbos formą.",
+        "BlackCore išvada: sukčiavimo puslapis pasinaudoja programos reputacija, o kenkėjiškas diegiklis – naudotojo pasitikėjimu. Saugus diegimas prasideda ne paspaudus mygtuką apsaugos programoje, bet dar renkantis atsisiuntimo šaltinį. Patikima kilmė, ribotos teisės ir elgesio stebėsena kartu sudaro gerokai tvirtesnę apsaugą nei pasitikėjimas vien pažįstamu logotipu ar skaitmeniniu parašu."
+      ],
+      "sources": [
+        {
+          "name": "SANS Internet Storm Center – Brad Duncan tyrimas, 2027-01-01",
+          "url": "https://isc.sans.edu/diary/Another%2Bsite%2Bimpersonating%2Ba%2Blegitimate%2Bsoftware%2Bcompany%2Bto%2Bdistribute%2Bmalware/33666"
+        },
+        {
+          "name": "Palo Alto Networks Unit 42 – pirminis kampanijos tyrimas, 2026-12-31",
+          "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-31-HijackLoader-SnappyClient-activity.txt"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-seulo-universiteto-pasto-tiekejo-incidentas",
       "published": "2027-01-02",
       "sourceDate": "2027-01-01",

@@ -2,6 +2,68 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-02-trendnet-tew-752dru-cve-2026-163814",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-02",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis",
+      "title": "Nauja „TRENDnet“ maršrutizatoriaus spraga: seną TEW-752DRU įrangą rekomenduojama pakeisti",
+      "summary": "2027 m. sausio 2 d. paskelbta apie nuotoliniu būdu išnaudojamą senojo „TRENDnet TEW-752DRU“ maršrutizatoriaus spragą CVE-2026-163814. Gamintojas šio modelio nebegamina, o naujos saugumo pataisos patvirtinti nepavyko.",
+      "body": [
+        "CVE-2026-163814 įraše nurodoma, kad pažeidžiama „TRENDnet TEW-752DRU“ programinės įrangos versija 1.03B01. Trūkumas susijęs su programinės įrangos įkėlimo funkcija ir netinkama failų įtraukimo kontrole. Dėl to gali nukentėti įrenginio duomenų konfidencialumas ir vientisumas bei jo veikimo patikimumas.",
+        "Spraga gali būti išnaudojama per tinklą. Viešai paskelbta informacija apie išnaudojimo galimybę, tačiau tai savaime neįrodo, kad jau vyksta realios atakos. Patvirtintų incidentų mastas šiuo metu nežinomas.",
+        "Oficialiame „TRENDnet“ palaikymo puslapyje TEW-752DRU v1.0R pažymėtas kaip nebegaminamas produktas. Ten tebėra siūloma 1.03B01 versija, kurios išleidimo data nurodyta 2015 m. balandį. Todėl vien patikrinimo, ar įdiegta naujausia gamintojo puslapyje esanti versija, šiuo atveju neužtenka.",
+        "Namų vartotojams ir mažoms įmonėms verta patikrinti ant savo maršrutizatoriaus esančią modelio etiketę bei įdiegtą programinės įrangos versiją. Jei naudojamas paveiktas modelis, planuokite jo pakeitimą aktyviai palaikomu įrenginiu. Iki pakeitimo išjunkite administravimo prieigą iš interneto, ribokite valdymo sąsajos pasiekiamumą ir neleiskite nepatikimiems įrenginiams jungtis į administravimo tinklą.",
+        "Jei įtariate, kad maršrutizatoriaus nustatymai buvo pakeisti be leidimo, pirmiausia atjunkite įrenginį nuo interneto ir išsaugokite turimus žurnalus bei konfigūracijos informaciją. Patikrinkite DNS nustatymus, netikėtas administratoriaus paskyras ir persiuntimo taisykles. Naują įrenginį konfigūruokite iš patikimos aplinkos ir pakeiskite galimai atskleistus slaptažodžius.",
+        "BlackCore rekomendacija: įrangos eksploatavimo pabaigą vertinkite kaip saugumo riziką net ir tada, kai ji techniškai vis dar veikia. Maršrutizatorius yra tinklo apsaugos dalis, todėl palaikomas modelis ir reguliarios pataisos yra svarbesni už senos įrangos naudojimo pratęsimą."
+      ],
+      "sources": [
+        {
+          "name": "CVE Program – CVE-2026-163814",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163814"
+        },
+        {
+          "name": "TRENDnet – TEW-752DRU palaikymas",
+          "url": "https://www.trendnet.com/support/support-detail.asp?prod=170_TEW-752DRU"
+        },
+        {
+          "name": "Vulnerability-Lookup – CVE-2026-163814",
+          "url": "https://cve.circl.lu/vuln/cve-2026-163814"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-strapi5-pletinio-cve-2027-26760-26761",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis",
+      "title": "Kritinės „Strapi 5“ plėtinio spragos: būtina atnaujinti iki 1.1.2 versijos",
+      "summary": "„Strapi 5“ turinio rikiavimo plėtinio kūrėjas patvirtino dvi prieigos kontrolės spragas, galinčias atskleisti arba pakeisti saugomus duomenis. Paveiktų svetainių administratoriams rekomenduojama įdiegti 1.1.2 ar vėlesnę versiją.",
+      "body": [
+        "2027 m. sausio 1 d. plėtinio @yunusemrejs/drag-drop-content-types-strapi5 kūrėjas paskelbė saugumo pranešimą GHSA-469j-2wcw-wrpc. Jame aptariamos dvi prieigos kontrolės problemos, registruotos kaip CVE-2027-26760 ir CVE-2027-26761. Pranešimo bendras kritiškumo įvertis pagal CVSS 3.1 yra 9,1 iš 10.",
+        "Pirmoji spraga paveikia 1.1.0 ir ankstesnes plėtinio versijas. Dėl neužtikrintos autentifikacijos asmuo be administratoriaus paskyros galėjo pasiekti tam tikras turinio valdymo funkcijas ir, priklausomai nuo duomenų tipo, skaityti jautrią informaciją ar keisti įrašus. CVE apraše nurodoma ir administratoriaus paskyros perėmimo rizika.",
+        "1.1.1 versijoje autentifikacijos problema ištaisyta, tačiau liko kita spraga: prisijungęs administravimo aplinkos naudotojas, turintis ribotas skaitymo teises, galėjo gauti privačią informaciją, kurios pagal savo vaidmenį neturėtų matyti. Kūrėjo teigimu, abi problemos išspręstos 1.1.2 versijoje.",
+        "Tai konkretaus trečiosios šalies plėtinio, o ne visos „Strapi 5“ platformos saugumo pranešimas. Viešai paskelbtuose šaltiniuose nėra patvirtinimo, kad jau įvyko sėkmingos realios atakos, todėl spragų negalima tapatinti su patvirtintu klientų duomenų nutekėjimu.",
+        "Administratoriai turėtų patikrinti projekto priklausomybių sąrašą ir įdiegtą plėtinio versiją. Atnaujinus iki 1.1.2 ar naujesnės versijos, būtina perkompiliuoti ir iš naujo paleisti „Strapi“ aplikaciją, patikrinti įprastą turinio administravimo veikimą bei naudotojų teises. Jeigu atnaujinti iš karto neįmanoma, kūrėjas rekomenduoja laikinai išjungti plėtinį ir apriboti administravimo serverio prieinamumą.",
+        "Jeigu anksčiau pažeidžiama versija buvo pasiekiama nepatikimiems naudotojams, peržiūrėkite serverio prieigos žurnalus, administratorių paskyrų pakeitimus ir netikėtus turinio pokyčius. Nustačius įtartiną veiklą, išsaugokite įrodymus, atšaukite paveiktų paskyrų sesijas bei nebegaliojančiais paverskite galimai atskleistus atkūrimo žetonus. Vien versijos pakeitimas neišsprendžia galimo ankstesnio įsilaužimo pasekmių."
+      ],
+      "sources": [
+        {
+          "name": "Plėtinio kūrėjo oficialus saugumo pranešimas",
+          "url": "https://github.com/yunusemrejs/drag-drop-content-types-strapi5/security/advisories/GHSA-469j-2wcw-wrpc"
+        },
+        {
+          "name": "NVD – CVE-2027-26760",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2027-26760"
+        },
+        {
+          "name": "Tenable – CVE-2027-26761",
+          "url": "https://www.tenable.com/cve/CVE-2027-26761"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-nocobase-cve-2026-163905",
       "published": "2027-01-02",
       "sourceDate": "2027-01-01",

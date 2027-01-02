@@ -2,6 +2,62 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-02-kuehne-nagel-logistikos-duomenu-incidentas",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "Įsilaužimai",
+      "region": "Šveicarija / tarptautinė logistika",
+      "title": "„Kuehne+Nagel“ patvirtino neteisėtą prieigą prie duomenų: logistikos paslaugos tęsiamos",
+      "summary": "Tarptautinė logistikos grupė sausio 1 d. patvirtino saugumo incidentą, kurio mastas dar tiriamas. Įmonė teigia incidentą suvaldžiusi ir paslaugas teikianti įprastai.",
+      "body": [
+        "2027 m. sausio 1 d. Šveicarijoje įsikūrusi logistikos grupė „Kuehne+Nagel“ paskelbė oficialų pranešimą apie neteisėtą trečiosios šalies prieigą prie duomenų. Apie incidentą informuotos atsakingos duomenų apsaugos ir teisėsaugos institucijos.",
+        "Kol kas neskelbiama, kokios informacinės sistemos buvo paveiktos, kokius duomenis pašaliniai asmenys galėjo pasiekti ir ar jie buvo nukopijuoti. Nukentėjusių klientų skaičius taip pat nežinomas. Todėl incidento negalima automatiškai prilyginti patvirtintai masinei duomenų vagystei.",
+        "Bendrovės teigimu, incidentas suvaldytas, o įprasta veikla ir paslaugos nesutriko. Tai svarbu įmonėms, priklausančioms nuo logistikos partnerio, tačiau veiklos tęstinumas nėra įrodymas, kad konfidencialiems duomenims nekilo pavojus.",
+        "Lietuvos eksportuotojams, importuotojams ir elektroninės prekybos įmonėms verta stebėti oficialius tiekėjo pranešimus. Netikėtas prašymas pakeisti pristatymo adresą, apmokėti papildomą mokestį ar patvirtinti naujus banko rekvizitus turėtų būti tikrinamas per anksčiau žinomą ryšio kanalą, o ne atsakant į gautą laišką.",
+        "BlackCore rekomenduoja įmonėms peržiūrėti logistikos portalų naudotojų teises, įjungti kelių veiksnių autentifikavimą, jei jis prieinamas, ir nustatyti, kas atsakingas už tiekėjo saugumo pranešimų vertinimą. Slaptažodžius ar integracijų raktus keisti pagal pagrįstą rizikos vertinimą ir oficialias incidento rekomendacijas."
+      ],
+      "sources": [
+        {
+          "name": "Kuehne+Nagel – oficialus 2027-01-01 pranešimas",
+          "url": "https://newsroom.kuehne-nagel.com/statement-on-contained-unauthorised-third-party-data-access/"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-blackboard-lms-sso-atakos-anatomija",
+      "published": "2027-01-02",
+      "sourceDate": "2026-12-29",
+      "category": "BlackCore analizė",
+      "region": "Europa / tarptautinė",
+      "title": "Atakos anatomija: „Blackboard LMS“ incidentas ir pasitikėjimo vieningu prisijungimu rizika",
+      "summary": "Gruodžio 26 d. „Blackboard“ laikinai išjungė mokymosi platformą visiems klientams po neteisėtos prieigos prie dalies jų aplinkų. Incidentas parodo, kodėl autentifikavimo patikimumas priklauso ne vien nuo slaptažodžių ar MFA, bet ir nuo to, kaip programos patikrina tapatybės įrodymus.",
+      "body": [
+        "2026 m. gruodžio 26 d. mokymosi valdymo platformos „Blackboard LMS“ klientai įvairiose pasaulio šalyse neteko prieigos prie mokymo aplinkų. Tai buvo sąmoningas paslaugos teikėjo sprendimas, priimtas reaguojant į aptiktą neteisėtą prieigą. Gruodžio 29 d. paskelbtais tyrimo duomenimis, pašalinė šalis pasiekė septynių klientų aplinkas: dvi Ispanijoje ir po vieną Bahreine, Prancūzijoje, Nyderlanduose, Jungtinėje Karalystėje bei Airijoje. Įmonė tiesiogiai susisiekė su paveiktais klientais. Nėra pagrindo teigti, kad incidentas apėmė visų vartotojų duomenis.",
+        "Kas žinoma apie atakos principą? Bendrovė nustatė vieningo prisijungimo (SSO) konfigūracijos problemą ir tarp nustatytų veiksmų įvardijo SSO tapatybės įrodymų klastojimą. Vis dėlto galutinė išsami pagrindinės priežasties ataskaita dar nebuvo paskelbta. Turima informacija neleidžia nustatyti tikslaus pradinės prieigos būdo, įvardyti konkrečios CVE spragos ar patikimai atkurti visų atakos etapų. Bendrovė taip pat nenurodė požymių, kad tai būtų išpirkos reikalaujančios programos incidentas.",
+        "SSO leidžia darbuotojui arba studentui pasinaudoti organizacijos tapatybės sistema ir atskirai nesiregistruoti kiekvienoje programoje. SAML yra vienas tokį pasitikėjimą įgyvendinančių standartų. Tapatybės teikėjas (IdP) patvirtina naudotoją, o paslaugos teikėjas remiasi gautu tapatybės įrodymu. Skaitmeniniai parašai leidžia patikrinti jo autentiškumą bei vientisumą. Jeigu pasitikėjimo grandinė įgyvendinta netinkamai, vien tai, kad naudotojo paskyroje įjungtas MFA, dar negarantuoja, jog kita sistema priims tik teisėtą autentifikavimo rezultatą.",
+        "Konceptuali gynybos schema: naudotojas → tapatybės teikėjas (prisijungimas ir MFA) → pasirašytas tapatybės patvirtinimas → programos atliekama patikra → prieiga pagal konkretaus naudotojo teises. Kiekviena rodyklė reiškia pasitikėjimo ribą. Šios schemos tikslas yra parodyti, kur turi veikti kontrolės priemonės, o ne atkurti konkretų nusikaltėlių veikimo metodą. Administratoriai turi įsitikinti, kad tiek tapatybės sistema, tiek priimanti programa laikosi suderintų saugumo reikalavimų.",
+        "Incidento suvaldymas taip pat atskleidžia svarbų veiklos tęstinumo klausimą. „Blackboard“ užblokavo neteisėtą prieigą, pakeitė paveiktus autentifikavimo duomenis, sustiprino prisijungimo bei prieigos kontrolę, stebėseną ir programos apsaugą. Gruodžio 28 d. daugumos klientų sistemos jau buvo atkurtos, tačiau daliai organizacijų reikėjo papildomų konfigūracijos pakeitimų. Pasak bendrovės, prevencinis išjungimas pats savaime nepakeitė ir neištrynė kursų turinio, pažymių, užduočių ar atsarginių kopijų. Išorės specialistų tyrimas tęsėsi.",
+        "Kam tai aktualu Lietuvoje? Ne tik mokykloms ir universitetams. Daugybė įmonių bendrą tapatybės sistemą naudoja el. paštui, klientų aptarnavimo programoms, personalo valdymui ar dokumentų saugykloms. Atsakomybė už saugumą pasidalija tarp organizacijos ir programų tiekėjų. Organizacija turėtų žinoti, kas kontroliuoja tapatybės integracijas, kas gali keisti jų parametrus ir per kiek laiko būtų galima apriboti prieigą, jei išorinis tiekėjas praneštų apie incidentą.",
+        "Hipotetinis pavyzdys: nedidelė Lietuvos mokymų įmonė naudoja centralizuotą darbuotojų prisijungimą keliose debesijos paslaugose. Vienai jų pranešus apie autentifikavimo incidentą, administratorius palygina tiekėjo aktualias saugumo rekomendacijas su esama konfigūracija, patikrina privilegijuotų paskyrų veiklos istoriją ir laikinai apriboja įtartinas sesijas. Klientų aptarnavimo darbuotojai tuo metu gauna patvirtintą alternatyvų ryšio kanalą. Toks planas mažina riziką skubant priimti klaidingus saugumo sprendimus ir leidžia dokumentuoti, kas buvo atlikta.",
+        "Praktinis kontrolinis sąrašas: 1) sudarykite visų SSO integracijų sąrašą ir paskirkite jų savininkus; 2) patikrinkite, ar SAML naudojančiose sistemose įjungta tiekėjo reikalaujama atsakymo ir tapatybės patvirtinimo parašų patikra; 3) įjunkite MFA, ypač administratorių paskyroms; 4) atnaujinkite tapatybės sistemą ir jos papildinius; 5) peržiūrėkite paskyrų, teisių, prisijungimų bei konfigūracijos pakeitimų žurnalus; 6) išbandykite saugų paskyrų ir sesijų atšaukimą bei paslaugų atkūrimo procedūrą; 7) sugedus prisijungimui neatlaisvinkite saugumo nustatymų vien tam, kad sistema vėl veiktų.",
+        "BlackCore išvada: patikimas prisijungimas yra ne viena funkcija, o nenutrūkstama pasitikėjimo grandinė. Organizacija turi gebėti ne tik identifikuoti savo vartotojus, bet ir patikrinti, kad visos prijungtos programos tinkamai įvertina jų tapatybės įrodymus. Jei nežinote, kokių SSO nustatymų reikalauja jūsų sprendimas, pirmiausia kreipkitės į oficialų jo tiekėją arba naudokite BlackCore pagalbos formą. Saugus autentifikavimas ir pasirengimas veiklos sutrikimams turi būti planuojami kartu."
+      ],
+      "sources": [
+        {
+          "name": "Blackboard – oficialus incidento paaiškinimas, atnaujintas 2026-12-29",
+          "url": "https://www.blackboard.com/outage-updates"
+        },
+        {
+          "name": "Blackboard – oficiali incidento būklė",
+          "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+        },
+        {
+          "name": "ForeThreat – dokumentuota incidento apžvalga, 2026-12-30",
+          "url": "https://forethreat.com/news/blackboard-lms-security-incident-offline-dec-2026/"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-metricool-klientu-mokejimu-duomenu-incidentas",
       "published": "2027-01-02",
       "sourceDate": "2027-01-01",

@@ -2,6 +2,63 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-02-sellsy-fakturavimo-platformos-duomenu-incidentas",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "Duomenų nutekėjimai",
+      "region": "Prancūzija / ES",
+      "title": "„Sellsy“ faktūrų valdymo platformos incidentas: neteisėtai pasiekti komerciniai ir banko duomenys",
+      "summary": "Prancūzijos verslo programinės įrangos tiekėjas „Sellsy“ informavo klientus apie gruodžio 30 d. aptiktą įsilaužimą. Platformos veiklą planuojama atnaujinti sausio 4 d., jei bus baigtos saugumo patikros.",
+      "body": [
+        "2027 m. sausio 1 d. specializuota Prancūzijos žiniasklaida „Cyberattaque.org“ paskelbė informaciją iš „Sellsy“ klientams išsiųsto pranešimo. Bendrovės programinė įranga naudojama sąskaitoms faktūroms išrašyti, pardavimams, klientų santykiams ir finansams valdyti.",
+        "Pranešime teigiama, kad gruodžio 30 d. tiekėjas nustatė neteisėtą prieigą prie testavimo aplinkos ir tą pačią dieną ją nutraukė. Pasinaudojus ten gautais saugumo raktais, anksčiau buvo pasiekta dalis platformos ataskaitoms naudojamų duomenų. Pradinės prieigos aplinkybės ir tikslus nukopijuotų duomenų mastas kol kas nėra aiškūs.",
+        "Paveikti duomenys apima naudotojų vardus, elektroninio pašto adresus, komercinius įrašus, mokėjimų sumas ir pačių „Sellsy“ klientų bankų rekvizitus bei informaciją apie SEPA tiesioginį debetą. Preliminariu įmonės vertinimu, slaptažodžiai ir mokėjimo kortelių duomenys nebuvo paveikti. Ar prieiga apėmė viešosiomis nuorodomis bendrintus dokumentus, dar tiriama.",
+        "Tiekėjas pranešė pakeitęs saugumo raktus, sustabdęs ataskaitų funkciją ir išjungęs viešąsias bendrinimo nuorodas. Numatytas platformos veiklos atnaujinimas sausio 4 d. priklauso nuo saugumo patikrų rezultatų. Paveiktų klientų skaičius viešai nepaskelbtas.",
+        "BlackCore rekomenduoja paveiktoms įmonėms peržiūrėti banko operacijas ir įspėti už mokėjimus atsakingus darbuotojus. Jei laišku prašoma pakeisti tiekėjo rekvizitus ar skubiai sumokėti sąskaitą, patvirtinkite prašymą skambindami anksčiau žinomu numeriu. Patikrinkite pranešimus tiesiogiai oficialiame tiekėjo kanale.",
+        "Incidentas taip pat primena programinės įrangos kūrėjams, kad testavimo ir gamybinės aplinkos turi turėti atskirus prieigos raktus bei minimalias teises. Verslui, kuris priklauso nuo debesijos apskaitos paslaugų, verta iš anksto numatyti saugų dokumentų eksportą ir veiksmų planą, jeigu paslauga laikinai neveiktų."
+      ],
+      "sources": [
+        {
+          "name": "Cyberattaque.org – klientams siųsto pranešimo apžvalga, 2027-01-01",
+          "url": "https://www.cyberattaque.org/sellsy-confirme-une-cyberattaque-et-suspend-sa-plateforme-pendant-quatre-jours/"
+        },
+        {
+          "name": "FrenchBreaches – incidento apžvalga, 2027-01-01",
+          "url": "https://frenchbreaches.com/alertes/sellsy-cyberattaque-fuite-donnees-bancaires-facturation-clients-mydgq8prn9n7dauk2k8"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-praktinis-mokymas-microsoft-365-administratoriu-avarine-prieiga",
+      "published": "2027-01-02",
+      "sourceDate": "2026-06-05",
+      "category": "BlackCore analizė",
+      "region": "Lietuva / Pasaulis",
+      "title": "Praktinis mokymas: kaip apsaugoti „Microsoft 365“ administratorių paskyras ir neprarasti prieigos prie įmonės",
+      "summary": "Viena pernelyg galinga paskyra gali tapti visos įmonės skaitmeninės infrastruktūros silpnąja vieta. Šiame mokyme aptariame administravimo teisių auditą, avarinės prieigos planą ir saugų jo išbandymą.",
+      "body": [
+        "Mažoje įmonėje „Microsoft 365“ dažnai yra ne tik elektroninis paštas. Jame laikomi dokumentai, darbuotojų kontaktai, prieigos prie bendrinamų failų ir kitos darbo priemonės. Todėl administratoriaus paskyros praradimas gali reikšti ne vien nepatogumą, bet ir sunkumus valdant visų darbuotojų paskyras. Yra dvi skirtingos rizikos: paskyrą perima pašalinis asmuo arba teisėtas administratorius pats nebegali prisijungti. Saugumo planas turi spręsti abi problemas. Šis mokymas skirtas atsakingiems įmonės vadovams ir jų įgaliotiems IT administratoriams.",
+        "Pirmas žingsnis – inventorizuoti administravimo teises. Savo organizacijos „Microsoft Entra“ administravimo centre peržiūrėkite vaidmenis ir jų priskyrimus. Atskirame dokumente užfiksuokite paskyros savininką, vaidmenį, jo verslo paskirtį ir paskutinės peržiūros datą. Pradėkite nuo visuotinių administratorių, paskui patikrinkite vaidmenis, leidžiančius administruoti paštą, dokumentų saugyklas ir kitų paskyrų teises. Patikrinkite, ar tarp jų neliko buvusių darbuotojų bei nebereikalingų išorės paslaugų teikėjų paskyrų. Nieko nešalinkite vien todėl, kad pavadinimas nepažįstamas: iš pradžių išsiaiškinkite paskirtį ir priklausomybes.",
+        "Atskirkite kasdienį darbą nuo administravimo. Vadovui, kuris skaito laiškus, atsisiunčia priedus ir bendrauja su klientais, nebūtina nuolat turėti aukščiausias sistemos teises. Jeigu tas pats žmogus atsakingas už administravimą, jam pravartu turėti atskirą tam skirtą paskyrą ir ją naudoti tik konkretiems valdymo veiksmams. Darbuotojui, kuriam reikia atlikti vieną siaurą funkciją, skirkite atitinkamą vaidmenį, užuot suteikę bendrą sistemos kontrolę. Prieš mažindami teises įsitikinkite, kad išlieka kitas autorizuotas ir veikiantis administravimo kelias.",
+        "Įvertinkite autentifikavimą. Įprastoms privilegijuotoms paskyroms taikykite daugiafaktorį autentifikavimą, pirmenybę skirdami sukčiavimui atspariems metodams, pavyzdžiui, FIDO2. Administravimo veiksmams naudokite patikimą, atnaujintą darbo įrenginį. Jeigu pakeisite autentifikavimo taisykles neturėdami atsarginio prisijungimo kelio, galite netyčia užblokuoti prieigą prie savo organizacijos. Pakeitimus planuokite etapais, o sudėtingesnių politikų prieinamumą pasitikrinkite pagal turimą licenciją.",
+        "Avarinė prieiga nėra antra kasdienio administratoriaus paskyra. „Microsoft“ rekomenduoja bent dvi tik debesijoje veikiančias avarinės prieigos paskyras, kurios nėra priklausomos nuo vietinės tapatybės infrastruktūros. Joms reikia apsaugos nuo duomenų vagystės, saugiai laikomų autentifikavimo priemonių ir aiškaus naudojimo protokolo. Specialios avarinės paskyros turi išlikti pasiekiamos, kai įprastos prieigos taisyklės sutrinka, tačiau jų nereikėtų kurti paviršutiniškai ar be stebėsenos. Vadovaukitės oficialia gamintojo instrukcija, o konfigūraciją patikėkite kompetentingam įgaliotam administratoriui.",
+        "Hipotetinis pavyzdys: penkių darbuotojų įmonę prižiūri vienas administratorius, kurio telefonas sugenda kelionėje. Darbuotojui tuo metu reikia apriboti įtartiną paskyrą. Jei nėra patikrinto alternatyvaus valdymo kelio, sprendimas gali užtrukti. Jeigu avarinės prieigos priemonės saugomos nepriklausomai, atsakingi asmenys žino procedūrą, o prisijungimas neseniai patikrintas, įmonė turi galimybę reaguoti. Tai iliustracinė situacija, o ne pranešimas apie realų incidentą.",
+        "Stebėsena turi padėti atskirti tikėtiną darbą nuo anomalijos. Nusistatykite, kas peržiūri administratorių prisijungimų bei audito įrašus ir kam siunčiamas perspėjimas, kai naudojama avarinė paskyra. Susitarkite, kaip fiksuojami vaidmenų pakeitimai ir kas juos tvirtina. Jei pastebite nepaaiškinamą naują administratorių, neįprastą prisijungimą ar neplanuotą apsaugos politikos pakeitimą, inicijuokite incidento tyrimą, užfiksuokite įrodymus ir įvertinkite, ar reikia atšaukti aktyvias sesijas bei pakeisti paveiktas autentifikavimo priemones.",
+        "Kontrolinis sąrašas: patvirtinti visų privilegijuotų paskyrų savininkai; įprastas darbas atskirtas nuo administravimo; nustatytas MFA metodas; patikrintos nereikalingos teisės; saugiai parengta nepriklausoma avarinė prieiga; nustatyti perspėjimai apie jos naudojimą; suplanuotas dokumentuotas bandymas ne rečiau kaip kas 90 dienų. Bandymo metu įgaliotas žmogus turi patikrinti ne tik prisijungimą, bet ir galimybę atlikti reikalingus administravimo veiksmus. Jei vienas punktas neįgyvendintas, priskirkite atsakingą asmenį ir terminą.",
+        "BlackCore išvada: mažiau kasdienių privilegijų sumažina žalos galimybes, o kontroliuojama avarinė prieiga mažina veiklos sustojimo riziką. Svarbu įdiegti abu sprendimus kartu. Jeigu įmonė neturi kompetencijos patikrinti prieigos politikų ir saugiai išbandyti atkūrimo procedūros, verta kreiptis į BlackCore pagalbos centrą prieš keičiant veikiančios sistemos konfigūraciją."
+      ],
+      "sources": [
+        {
+          "name": "Microsoft Learn – avarinės prieigos paskyrų valdymas, atnaujinta 2026-06-05",
+          "url": "https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access"
+        },
+        {
+          "name": "Microsoft Learn – privilegijuotos prieigos planavimas, atnaujinta 2024-11-21",
+          "url": "https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-planning"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-argen-co-nariu-dokumentu-prieigos-incidentas",
       "published": "2027-01-02",
       "sourceDate": "2026-12-31",

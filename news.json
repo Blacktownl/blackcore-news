@@ -2,6 +2,71 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-02-wordpress-contest-gallery-cve-2026-160013",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis / Lietuva",
+      "title": "Kritinė „WordPress Contest Gallery“ spraga įvertinta 9,9 balo: būtina atnaujinti įskiepį",
+      "summary": "Sausio 1 d. CVE kataloge paskelbta informacija apie kritinę „Contest Gallery“ įskiepio spragą, galinčią sudaryti sąlygas nuotoliniu būdu vykdyti kodą. Svetainių administratoriams rekomenduojama nedelsiant įdiegti 35.0.3 arba naujesnę versiją.",
+      "body": [
+        "2027 m. sausio 1 d. „Patchstack“ priskirtas pažeidžiamumas CVE-2026-160013 įregistruotas viešajame CVE kataloge. Saugumo problema aktuali „WordPress“ svetainėms, kuriose įdiegtas „Contest Gallery“ įskiepis, skirtas nuotraukų galerijoms, konkursams, balsavimui ir prekybos funkcijoms.",
+        "Pažeidžiamumo pavojingumas pagal CVSS 3.1 įvertintas 9,9 iš 10. Vertinimas rodo, kad išnaudojimui reikalingos nedidelės sistemos privilegijos, tačiau sėkminga ataka gali turėti didelį poveikį svetainės konfidencialumui, vientisumui ir pasiekiamumui. Tai nėra patvirtinimas, kad kiekviena pažeidžiama svetainė jau užvaldyta.",
+        "CVE informacijoje nurodyta, kad pažeidžiamos visos ankstesnės nei 35.0.3 versijos. Administratoriai turėtų patikrinti įdiegtų įskiepių sąrašą, pasidaryti failų ir duomenų bazės atsarginę kopiją bei įdiegti naujausią suderinamą oficialią versiją, ne senesnę nei 35.0.3. Jei atnaujinti nepavyksta, įskiepį reikėtų išjungti ir prireikus pašalinti, kol bus rastas saugus sprendimas.",
+        "Jeigu svetainėje buvo leidžiama registruotis išoriniams naudotojams, verta papildomai peržiūrėti paskyras, jų teises, serverio prieigos žurnalus ir netikėtai pasikeitusius failus. Pastebėjus įtartinų požymių, išsaugokite įrodymus ir kreipkitės į saugumo specialistus. Vien atnaujinimas nepašalina jau galimai įdiegtų kenkėjiškų failų.",
+        "Patikrintuose CVE ir NVD įrašuose nepateikta patvirtinimo apie realias šios spragos išnaudojimo atakas. Vis dėlto dėl kritinio pavojingumo BlackCore rekomenduoja atnaujinimo neatidėlioti, ypač svetainėse, kuriose lankytojai gali susikurti paskyras."
+      ],
+      "sources": [
+        {
+          "name": "CVE Program – oficialus CVE-2026-160013 įrašas",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-160013"
+        },
+        {
+          "name": "NIST NVD – CVE-2026-160013",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-160013"
+        },
+        {
+          "name": "WordPress.org – oficialus įskiepio katalogas",
+          "url": "https://wordpress.org/plugins/contest-gallery/"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-praktinis-mokymas-windows-defender-apsaugos-patikra",
+      "published": "2027-01-02",
+      "sourceDate": "2026-07-17",
+      "category": "BlackCore analizė",
+      "region": "Lietuva / Pasaulis",
+      "title": "Praktinis mokymas: kaip patikrinti, ar „Microsoft Defender“ iš tikrųjų saugo jūsų kompiuterį",
+      "summary": "Vien įdiegta antivirusinė programa negarantuoja tinkamai veikiančios apsaugos. Praktinis BlackCore vadovas padės įvertinti „Windows“ apsaugos būklę, aptiktas grėsmes ir pasirengimą incidentui.",
+      "body": [
+        "Kompiuteris gali atrodyti veikiantis normaliai net tada, kai jo apsauga susilpninta. Antivirusinės programos išimtys, pasenę atnaujinimai arba neišspręsti įspėjimai gali likti nepastebėti mėnesius. Tai ypač svarbu mažosioms įmonėms, kuriose vienu kompiuteriu tvarkomi užsakymai, klientų duomenys, el. paštas ir bankinės operacijos. Šio mokymo tikslas – patikrinti savo įrenginio apsaugą remiantis oficialia „Microsoft“ dokumentacija, o ne bandyti ją užkrėsti ar išbandyti svetimas sistemas.",
+        "1. Nustatykite, kas faktiškai saugo kompiuterį. Atverkite pradžios meniu, suraskite „Windows Security“ ir pasirinkite „Virus & threat protection“. Jei naudojate kitą suderinamą antivirusinę programą, „Microsoft Defender“ gali veikti kitaip arba būti išjungtas. Tai savaime nėra incidentas. Patikrinkite, ar bent vienas patikimas apsaugos sprendimas yra aktyvus, gauna atnaujinimus ir nerodo klaidų. Įmonės valdomame kompiuteryje nustatymų nekeiskite be atsakingo administratoriaus leidimo.",
+        "2. Patikrinkite aktyviojo stebėjimo būklę. Kai pagrindinė antivirusinė programa yra „Microsoft Defender“, virusų ir grėsmių apsaugos nustatymuose atverkite „Manage settings“. Įsitikinkite, kad įjungta „Real-time protection“ ir apsauga nuo neteisėto nustatymų keitimo („Tamper Protection“). Įvertinkite debesijos apsaugą pagal organizacijos privatumo politiką. Jei funkcija netikėtai išjungta arba jos negalima įjungti, užrašykite klaidą. Nepradėkite atsitiktinai keisti registro ar diegti abejotinų taisymo programų.",
+        "3. Įsitikinkite, kad apsauga atnaujinta. Tame pačiame virusų ir grėsmių apsaugos skyriuje atverkite „Protection updates“ ir patikrinkite, ar galima gauti naujausią grėsmių informaciją. Antivirusinių aprašų atnaujinimas nepakeičia pačios operacinės sistemos pataisų, todėl atskirai patikrinkite „Windows Update“. Jei įrenginys negali gauti atnaujinimų, išsiaiškinkite priežastį; nebepalaikomos sistemos nevertinkite kaip saugios vien dėl įdiegtos antivirusinės programos.",
+        "4. Peržiūrėkite apsaugos istoriją. Skyriuje „Protection history“ ieškokite ne tik naujų aptikimų, bet ir tų, kurių pašalinti nepavyko. „Microsoft“ nurodo, kad šioje sąsajoje įrašai saugomi dvi savaites, todėl tuščias sąrašas nėra ilgesnio laikotarpio saugumo įrodymas. Neleiskite vykdyti įtartino failo vien dėl to, kad jį atsisiuntėte darbui. Karantinas yra saugesnis pasirinkimas, kai failo kilmė neaiški. Peržiūrėkite ir anksčiau rankiniu būdu leistų grėsmių sąrašą.",
+        "5. Įvertinkite išimtis ir apsaugą nuo failų šifravimo. Nustatymuose peržiūrėkite „Exclusions“, tačiau nenaikinkite teisėtų įmonės programoms reikalingų išimčių nepasitarę su administratoriumi. Kiekviena nepaaiškinama išimtis nusipelno patikros. Ransomware apsaugos skyriuje esanti „Controlled folder access“ funkcija gali riboti nepatikimų programų galimybes keisti svarbių katalogų turinį. Prieš įjungdami ją verslo įrenginyje, išbandykite suderinamumą su apskaitos ir kitomis darbo programomis. Ši priemonė nėra atsarginių kopijų pakaitalas.",
+        "6. Pasirinkite tinkamą patikrą. Kasdienio saugumo įvertinimui pradėkite nuo greitosios patikros. Jei įtariate infekciją, platesnė sistemos patikra gali būti naudinga. „Microsoft Defender Offline“ leidžia patikrinti kompiuterį už įprastos „Windows“ aplinkos ribų ir reikalauja perkrovimo; pirmiausia išsaugokite darbą. Jei vyksta aktyvus įsiskverbimas arba įmonėje būtina išsaugoti tyrimo įrodymus, atjunkite įrenginį nuo tinklo ir prieš perkraudami suderinkite veiksmus su incidentų tyrėjais. Neigiamas patikros rezultatas dar neįrodo, kad incidento nebuvo.",
+        "Hipotetinis pavyzdys: nedidelės parduotuvės darbuotojas atidaro tariamą tiekėjo dokumentą. Vėliau antivirusinė aptinka grėsmę, tačiau darbuotojas pasirenka ją leisti, nes laukia sąskaitos. Vykdant savaitinę patikrą aptinkamas toks įrašas ir neaiški antivirusinės išimtis. Saugus sprendimas – sustabdyti darbą įtartiname įrenginyje, neprisijungti iš jo prie jautrių paskyrų, išsaugoti aptikimo informaciją ir perduoti situaciją kompetentingam specialistui. Paskyrų apsaugos veiksmus, jei reikalinga, atlikti kitu patikimu įrenginiu.",
+        "Savaitinis kontrolinis sąrašas: aktyvi antivirusinė programa; veikianti stebėjimo funkcija; įdiegtos saugumo pataisos; nauja grėsmių informacija; peržiūrėta apsaugos istorija; nėra nepaaiškintų leidimų ir išimčių; svarbūs failai kopijuojami į atskirą saugyklą; patikrinta, ar kopijas galima atkurti. Įmonėje pažymėkite patikros datą, įrenginį, atsakingą asmenį ir neišspręstus trūkumus. Taip pat paskirkite konkretų terminą jiems pašalinti.",
+        "BlackCore išvada: veiksminga apsauga yra reguliariai patikrintų priemonių visuma, o ne vien antivirusinės piktograma. Pradėkite nuo realios kompiuterio būklės įvertinimo ir nustatytų trūkumų pašalinimo. Jei matote pasikartojančias grėsmes, netikėtus apsaugos pakeitimus ar duomenų praradimo požymius, kreipkitės per BlackCore pagalbos formą."
+      ],
+      "sources": [
+        {
+          "name": "Microsoft Learn – Microsoft Defender Antivirus valdymas, atnaujinta 2026-07-17",
+          "url": "https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-security-center-antivirus"
+        },
+        {
+          "name": "Microsoft Support – apsaugos istorija",
+          "url": "https://support.microsoft.com/en-us/windows/security/windows-security/protection-history-in-the-windows-security-app"
+        },
+        {
+          "name": "Microsoft Support – virusų ir grėsmių apsauga",
+          "url": "https://support.microsoft.com/en-us/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app."
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-dlink-dcs-932l-cve-2026-163802",
       "published": "2027-01-02",
       "sourceDate": "2027-01-01",

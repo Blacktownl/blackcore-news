@@ -2,6 +2,36 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-02-dlink-dcs-932l-cve-2026-163802",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis",
+      "title": "Kritinė senos „D-Link DCS-932L“ kameros spraga: gamintojas rekomenduoja įrangą pakeisti",
+      "summary": "Sausio 1 d. CVE registre paskelbta apie kritinę „D-Link DCS-932L“ tinklo kameros spragą. Šis modelis seniai nebepalaikomas, todėl patikimiausia apsauga – pakeisti jį atnaujinamu įrenginiu.",
+      "body": [
+        "2027 m. sausio 1 d. viešame CVE registre paskelbtas pažeidžiamumas CVE-2026-163802, nustatytas „D-Link DCS-932L“ kameros 1.14.04 programinėje įrangoje. Spraga susijusi su netinkamu išorinių duomenų apdorojimu, dėl kurio gali būti vykdomos nepageidaujamos operacinės sistemos komandos. Pažeidžiamumą registravusi organizacija „VulDB“ jam skyrė maksimalų 10 balų CVSS įvertį.",
+        "Pagal viešus spragos duomenis jai išnaudoti nereikia iš anksto turėti paskyros. Tai itin aktualu, jei kameros valdymo sąsaja pasiekiama internetu arba ją gali pasiekti nepatikimi vietinio tinklo įrenginiai. Viešai paskelbta informacija apie galimą išnaudojimą, tačiau patvirtintų realių atakų masto šaltiniai nenurodo.",
+        "Gamintojas dar 2021 m. paskelbė atskirą pranešimą apie šios kameros ir susijusių nebepalaikomų modelių saugumą. Dokumente, atnaujintame 2025 m. rugpjūčio 1 d., „D-Link“ aiškiai rekomenduoja DCS-932L pakeisti įrenginiu, kuriam teikiami programinės įrangos atnaujinimai. Tai ankstesnis bendras pranešimas apie palaikymo pabaigą, o ne specialiai naujajai CVE skirta pataisa.",
+        "Jei naudojate šią kamerą, patikrinkite tikslų modelį ir jos programinės įrangos versiją. Pašalinkite nereikalingus maršrutizatoriaus prievadų peradresavimus, neleiskite kamerai būti tiesiogiai pasiekiamai iš interneto ir apribokite jos prieigą prie kitų vietinio tinklo įrenginių. Iki pakeitimo saugiausia pažeidžiamą kamerą atjungti nuo tinklo.",
+        "BlackCore rekomenduoja mažoms įmonėms reguliariai tikrinti ne tik kompiuterius, bet ir stebėjimo kameras, maršrutizatorius bei kitus tinklo įrenginius. Jei gamintojas nebeišleidžia saugumo pataisų, vien slaptažodžio pakeitimas nepanaikina programinės įrangos spragų."
+      ],
+      "sources": [
+        {
+          "name": "CVE Program – CVE-2026-163802",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163802"
+        },
+        {
+          "name": "D-Link – oficialus pranešimas SAP10247 apie palaikymo pabaigą",
+          "url": "https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10247"
+        },
+        {
+          "name": "Tenable – CVE-2026-163802",
+          "url": "https://www.tenable.com/cve/CVE-2026-163802"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-trendnet-tew-752dru-cve-2026-163814",
       "published": "2027-01-02",
       "sourceDate": "2027-01-02",

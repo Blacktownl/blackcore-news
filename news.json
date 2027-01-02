@@ -2,6 +2,70 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-02-vivaticket-bilietu-ir-grazinimu-incidentas",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "Įsilaužimai",
+      "region": "Ispanija / ES",
+      "title": "„Vivaticket“ kibernetinis incidentas sutrikdė bilietų pardavimą ir sukėlė netikėtų pinigų grąžinimų",
+      "summary": "Ispanijos renginių organizatoriai patvirtino bilietų pardavimo tiekėjo „Vivaticket“ saugumo incidentą, paveikusį užsakymus keliose vietovėse. Pirkėjai perspėjami dėl galimų apgaulingų pranešimų apie bilietų atšaukimą ir grąžinimą.",
+      "body": [
+        "2026 m. gruodžio 31 d. Sevilijos kongresų ir renginių centro FIBES valdytoja CONTURSA paskelbė, kad jos bilietų pardavimo paslaugos tiekėja „Vivaticket Iberia“ pranešė apie kibernetinę ataką. Sausio 1 d. organizatoriai patikslino, kad incidentas paveikė kelis tiekėjo klientus Ispanijoje, tačiau suplanuoti FIBES renginiai nebuvo atšaukti.",
+        "Radijo stotis „Cadena SER“ sausio 1 d. pranešė apie daugybinius netikėtus pinigų grąžinimus už Sevilijoje vyksiančius renginius ir bilietų sistemos sutrikimus kituose miestuose. Tiekėjo specialistai vertino poveikį operacijoms, paslaugoms ir duomenims.",
+        "Kol kas nėra patvirtinta, kad per šį incidentą buvo pavogti pirkėjų mokėjimo kortelių ar kiti asmens duomenys. Viešai nepaskelbtas ir tikslus nukentėjusių pirkėjų skaičius bei pirminė atakos priežastis. FIBES perspėjimas dėl galimo sukčiavimo savaime nėra duomenų vagystės įrodymas.",
+        "Bilietų savininkams rekomenduojama išsaugoti originalius bilietus bei apmokėjimo patvirtinimus ir pranešimus apie pakeitimus tikrinti oficialioje renginio organizatoriaus svetainėje. Netikėtas laiškas, reikalaujantis pakartotinai sumokėti ar pateikti banko prisijungimus dėl tariamai atšaukto bilieto, turėtų būti vertinamas kaip galimas sukčiavimas. Pastebėjus neatpažįstamą banko operaciją, reikia kreiptis tiesiogiai į banką.",
+        "Lietuvos renginių organizatoriams tai priminimas, kad išorinis bilietų pardavimo tiekėjas gali paveikti tiek pajamas, tiek klientų aptarnavimą. Verta turėti atsarginį užsakymų patvirtinimo procesą, nustatyti perspėjimus apie neįprastą pinigų grąžinimų skaičių ir iš anksto sutarti, kokiu oficialiu kanalu klientai būtų informuojami apie incidentą."
+      ],
+      "sources": [
+        {
+          "name": "FIBES / CONTURSA – oficialūs 2027-01-01 ir 2026-12-31 pranešimai",
+          "url": "https://fibes.es/en/evento/siempre-asi-a-nuestra-manera/"
+        },
+        {
+          "name": "CONTURSA – oficialus pranešimas apie kibernetinę ataką, 2026-12-31",
+          "url": "https://fibes.es/wp-content/uploads/2026/12/COMUNICADO-INCIDENCIA-VIVATICKET-.pdf"
+        },
+        {
+          "name": "Cadena SER – incidento poveikio apžvalga, 2027-01-01",
+          "url": "https://cadenaser.com/andalucia/2027/01/01/un-incidente-de-ciberseguridad-provoca-devoluciones-masivas-y-venta-de-nuevas-entradas-para-los-espectaculos-de-fibes-radio-sevilla/"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-praktinis-mokymas-marsrutizatoriaus-ir-vietinio-tinklo-apsauga",
+      "published": "2027-01-02",
+      "sourceDate": "2026-10-07",
+      "category": "BlackCore analizė",
+      "region": "Lietuva / tarptautinė",
+      "title": "Praktinis mokymas: kaip patikrinti namų ar mažos įmonės maršrutizatoriaus ir vietinio tinklo saugumą",
+      "summary": "Maršrutizatoriaus saugumo patikra padeda sumažinti neleistinos prieigos ir užvaldytų išmaniųjų įrenginių keliamą riziką. BlackCore pateikia praktinę veiksmų seką, kurią galima taikyti savo tinkle neperkant papildomos saugumo programinės įrangos.",
+      "body": [
+        "Maršrutizatorius jungia vietinį tinklą su internetu ir valdo, kokie įrenginiai bei paslaugos gali bendrauti tarpusavyje. Net jeigu visi darbuotojų kompiuteriai turi antivirusinę apsaugą, pažeistas arba netinkamai sukonfigūruotas maršrutizatorius gali sukelti atskirą riziką: nuo ryšio sutrikimų iki neleistinų tinklo nustatymų pakeitimų. NKSC dar 2022 m. kovo 25 d. įvardijo tris svarbias problemas – neprižiūrimą programinę įrangą, gamyklinius prisijungimus ir netinkamai valdomą nuotolinę prieigą. Australijos kibernetinio saugumo institucija 2026 m. spalio 7 d. atnaujintose smulkiojo verslo gairėse taip pat rekomenduoja atskirti įrenginius ir riboti nuotolinį administravimą.",
+        "Pirmas žingsnis – inventorizacija. Užsirašykite gamintoją, tikslų įrenginio modelį, aparatinės įrangos versiją, įdiegtos programinės įrangos versiją ir tai, kas atsakingas už priežiūrą. Modelio ieškokite ant įrenginio etiketės arba jo valdymo sąsajoje. Gamintojo oficialioje svetainėje patikrinkite, ar konkreti aparatinės įrangos versija vis dar gauna saugumo pataisas. Jeigu maršrutizatorius priklauso interneto tiekėjui, prieš pakeitimus suderinkite veiksmus su tiekėju. Patikrai nenaudokite svetimų tinklų ar įrenginių be jų savininko leidimo.",
+        "Antras žingsnis – atnaujinimai ir prisijungimas prie administravimo sąsajos. Jei įranga palaikoma, suplanuokite atnaujinimą pagal gamintojo instrukcijas, numatykite laiką, kai trumpas interneto sutrikimas netrukdys darbui, ir iš anksto saugiai eksportuokite konfigūraciją, jei tai leidžia gamintojas. Gamyklinį administratoriaus slaptažodį pakeiskite unikaliu stipriu slaptažodžiu. Jis neturi sutapti su belaidžio tinklo slaptažodžiu. Konfigūracijos kopiją laikykite apsaugotoje vietoje, nes joje gali būti tinklo paslapčių.",
+        "Trečias žingsnis – išorinės prieigos peržiūra. Vietinėje valdymo sąsajoje patikrinkite, ar nėra įjungtos interneto pusėje pasiekiamos administravimo funkcijos. Jeigu tokia prieiga nereikalinga, ją išjunkite. Peržiūrėkite ugniasienės būseną, automatinio prievadų atvėrimo funkciją UPnP ir rankiniu būdu sukurtas prievadų persiuntimo taisykles. Nepalikite taisyklės vien todėl, kad ji buvo sukurta anksčiau: išsiaiškinkite, kam ji reikalinga. Jei nuotolinė prieiga būtina verslui, jos nekeiskite aklai – su administratoriumi suplanuokite saugų alternatyvų prieigos būdą ir patikrinkite, ar po pakeitimų paslaugos veikia.",
+        "Ketvirtas žingsnis – belaidis tinklas. Rinkitės WPA3, jei visi reikalingi įrenginiai jį palaiko, kitu atveju naudokite WPA2 su AES šifravimu. Nustatykite atskirą, sunkiai atspėjamą belaidžio tinklo slaptažodį. Jeigu maršrutizatorius leidžia, svečiams ir išmaniesiems įrenginiams sukurkite izoliuotą tinklą, nepasiekiantį darbuotojų kompiuterių bei įmonės duomenų saugyklų. Vien atskiras tinklo pavadinimas dar negarantuoja izoliacijos – patikrinkite gamintojo nustatymus ir įsitikinkite, kad svečių tinklo įrenginys negali pasiekti vidinių bendrų aplankų.",
+        "Hipotetinis pavyzdys: nedidelė remonto įmonė prie to paties belaidžio tinklo prijungia darbo kompiuterius, klientų telefonus, vaizdo kameras ir svečių įrenginius. Jei viena kamera būtų užvaldyta, bendras tinklas galėtų suteikti daugiau galimybių pasiekti kitus įrenginius. Gynybinė schema: internetas → atnaujintas maršrutizatorius su ugniasiene → atskiras darbuotojų tinklas ir izoliuotas svečių bei išmaniųjų įrenginių tinklas. Tai rizikos mažinimo pavyzdys, o ne teiginys, kad bet koks kameros pažeidimas automatiškai lemtų duomenų vagystę.",
+        "Penktas žingsnis – stebėjimas. Maršrutizatoriaus sąsajoje peržiūrėkite prijungtų įrenginių sąrašą ir, jei įranga palaiko, administravimo bei saugumo įvykių žurnalus. Nežinomas įrenginys gali būti ir teisėtas šeimos nario telefonas, todėl prieš imantis veiksmų nustatykite jo savininką. Jei pastebite nepaaiškinamus konfigūracijos pakeitimus, nežinomas administratoriaus paskyras ar įtartiną nuotolinę prieigą, išsaugokite turimus žurnalus, apribokite prieigą ir kreipkitės į specialistą. Jei įtariamas įsilaužimas, vien perkrovimas problemos nebūtinai išspręs.",
+        "Kontrolinis sąrašas: patikrintas modelio palaikymas; įdiegtos saugumo pataisos; pakeisti gamykliniai prisijungimai; įjungta ugniasienė; įvertintos nuotolinės prieigos ir prievadų persiuntimo taisyklės; naudojamas WPA2 arba WPA3; svečių ir išmaniųjų įrenginių tinklas izoliuotas; apsaugota konfigūracijos kopija; paskirtas žmogus, kuris patikrą pakartos po atnaujinimų ir periodiškai. Jei pasibaigė įrangos palaikymas, planuokite pakeitimą, o ne tikėkitės, kad stiprus slaptažodis kompensuos nepašalintas spragas.",
+        "BlackCore išvada: patikrinta tinklo saugumo būklė vertingesnė nei prielaida, kad šiuolaikinis maršrutizatorius automatiškai saugus. Pradėkite nuo konkretaus modelio ir jo atnaujinimų būklės, tada apribokite nereikalingą prieigą. Jeigu abejojate, kurie nustatymai būtini jūsų darbo sistemoms, naudokitės BlackCore pagalbos forma, kad būtų galima suplanuoti patikrą nepertraukiant svarbiausių paslaugų."
+      ],
+      "sources": [
+        {
+          "name": "Australian Signals Directorate – smulkiojo verslo nuotolinio darbo saugumo gairės, 2026-10-07",
+          "url": "https://www.cyber.gov.au/publication/small-business-cyber-security-handbook/remote-working-security"
+        },
+        {
+          "name": "NKSC – internetu pasiekiamų įrenginių saugumo rekomendacijos, 2022-03-25",
+          "url": "https://www.nksc.lt/naujienos/raginimas_sustiprinti_internetu_pasiekiamu_irengin.html"
+        },
+        {
+          "name": "Australian Signals Directorate – asmeninių paskyrų ir tinklų saugumo gairės",
+          "url": "https://www.cyber.gov.au/publication/personal-cyber-security-handbook/secure-your-online-activity"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-datasport-sportininku-registraciju-duomenu-incidentas",
       "published": "2027-01-02",
       "sourceDate": "2026-12-31",

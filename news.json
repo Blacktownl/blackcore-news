@@ -2,6 +2,68 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-02-alby-bitcoin-piniginiu-debesijos-incidentas",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-02",
+      "category": "Įsilaužimai",
+      "region": "Pasaulis",
+      "title": "„Alby“ sustabdė bitkoinų piniginių paslaugas: patvirtinta dalies klientų lėšų vagystė",
+      "summary": "„Alby“ patvirtino neteisėtą prieigą prie savo infrastruktūros ir dalies debesijos piniginių klientų lėšų praradimą. Įmonė rekomenduoja laikinai išjungti ir savarankiškai valdomas „Alby Hub“ sistemas, susietas su „Alby“ paskyra.",
+      "body": [
+        "2027 m. sausio 2 d. bitkoinų mokėjimų paslaugų teikėjas „Alby“ oficialiai pranešė apie neteisėtą prieigą prie kai kurių savo sistemų. Dar vykstant tyrimui įmonė sustabdė paslaugas ir patvirtino poveikį jos infrastruktūroje talpinamoms „Alby Hub“ piniginėms.",
+        "Vėlesniame pranešime, kurį paskelbė bendrovė ir aprašė „AltcoinReporter“, patvirtinta, kad iš dalies „Alby Cloud“ klientų piniginių buvo paimtos lėšos. Kiek žmonių nukentėjo ir kokia bendra žala, bendrovė dar neatskleidė. Nėra patvirtinta ir pirminės prieigos technika.",
+        "„Alby Hub“ padeda valdyti bitkoinų mokėjimus per „Lightning Network“. Programą galima naudoti tiek tiekėjo debesijoje, tiek nuosavame kompiuteryje ar serveryje. Kadangi savarankiškos instaliacijos taip pat gali būti susietos su „Alby“ paskyra, vien vietinis programos diegimas savaime nepašalina visų išorinių integracijų rizikų.",
+        "„Alby Cloud“ klientams įmonė pataria kreiptis į oficialią pagalbos tarnybą, o savarankiškai valdomų „Alby Hub“ sistemų naudotojams, susiejusiems jas su „Alby“ paskyra, rekomenduoja savo sistemą laikinai išjungti. Tai atsargumo veiksmas, o ne patvirtinimas, kad visos tokios sistemos pažeistos.",
+        "BlackCore rekomenduoja išsaugoti turimus operacijų įrašus, patikrinti oficialius incidento atnaujinimus ir neįvesti piniginės atkūrimo frazės nepatikrintoje svetainėje. Nei atkūrimo frazė, nei privatus raktas, nei slaptažodis neturėtų būti perduodamas asmenims, siūlantiems atkurti pavogtas lėšas. Toks pasiūlymas po incidento gali būti antrinė apgaulė.",
+        "Įmonėms, priimančioms mokėjimus per trečiųjų šalių piniginių sistemas, verta turėti atsarginį mokėjimo būdą, periodiškai peržiūrėti integracijų teises ir atskirti kasdienėms operacijoms skirtas lėšas nuo ilgalaikio saugojimo. Iki oficialaus pranešimo apie saugų paslaugų atkūrimą nereikėtų remtis vien tuo, kad atskiri sistemos komponentai vėl pasiekiami."
+      ],
+      "sources": [
+        {
+          "name": "Alby – oficialus incidento pranešimas, 2027-01-02",
+          "url": "https://alby.instatus.com/cmydvj1ps051a1rntr53c4q8j"
+        },
+        {
+          "name": "AltcoinReporter – bendrovės patvirtintos žalos ir rekomendacijų apžvalga, 2027-01-02",
+          "url": "https://altcoinreporter.com/alby-confirms-funds-drained-some-alby-cloud-users/"
+        },
+        {
+          "name": "Crypto.news – incidento kontekstas, 2027-01-02",
+          "url": "https://crypto.news/alby-bitcoin-lightning-wallet-security-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-gyeonggi-socialines-paramos-duomenu-nutekejimas",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "Duomenų nutekėjimai",
+      "region": "Pietų Korėja",
+      "title": "Pietų Korėjos socialinės paramos programos incidentas: nutekėjo 15 888 žmonių duomenys",
+      "summary": "Kibernetinis incidentas socialinės paramos programos IT tiekėjo infrastruktūroje paveikė 15 888 dalyvių duomenis. Tarp nutekintos informacijos yra banko sąskaitų, sveikatos ir konsultacijų duomenų.",
+      "body": [
+        "2027 m. sausio 1 d. Pietų Korėjos naujienų agentūra „Yonhap“, remdamasi Gyeonggi provincijos ir neįgaliųjų gerovės centro „Nurim“ informacija, pranešė apie patvirtintą socialinės paramos programos dalyvių duomenų nutekėjimą. Incidentas įvyko gruodžio mėnesį išorės paslaugų teikėjui naudojantis „Naver Cloud“ infrastruktūra.",
+        "Paveikti 15 888 programos dalyviai. Be vardų, gimimo datų ir telefonų numerių, patvirtinta, kad nutekėjo ir banko sąskaitų informacija, dokumentų kopijos bei su sveikata ir konsultacijomis susiję įrašai. Viešai nepaskelbta, kokia konkreti saugumo spraga leido pasiekti šią informaciją.",
+        "Provincijos institucijos nurodė informuoti duomenų apsaugos priežiūros instituciją ir ėmėsi priemonių galimai tolesnei žalai mažinti. Gruodžio 31 d. dalyviams išsiųsti pranešimai, o centras paragino pasikeisti programėlės slaptažodį. Taip pat inicijuotos kitų provincijos užduotis vykdančių organizacijų saugumo patikros.",
+        "Nutekėję sveikatos ir finansiniai duomenys gali padėti sukčiams įtikinamai apsimesti socialinių paslaugų ar banko atstovais. Tai galima rizika, o ne įrodymas, kad poveikį patyrę žmonės jau nukentėjo nuo finansinio sukčiavimo. Sausio 1 d. provincijos atstovas nurodė, kad tokių pranešimų dar negauta.",
+        "Gavus neįprastą prašymą patikslinti paramos gavėjo duomenis, banko informaciją ar patvirtinti prisijungimą, būtina susisiekti su institucija per patikimą kontaktą, o ne atsakyti į gautą žinutę. Jeigu tas pats slaptažodis naudotas kitose paslaugose, jį reikėtų pakeisti ir jose.",
+        "Lietuvos įstaigoms, administruojančioms socialines paslaugas ar sveikatos informaciją, incidentas primena, kad jautrių duomenų apsauga apima ir rangovus. BlackCore rekomenduoja inventorizuoti tiekėjų prieigas, riboti saugomus duomenis pagal veiklos poreikį, aktyvuoti kelių veiksnių autentifikaciją administravimo paskyrose ir iš anksto susitarti dėl incidentų pranešimo bei reagavimo procedūrų."
+      ],
+      "sources": [
+        {
+          "name": "Yonhap – provincijos ir Nurim centro pateikta informacija, 2027-01-01",
+          "url": "https://www.yna.co.kr/view/AKR20270101044700061?section=issue%2Findex"
+        },
+        {
+          "name": "Gyeonggi provincija – oficialus atstovo pranešimas, 2026-12-31",
+          "url": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=S017&number=72434"
+        },
+        {
+          "name": "News1 – provincijos reagavimo apžvalga, 2027-01-01",
+          "url": "https://www.news1.kr/local/gyeonggi/6405335"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-clickdimensions-debesijos-integraciju-atakos-anatomija",
       "published": "2027-01-02",
       "sourceDate": "2027-01-01",

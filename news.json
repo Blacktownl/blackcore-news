@@ -2,6 +2,63 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-02-almalinux-mantisbt-klaidu-sekimo-sistemos-incidentas",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "Įsilaužimai",
+      "region": "Pasaulis",
+      "title": "„AlmaLinux“ patvirtino įsilaužimą į klaidų sekimo sistemą: daliai naudotojų atkurti slaptažodžiai",
+      "summary": "Į viešą projekto klaidų registravimo sistemą įsibrauta pasinaudojus, kaip įtariama, dar neištaisyta „MantisBT“ spraga. „AlmaLinux“ tyrimas kol kas nerodo, kad būtų pažeisti operacinės sistemos paketai ar kitos projekto sistemos.",
+      "body": [
+        "2027 m. sausio 1 d. „AlmaLinux“ saugumo komanda pranešė gavusi iš „Anthropic“ įrodymų apie neteisėtą prieigą prie viešos klaidų sekimo sistemos. Kartu gauta informacija apie bandymus iš pažeisto serverio pasiekti kitą projekto infrastruktūrą. Saugumo sumetimais keli vieši serveriai laikinai izoliuoti.",
+        "Projekto komanda nustatė, kad incidentas susijęs su atvirojo kodo klaidų sekimo programos „MantisBT“ pažeidžiamumu. Apie jį privačiai informuoti programos kūrėjai. „AlmaLinux“ vertinimu, spraga anksčiau galėjo būti nežinoma ir todėl dar neištaisyta; konkrečios paveiktos versijos bei CVE numeris pranešime nenurodyti.",
+        "Patikrinusi programinio kodo saugyklą, paketų kūrimo aplinką, paskyrų sistemą ir kitą infrastruktūrą, komanda nurodė, kad nustatytas incidento poveikis apsiriboja klaidų sekimo serveriu. Programinio kodo saugykla vėl pasiekiama, o paketų kūrimo sistema ir testavimo aplinka laikinai paliktos neprieinamos. Patvirtinimo, kad užkrėsti naudotojams platinami paketai, nėra.",
+        "Nors nerasta požymių, kad būtų perimtos naudotojų paskyros, prevenciškai pakeisti visų paskyrų, kuriomis anksčiau jungtasi prie klaidų sekimo sistemos, slaptažodžiai. Paveikti asmenys informuoti tiesiogiai. Jiems rekomenduojama savarankiškai atverti oficialų „AlmaLinux“ paskyrų portalą ir atlikti slaptažodžio atkūrimą, o ne pasitikėti netikėtuose laiškuose pateiktomis nuorodomis.",
+        "Savo „MantisBT“ serverius prižiūrinčioms įmonėms verta iki oficialios pataisos paskelbimo riboti viešą prieigą, peržiūrėti autentifikacijos ir serverio veiklos žurnalus, patikrinti netikėtus failų ar naudotojų teisių pasikeitimus bei stebėti gamintojo pranešimus. Šiuo metu nėra pagrindo skelbti, kad pati „AlmaLinux“ operacinė sistema kompromituota."
+      ],
+      "sources": [
+        {
+          "name": "AlmaLinux – oficiali incidento būklė, 2027-01-01",
+          "url": "https://status.almalinux.org/incidents/3e179f55-579c-4ff1-88aa-f2ade2ab038d"
+        },
+        {
+          "name": "CyberSIXT – incidento apžvalga, 2027-01-02",
+          "url": "https://cybersixt.com/originals/almalinux-bug-tracker-mantisbt"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-vioma-viesbuciu-mokejimo-korteliu-duomenu-incidentas",
+      "published": "2027-01-02",
+      "sourceDate": "2026-12-30",
+      "category": "Duomenų nutekėjimai",
+      "region": "Vokietija / ES",
+      "title": "Vokietijos „vioma“ rezervacijų sistemos incidentas: pasiekti ir dalies viešbučių svečių kortelių duomenys",
+      "summary": "Gruodžio pabaigoje viešbučių programinės įrangos tiekėjo sistemoje neteisėtai pasiekti svečių rezervacijų duomenys, o dalies užsakymų atveju – ir kortelių informacija. Paveiktiems klientams rekomenduojama susisiekti su banku ir saugotis apgaulingų mokėjimo prašymų.",
+      "body": [
+        "Vokietijos šeimų viešbutis „Schreinerhof“ 2026 m. gruodžio 30 d. išplatino atnaujintą pranešimą apie savo išorinio rezervacijų technologijų tiekėjo „vioma“ incidentą, įvykusį gruodžio 23–24 d. Vėlesnis tyrimas parodė, kad be rezervacijų informacijos neteisėtai pasiekti ir kai kurių svečių kortelių duomenys.",
+        "Pasak viešbučio, kompromituota kito viešbučio paskyra sudarė galimybę pasiekti užsakymus „vioma“ sistemose. Incidentas palietė daugiau nei vieną viešbutį. Tiksli techninė priežastis, bendras paveiktų žmonių skaičius ir visų paveiktų rezervacijų laikotarpis dar nėra galutinai nustatyti.",
+        "Tarp galimai paveiktų duomenų yra svečių vardai, pavardės, kontaktai, kelionės datos bei užsakymų sumos. Kai kurių rezervacijų atveju pasiekti kortelių numeriai, turėtojų vardai ir galiojimo datos. Kortelės saugumo kodas (CVC), viešbučio teigimu, nebuvo paveiktas, nes tiekėjas jo nekaupia.",
+        "Tiekėjas išjungė kompromituotą paskyrą, užblokavo neteisėtos prieigos kelią, informavo kortelių bendroves ir kreipėsi į teisėsaugą. Paveikti viešbučiai informuojami tiesiogiai. Tai atskiras incidentas nuo 2026 m. lapkričio 2 d. „vioma“ paskelbto saugumo įvykio.",
+        "Jau gauta pranešimų apie apgaulingas žinutes, kuriose naudojami tikri rezervacijų duomenys ir spaudžiama iš naujo pateikti kortelės informaciją. Gavus pranešimą apie paveiktą kortelę, būtina per oficialų banko kanalą pasirūpinti jos blokavimu ir pakeitimu. Įtartinus mokėjimus reikia nedelsiant pranešti bankui.",
+        "Lietuvos keliautojams svarbu nevertinti teisingų rezervacijos duomenų kaip žinutės autentiškumo įrodymo. Netikėtą mokėjimo ar užsakymo patvirtinimo prašymą patikrinkite susisiekę su viešbučiu oficialioje svetainėje rastais kontaktais. Viešbučių operatoriams incidentas primena būtinybę vertinti išorinių rezervavimo paslaugų prieigos teises, duomenų atskyrimą ir saugumo incidentų informavimo procedūras."
+      ],
+      "sources": [
+        {
+          "name": "Schreinerhof – oficialus pranešimas klientams, atnaujintas 2026-12-30",
+          "url": "https://www.schreinerhof.de/de/vioma-sicherheitsvorfall/"
+        },
+        {
+          "name": "vioma – oficiali informacija apie atskirus lapkričio ir gruodžio incidentus",
+          "url": "https://www.vioma.de/de/wichtige-information-zu-einem-aktuellen-sicherheitsvorfall/"
+        },
+        {
+          "name": "CyberSIXT – 2027-01-02 incidento apžvalga",
+          "url": "https://cybersixt.com/originals/vioma-hotel-data-breach"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-alby-bitcoin-piniginiu-debesijos-incidentas",
       "published": "2027-01-02",
       "sourceDate": "2027-01-02",

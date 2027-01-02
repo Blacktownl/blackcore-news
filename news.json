@@ -2,6 +2,33 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-02-seulo-universiteto-pasto-tiekejo-incidentas",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "Duomenų nutekėjimai",
+      "region": "Pietų Korėja",
+      "title": "Seulo nacionalinio universiteto el. pašto tiekėjo incidentas: nutekėjo akademinės bendruomenės duomenys",
+      "summary": "Universitetas patvirtino, kad po atakos prieš jo el. pašto priežiūros įmonę nutekėjo studentų ir darbuotojų duomenys. Pasak universiteto, slaptažodžiai nenukentėjo, tačiau atskleista informacija gali padėti sukčiams apsimesti pažįstamais asmenimis.",
+      "body": [
+        "2027 m. sausio 1 d. Seulo nacionalinis universitetas informavo akademinę bendruomenę apie gruodžio 30 d. įvykusį incidentą. Pasak Pietų Korėjos naujienų agentūros „Yonhap“, ataka palietė universiteto „Google“ el. pašto paslaugos priežiūros rangovą „SBC Technology“.",
+        "Atskleisti naudotojų vardai, el. pašto adresai, akademinė priklausomybė bei informacija, leidžianti atskirti studentus nuo darbuotojų. Universitetas nurodė, kad slaptažodžiai nebuvo nutekinti. Nukentėjusių asmenų skaičius šiuose pranešimuose nepaskelbtas.",
+        "Nustačiusi incidentą, įstaiga užblokavo su ataka siejamą tinklo adresą, sustabdė duomenų nutekėjimo kanalą ir pradėjo rangovo sistemų saugumo patikrą. Tiksli pirminės prieigos prie rangovo sistemų priežastis viešai neatskleista.",
+        "Tokie duomenys gali būti panaudoti įtikinamiems laiškams, tariamai siunčiamiems dėstytojo, administracijos ar stipendijas administruojančios įstaigos vardu. Sukčiavimo rizika nėra įrodymas, kad jau įvyko papildomų paskyrų perėmimų.",
+        "Studentams ir darbuotojams rekomenduojama įjungti dviejų žingsnių autentifikavimą, nepatvirtinti netikėtų prisijungimo užklausų ir prašymus pateikti duomenis tikrinti nepriklausomu ryšio kanalu. Organizacijos turėtų inventorizuoti el. pašto priežiūros rangovų paskyras, apriboti jų teises ir stebėti administravimo žurnalus.",
+        "BlackCore akcentuoja: pasirenkant debesijos pašto paslaugą reikia įvertinti ir ją administruojančių partnerių saugumą. Saugus pašto serveris neapsaugo duomenų, jeigu išorės tiekėjas turi perteklines prieigos teises."
+      ],
+      "sources": [
+        {
+          "name": "Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20270101002500320?section=national%2Fnational"
+        },
+        {
+          "name": "Yonhap – išsamus pranešimas korėjiečių kalba",
+          "url": "https://www.yna.co.kr/view/AKR20270101035351004"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-thingsboard-cloud-iot-raktu-atakos-anatomija",
       "published": "2027-01-02",
       "sourceDate": "2027-01-01",

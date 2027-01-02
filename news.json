@@ -2,6 +2,58 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-02-datasport-sportininku-registraciju-duomenu-incidentas",
+      "published": "2027-01-02",
+      "sourceDate": "2026-12-31",
+      "category": "Duomenų nutekėjimai",
+      "region": "Šveicarija / Europa",
+      "title": "„Datasport“ patvirtino duomenų vagystę: paveikta daugiau nei milijono sportininkų įrašų",
+      "summary": "Šveicarijos sporto renginių registracijos paslaugų teikėjas atskleidė, kad per gruodžio 28 d. ataką buvo nukopijuoti sportininkų ir dalyvių registracijos duomenys. Nutekėjusi informacija gali būti naudojama įtikinamiems suklastotiems mokėjimų ar registracijos pranešimams.",
+      "body": [
+        "2026 m. gruodžio 31 d. atnaujintame oficialiame pranešime „Datasport“ nurodė, kad gruodžio 28 d. įvykusios atakos metu buvo pasiekta renginių registravimo platforma ir sportininkų duomenų bazė „myDS“. Bendrovės duomenimis, nukopijuota maždaug 100 tūkst. registracijos įrašų ir daugiau kaip milijono žmonių įrašai sportininkų duomenų bazėje. Šių dviejų skaičių nereikėtų sudėti, nes tie patys asmenys gali būti abiejuose rinkiniuose.",
+        "Registracijos įrašuose buvo asmeniniai ir kontaktiniai duomenys, informacija apie pasirinktus renginius bei sumokėtinas įmokas. Kai kurių dalyvių atveju nukopijuoti ir IBAN numeriai. „myDS“ duomenų bazėje šalia viešai skelbiamų sportinių rezultatų laikyta ir nevieša kontaktinė informacija. Bendrovės teigimu, mokėjimo kortelių ir prisijungimo duomenys nepaveikti.",
+        "Operatorius sustabdė ataką ir pašalino nustatytą spragą. Gruodžio 29 d. registravimo sistema vėl tapo prieinama, tačiau šventiniu laikotarpiu taikomi papildomi prevenciniai veikimo apribojimai. Incidentą tiria nepriklausomi specialistai, apie jį informuota Šveicarijos duomenų apsaugos institucija ir pateiktas pareiškimas teisėsaugai. Tiksli pirminės prieigos technologija viešai neatskleista.",
+        "Didžiausia praktinė rizika sportininkams – sukčiai gali naudoti tikrą renginio pavadinimą, registracijos informaciją ar kontaktinius duomenis tam, kad melagingas prašymas papildomai sumokėti atrodytų patikimas. Gavus netikėtą pranešimą apie starto mokesčio pakeitimą, registracijos anuliavimą arba pinigų grąžinimą, informaciją reikia tikrinti įprastoje renginio svetainėje, o ne laiške atsiųsta nuoroda.",
+        "Jeigu buvo atskleistas jūsų IBAN, tai savaime nereiškia, kad pinigai jau pavogti. Stebėkite sąskaitos operacijas ir įtartinų mokėjimų atveju susisiekite su banku jam įprastu oficialiu kanalu. Lietuvos sporto renginių organizatoriams šis incidentas primena, kad verta riboti saugomus dalyvių duomenis, tikrinti tiekėjų prieigos teises ir iš anksto numatyti saugų klientų informavimo procesą."
+      ],
+      "sources": [
+        {
+          "name": "Datasport – oficialus pranešimas, atnaujintas 2026-12-31",
+          "url": "https://datasport.com/en/cyberangriff"
+        },
+        {
+          "name": "Triathlon News – poveikio sportininkams apžvalga, 2027-01-01",
+          "url": "https://fr.triatlonnoticias.com/noticias/actualidad/ciberataque-datasport-robo-datos-deportistas/"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-bourges-savivaldybes-interneto-svetaines-incidentas",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "Įsilaužimai",
+      "region": "Prancūzija / ES",
+      "title": "Prancūzijos Buržo savivaldybės svetainė po įsilaužimo išjungta: duomenų vagystė dar nepatvirtinta",
+      "summary": "2026 m. gruodžio 31 d. buvo neteisėtai pakeistas Prancūzijos Buržo miesto savivaldybės svetainės turinys. Gyventojų duomenų vagystės mastas ir pirminės prieigos būdas kol kas nenustatyti.",
+      "body": [
+        "AFP sausio 1 d. pranešė apie neteisėtą Buržo (Bourges) savivaldybės interneto svetainės pakeitimą. Žurnalistas savo akimis matė užgrobtą pagrindinį puslapį, kuriame buvo paskelbtas Prancūzijos vidaus reikalų ministrui adresuotas pranešimas. Savivaldybė apribojo prieigą prie svetainės ir ėmėsi atkūrimo darbų.",
+        "Incidentas įvyko tuo metu, kai Prancūzijos viešosios institucijos susidūrė su keliomis kibernetinėmis atakomis. Paryžiaus prokuratūra įtaria bendrą su dalimi incidentų susijusį veikėją, tačiau galutinis atsakomybės priskyrimas ir techninis ryšys tarp visų įvykių nėra patvirtinti. Užpuoliko pareiškimas savaime neįrodo, kad jo nurodyti duomenys buvo pavogti.",
+        "Viešojo puslapio pakeitimas be savininko leidimo vadinamas „defacement“. Tai patvirtina svetainės turinio vientisumo pažeidimą, bet neleidžia automatiškai daryti išvados, jog buvo pasiekti gyventojų prašymai ar vidinės administracinės sistemos. Viešai nepaskelbta, kokia konkreti saugumo spraga leido pakeisti svetainę ir ar buvo nukopijuota asmens informacija.",
+        "Lietuvos savivaldybėms ir mažoms įmonėms toks incidentas aktualus todėl, kad vieša svetainė dažnai yra pagrindinis klientų informacijos šaltinis. Svetainių administratoriams verta peržiūrėti administravimo paskyras, patikrinti netikėtus failų ir turinio pakeitimus, įdiegti patikimas saugumo pataisas ir turėti atskirai saugomą atkūrimo kopiją. Nustačius incidentą svarbu išsaugoti tyrimui reikalingus žurnalus prieš pakeičiant pažeistą sistemą.",
+        "Gyventojams, pastebėjusiems neįprastai pasikeitusią viešosios institucijos svetainę, rekomenduojama joje nevesti asmens duomenų ir nevykdyti netikėtų mokėjimo nurodymų. Apie paslaugų atkūrimą informaciją reikėtų gauti patikimu alternatyviu institucijos kanalu. Kol nėra tyrimo rezultatų, nereikia laikyti galimo duomenų nutekėjimo patvirtintu faktu."
+      ],
+      "sources": [
+        {
+          "name": "BFMTV / AFP – tiesiogiai užfiksuoto incidento apžvalga, 2027-01-01",
+          "url": "https://www.bfmtv.com/police-justice/salut-laurent-nunez-c-est-ici-que-tu-as-grandi-le-site-de-la-ville-de-bourges-cyberattaque-les-pirates-interpellent-le-ministre-de-l-interieur_AD-202701010075.html"
+        },
+        {
+          "name": "BugAlert – savivaldybės reagavimo apžvalga, 2027-01-01",
+          "url": "https://www.bugalert.fr/piratage-site-mairie-bourges/"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-sellsy-fakturavimo-platformos-duomenu-incidentas",
       "published": "2027-01-02",
       "sourceDate": "2027-01-01",

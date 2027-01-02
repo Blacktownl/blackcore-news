@@ -2,6 +2,59 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-02-suryoday-bank-internetines-bankininkystes-incidentas",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-02",
+      "category": "Įsilaužimai",
+      "region": "Indija",
+      "title": "„Suryoday Small Finance Bank“ dėl kibernetinio incidento sustabdė internetinę bankininkystę",
+      "summary": "Indijos bankas sausio 2 d. pranešė apie saugumo incidentą, susijusį su internetinės bankininkystės paslaugomis. Banko teigimu, klientų sąskaitos finansinės žalos nepatyrė, o mobilioji bankininkystė ir mokėjimai veikia.",
+      "body": [
+        "2027 m. sausio 2 d. „Suryoday Small Finance Bank“ Indijos vertybinių popierių biržoms pateiktame oficialiame pranešime patvirtino aptikęs kibernetinio saugumo incidentą, susijusį su savo internetinės bankininkystės paslaugomis.",
+        "Bankas prevenciškai sustabdė internetinės bankininkystės paslaugą, kol vykdomas išsamus situacijos vertinimas ir įgyvendinamos taisomosios priemonės. Bendrovės pranešimo duomenimis, incidentas neturėjo finansinio poveikio klientų sąskaitoms, o kitos bankininkystės paslaugos, įskaitant mobiliąją bankininkystę ir mokėjimus, nenutrūko.",
+        "Pranešime neatskleista incidento kilmė, paveiktų sistemų techninė būklė, galimo duomenų atskleidimo mastas ar internetinės bankininkystės atkūrimo data. Todėl nėra pagrindo teigti, kad įvyko duomenų vagystė ar kad incidentą sukėlė išpirkos reikalaujanti programa.",
+        "Tokie paslaugų sutrikimai sudaro palankias sąlygas sukčiams apsimesti banko darbuotojais ir siūlyti tariamą paskyros atkūrimą. Klientams rekomenduojama sekti oficialius banko pranešimus, nesinaudoti netikėtai atsiųstomis prisijungimo nuorodomis ir netvirtinti savo neinicijuotų operacijų. Pastebėjus nepažįstamą mokėjimą, reikia kreiptis į banką oficialiais kontaktais.",
+        "BlackCore vertinimu, šis incidentas primena ir Lietuvos verslui apie paslaugų tęstinumo svarbą: verta iš anksto numatyti alternatyvius mokėjimo bei klientų aptarnavimo kanalus, patikrinti jų veikimą ir parengti aiškų klientų informavimo planą. Tai padeda išlaikyti veiklą, kai vieną sistemą tenka izoliuoti dėl saugumo."
+      ],
+      "sources": [
+        {
+          "name": "National Stock Exchange of India – oficialus banko pranešimas, 2027-01-02",
+          "url": "https://nsearchives.nseindia.in/corporate/SURYODAY_02012027140410_SSFB_SE_intimation_on_cyber_attack_sd.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-apache-kyuubi-cve-2026-102617-86266",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "Pažeidžiamumai",
+      "region": "Pasaulis",
+      "title": "„Apache Kyuubi“ paskelbė dviejų spragų pataisas: būtina tikrinti ir klientų JDBC tvarkykles",
+      "summary": "Sausio 1 d. „Apache Kyuubi“ paskelbė apie dvi vidutinio pavojingumo spragas, susijusias su JDBC tvarkykle ir LDAP prieigos ribojimais. Rekomenduojama įdiegti 1.12.1 arba naujesnę pataisytą versiją.",
+      "body": [
+        "2027 m. sausio 1 d. „Apache“ projekto atstovas viešai paskelbė du „Apache Kyuubi“ saugumo pranešimus. Ši sistema naudojama duomenų apdorojimo ir analizės infrastruktūroje, todėl jos komponentai gali būti naudojami tiek serveriuose, tiek prie jų besijungiančiose programose.",
+        "CVE-2026-102617 susijusi su „Hive JDBC“ tvarkyklės klaidų apdorojimu užmezgant ryšį. Sėkmingai išnaudojus pažeidžiamumą galėtų būti vykdomas pašalinis kodas kliento „Java“ aplinkoje. Paskelbtas paveiktų versijų intervalas – nuo 1.6.0 iki 1.12.0.",
+        "Antroji spraga, CVE-2026-86266, paveikia 1.7.0–1.12.0 versijas, kai LDAP autentifikacija naudojama kartu su konkrečiais prieigos filtrais. Teisingus prisijungimo duomenis turintis naudotojas tam tikromis aplinkybėmis gali gauti sesiją, kurios nustatyta prieigos politika neturėtų leisti.",
+        "Abu pažeidžiamumus projekto atstovas įvertino kaip vidutinio pavojingumo. Oficialiuose pranešimuose nepateikta patvirtinimo apie realias atakas, todėl šiuo metu tai yra saugumo atnaujinimų, o ne patvirtinto įsilaužimo naujiena.",
+        "Administratoriams svarbu inventorizuoti ne tik „Kyuubi“ serverius, bet ir klientų programas, kuriose įdiegtos atitinkamos JDBC bibliotekos. Rekomenduojama vadovautis projekto nurodymais ir pereiti prie pataisytos 1.12.1 arba naujesnės versijos, o po atnaujinimo patikrinti LDAP prieigos taisykles ir klientų prisijungimus. Atnaujinimus reikėtų atsisiųsti iš oficialios projekto svetainės ir patikrinti jų vientisumą.",
+        "Praktinė pamoka įmonėms: vien serverių atnaujinimo nepakanka, jei pažeidžiama biblioteka lieka analitikos programoje ar automatizuotame duomenų apdorojimo procese. Komponentų inventorius ir reguliarus priklausomybių atnaujinimas padeda sumažinti šią riziką."
+      ],
+      "sources": [
+        {
+          "name": "Apache Kyuubi – CVE-2026-102617 pranešimas, 2027-01-01",
+          "url": "https://www.openwall.com/lists/oss-security/2027/01/01/5"
+        },
+        {
+          "name": "Apache Kyuubi – CVE-2026-86266 pranešimas, 2027-01-01",
+          "url": "https://www.openwall.com/lists/oss-security/2027/01/01/4"
+        },
+        {
+          "name": "Apache Kyuubi – oficialus versijų katalogas",
+          "url": "https://kyuubi.apache.org/releases.html"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-almalinux-mantisbt-klaidu-sekimo-sistemos-incidentas",
       "published": "2027-01-02",
       "sourceDate": "2027-01-01",

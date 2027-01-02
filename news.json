@@ -2,6 +2,61 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-02-thingsboard-cloud-iot-raktu-atakos-anatomija",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "BlackCore analizė",
+      "region": "JAV / ES",
+      "title": "Atakos anatomija: „ThingsBoard Cloud“ incidentas parodė, kodėl pavogtų šifravimo raktų negalima ignoruoti",
+      "summary": "„ThingsBoard“ patvirtino klientų duomenų vagystę iš JAV debesijos regiono, įskaitant dalį saugomų paslapčių ir jų šifravimo raktus. Europos regiono klientų duomenų vagystė paneigta, tačiau incidentas atskleidžia svarbią daiktų interneto integracijų riziką.",
+      "body": [
+        "2026 m. gruodžio 31 d. įvyko kibernetinis incidentas „ThingsBoard Cloud“ platformoje, skirtoje su internetu sujungtiems įrenginiams administruoti ir jų informacijai apdoroti. Sausio 1 d. platformos vadovas patvirtino duomenų vagystę iš JAV regiono. Tarp nukopijuotų duomenų buvo dalis klientų saugomų paslapčių ir jas apsaugančių šifravimo raktų, įrenginių autentifikavimo duomenys bei DI asistento pokalbių ir veiklos žurnalų dalis. Tikslus paveiktų klientų skaičius nepaskelbtas. Bendrovės duomenimis, incidentas neapėmė savarankiškai klientų administruojamų „ThingsBoard“ dieginių.",
+        "Pirminės prieigos technika kol kas neviešinama. Žinoma, kad incidentas susijęs su konkrečiu debesijos infrastruktūros diegimu, o ne su paskelbta universalia produkto spraga. Tyrėjai bendrovėje pastebėjo itin automatizuotą veiklą, todėl įtaria, kad galėjo būti pasitelkti DI įrankiai. Tai nėra nepriklausomai patvirtintas faktas. Konceptuali patvirtintų aplinkybių schema: neteisėta prieiga prie debesijos aplinkos → JAV regiono duomenų ir paslapčių pasiekimas → dalies paslapčių bei šifravimo raktų nukopijavimas → galimos rizikos susijusių sistemų prieigai. Paskutinis etapas yra rizikos scenarijus, o ne įrodymas, kad nukentėjo visos integracijos.",
+        "Šio incidento esmė – skirtumas tarp užšifruotų duomenų ir patikimos šifravimo raktų apsaugos. Jeigu paslaptis saugoma užšifruota, tačiau šalia prieinamas ir jai iššifruoti skirtas raktas, vien šifravimo faktas neleidžia teigti, kad informacija saugi. Užpuolikui turint abi dalis, senos paslapties kopija gali išlikti naudinga net tada, kai platforma pakeičia savo vidinius raktus. Todėl reikia panaikinti pačios paslapties galiojimą jos išdavimo sistemoje, ne vien pakeisti nustatymą pažeistoje paslaugoje.",
+        "Daiktų interneto aplinkoje padariniai gali peržengti įprastą svetainės paskyros ribą. Įrenginio autentifikavimo duomenys dažnai leidžia sistemai atpažinti konkretų jutiklį ar valdiklį, o integracijos raktas gali suteikti teisę naudotis kita paslauga. Rizikos dydį nulemia turėtos teisės: tik duomenų skaitymui skirtas raktas paprastai sukelia mažesnę žalą nei plataus valdymo leidimą turintis raktas. Verslui svarbu inventorizuoti ne tik pavienius įrenginius, bet ir debesijos platformų ryšius su elektroniniu paštu, programų saugyklomis bei kitomis sistemomis.",
+        "Bendrovė nurodo, kad Europos regiono klientų duomenų bazė ir jų paslaptys nebuvo pasiektos, nors ten buvo pasiekta vidinė stebėjimo sistema. Paveiktiems JAV regiono klientams rekomenduojama pakeisti išorinių integracijų raktus, įrenginių autentifikavimo duomenis, paskyros slaptažodį bei atnaujinti dviejų veiksnių autentifikavimo nustatymus. Tiekėjas pranešė užblokavęs aptiktą prieigą, įdiegęs pataisas ir pakeitęs pažeistus vidinius raktus. Duomenų pakeitimo požymių kol kas nenustatyta, tačiau galimybė neatmetama. Kitas oficialus atnaujinimas numatytas ne vėliau kaip sausio 10 d.",
+        "Hipotetinis pavyzdys: nedidelė Lietuvos įmonė naudoja debesijos platformą sandėlio temperatūros kontrolei ir siunčia įspėjimus per atskirą pranešimų paslaugą. Jeigu pastarosios prieigos raktas patektų tretiesiems asmenims, įmonė turėtų ne vien pakeisti debesijos paskyros slaptažodį, bet ir atšaukti seną raktą pranešimų paslaugos paskyroje, išduoti naują ribotų teisių raktą bei patikrinti, ar įspėjimai vis dar siunčiami. Tai iliustracinė situacija, o ne nustatyta šio incidento pasekmė.",
+        "Praktinis kontrolinis sąrašas IT administratoriui: pirmiausia nustatyti, kuriame regione veikia naudojama paslauga ir kokios sistemos su ja sujungtos; pažymėti kiekvieno rakto savininką, paskirtį ir teises; pažeistos aplinkos paslaptis keisti jų išdavimo vietoje; atšaukti senus raktus ir sesijas; peržiūrėti nuo incidento pradžios sukauptus prisijungimų bei integracijų žurnalus; patikrinti įrenginių veikimą po pakeitimų; išsaugoti atliktų veiksmų registrą. Kritiniams įrenginiams keitimus planuoti taip, kad nekiltų pavojus jų saugiam fiziniam veikimui. Jei paslauga naudojama tik ES regione, vadovautis naujausiu tiekėjo paaiškinimu, o ne ankstyvu bendru perspėjimu.",
+        "BlackCore išvada: debesijos saugumo incidento metu įmonė turi gebėti greitai nustatyti, kokie raktai suteikia prieigą prie jos infrastruktūros ir kur juos galima panaikinti. Šifravimas, minimalios teisės, atskiras raktų valdymas ir periodiškai tikrinamas jų keitimo procesas turi veikti kartu. Jeigu verslas nežino, kokias teises išorės paslaugoms yra suteikęs arba kaip jas saugiai atšaukti, verta atlikti integracijų saugumo auditą ir prireikus kreiptis per BlackCore pagalbos formą."
+      ],
+      "sources": [
+        {
+          "name": "ThingsBoard – oficialus incidento pranešimas, 2027-01-01",
+          "url": "https://thingsboard.io/blog/thingsboard-cloud-security-incident/"
+        },
+        {
+          "name": "HOL – incidento ir klientų apsaugos veiksmų apžvalga, 2027-01-01",
+          "url": "https://hol.org/blog/thingsboard-cloud-security-incident"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-volvo-car-korea-dileriu-sistemos-incidentas",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "Įsilaužimai",
+      "region": "Pietų Korėja",
+      "title": "„Volvo Car Korea“ patvirtino įsilaužimą į pardavėjų valdymo sistemą: galimas klientų duomenų nutekėjimas",
+      "summary": "Pietų Korėjoje veikianti „Volvo“ bendrovė pranešė apie neteisėtą prieigą prie automobilių pardavėjų valdymo sistemos. Vyksta tyrimas, ar klientų informacija buvo pavogta.",
+      "body": [
+        "2027 m. sausio 1 d. „Volvo Car Korea“ informavo klientus apie saugumo incidentą, susijusį su jos naudojama pardavėjų valdymo sistema. Apie bendrovės pranešimą paskelbė Pietų Korėjos naujienų agentūra „Yonhap“ ir leidinys „The Asia Business Daily“. Galimas duomenų atskleidimas siejamas su 2026 m. gruodžio 30 d.",
+        "Potencialiai paveikta informacija apima klientų vardus, pavardes, kontaktinius duomenis ir gimimo datas. Bendrovė dar tikrina, ar asmens informacija iš tikrųjų nutekėjo, kiek žmonių galėjo nukentėti ir ar buvo pasiekti papildomi duomenys. Šiuo metu nėra pagrindo teigti, kad nukentėjo Lietuvos „Volvo“ klientai.",
+        "Įmonė pranešė apribojusi aptiktą neteisėtą prieigą ir tirianti incidento priežastis. Viešai nepaskelbta, kokia techninė spraga arba prieigos priemonė buvo panaudota.",
+        "Jei klientų informacija pateko sukčiams, ji galėtų padėti imituoti automobilių pardavėjo arba serviso darbuotojo skambučius ir laiškus. Gavus netikėtą prašymą patikslinti mokėjimo informaciją ar asmens duomenis, reikėtų susisiekti su pardavėju naudojant savarankiškai rastus oficialius kontaktus, o ne žinutėje pateiktą numerį.",
+        "Lietuvos automobilių prekybos ir remonto įmonėms šis incidentas primena, kad klientų valdymo sistemoms būtina skirti ne mažiau dėmesio nei mokėjimų infrastruktūrai. BlackCore rekomenduoja riboti darbuotojų prieigą pagal pareigas, įjungti daugiafaktorį autentifikavimą, laiku panaikinti nebereikalingas paskyras ir stebėti neįprastai dideles klientų duomenų peržiūras bei eksportavimą."
+      ],
+      "sources": [
+        {
+          "name": "Yonhap – bendrovės pranešimas klientams, 2027-01-01",
+          "url": "https://en.yna.co.kr/view/AEN20270101003900315?section=national%2Fnational"
+        },
+        {
+          "name": "The Asia Business Daily – incidento ir reagavimo apžvalga, 2027-01-01",
+          "url": "https://view.asiae.co.kr/en/article/2027010119393502035"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-vivaticket-bilietu-ir-grazinimu-incidentas",
       "published": "2027-01-02",
       "sourceDate": "2027-01-01",

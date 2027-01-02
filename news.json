@@ -2,6 +2,62 @@
   "version": 1,
   "items": [
     {
+      "id": "2027-01-02-argen-co-nariu-dokumentu-prieigos-incidentas",
+      "published": "2027-01-02",
+      "sourceDate": "2026-12-31",
+      "category": "Duomenų nutekėjimai",
+      "region": "Belgija / ES",
+      "title": "Belgijos „Argen-Co“ incidentas: dėl konfigūracijos klaidos internete buvo prieinami narių dokumentai",
+      "summary": "Finansų kooperatyvas „Argen-Co“ uždarė netinkamai apsaugotą dokumentų saugyklą, kurioje buvo ir tapatybės dokumentų kopijų. Piktavalių prieiga prie asmens duomenų kol kas nenustatyta, tačiau jos negalima atmesti.",
+      "body": [
+        "2026 m. gruodžio 31 d. Belgijos žiniasklaida pranešė apie banko „Argenta“ akcininko, kooperatyvo „Argen-Co“, atskleistą saugumo incidentą. Oficialiuose kooperatyvo paaiškinimuose nurodoma, kad gruodžio 29 d. saugumo tyrėjas informavo apie netinkamai sukonfigūruotą dokumentų saugyklą, leidusią ieškoti ir atsisiųsti kooperatyvo narių dokumentus. Prieiga buvo nedelsiant uždaryta.",
+        "Priklausomai nuo konkrečios bylos turinio, dokumentuose galėjo būti vardų, adresų, gimimo datų, banko sąskaitų numerių, mokesčių ir dividendų dokumentų, asmens tapatybės kortelių kopijų, parašų bei su kooperatyvo naryste susijusios korespondencijos. Kai kuriuose dokumentuose galėjo būti informacijos apie buvusių ar esamų narių artimuosius.",
+        "Svarbus skirtumas: dokumentų viešas prieinamumas yra patvirtintas, bet jų atsisiuntimas nusikalstamais tikslais – ne. Kooperatyvas nurodė neradęs piktavališkos prieigos požymių, o dokumentai nebuvo pakeisti ar prarasti. Pasitelkti ekspertai atlieka tyrimą, apie įvykį informuota Belgijos duomenų apsaugos institucija. Tikslus paveiktų asmenų skaičius oficialiame pranešime nenurodytas.",
+        "Tokie duomenys gali padėti sukčiams įtikinamai apsimesti finansų įstaigos darbuotoju, notaru ar kitu patikimu asmeniu. Net jeigu skambinantysis žino tikrą vardą, sąskaitos numerį arba ankstesnio sandorio detales, tai savaime neįrodo jo tapatybės. Įtartinus mokėjimo prašymus reikėtų tikrinti nepriklausomu oficialiu kanalu ir neatskleisti prisijungimo bei patvirtinimo kodų.",
+        "Lietuvos įmonėms šis incidentas primena, kad dokumentų saugyklų prieigos teises reikia tikrinti ne tik sukuriant sistemą, bet ir po kiekvieno konfigūracijos pakeitimo. Patikrinkite, ar nuorodos į vidinius failus neveikia neprisijungus, ar saugykla neprieinama viešai, ar teisių suteikimas registruojamas ir ar žurnalai leidžia nustatyti neįprastą dokumentų atsisiuntimą. Patikras atlikite tik savo valdomoje arba autorizuotoje aplinkoje."
+      ],
+      "sources": [
+        {
+          "name": "The Brussels Times / Belga – incidento pranešimas, 2026-12-31",
+          "url": "https://www.brusselstimes.com/belgium/2468917/argenta-shareholder-hit-by-data-leak-exposing-member-documents"
+        },
+        {
+          "name": "Argen-Co – oficialus pranešimas nariams",
+          "url": "https://cdn.argenco.be/c850lmwlgqsqpm41av0xim66odzx"
+        },
+        {
+          "name": "Bel Infos – oficialaus pranešimo kontekstas, 2026-12-31",
+          "url": "https://belinfos.be/argen-co-fuite-donnees-cooperateurs-argenta-decembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-australijos-fuelwatch-valstybiniu-paslaugu-incidentas",
+      "published": "2027-01-02",
+      "sourceDate": "2027-01-01",
+      "category": "Įsilaužimai",
+      "region": "Australija",
+      "title": "Vakarų Australija dėl kibernetinio incidento sustabdė „FuelWatch“ ir dalį elektroninių paslaugų",
+      "summary": "Vakarų Australijos institucija laikinai išjungė degalų kainų portalą ir apribojo dalį elektroninių valstybės paslaugų. Tiriama, ar dėl neteisėtos prieigos galėjo kilti pavojus asmens duomenims.",
+      "body": [
+        "2027 m. sausio 1 d. Vakarų Australijos vietos valdžios, pramonės reguliavimo ir saugos departamentas (LGIRS) oficialiai pranešė apie aptiktą kibernetinę veiklą, susijusią su degalų kainų palyginimo sistema „FuelWatch“. Institucija nusprendė laikinai sustabdyti portalą ir kai kurias kitas elektronines funkcijas, kol bus įvertintas jų saugumas.",
+        "Departamentas leidiniui „The West Australian“ patvirtino, kad neteisėtos veiklos metu buvo pasiekta sistemoje laikoma informacija. Ar tarp jos buvo asmens duomenų, dar tiriama. Viešai nepaskelbta, kas įvykdė ataką, kokiu būdu buvo gauta prieiga ar kiek informacijos galėjo būti nukopijuota.",
+        "Apribotos ne vien degalų kainų paieškos funkcijos. Atsargumo sumetimais keliuose departamento portaluose laikinai sustabdyti elektroniniai mokėjimai, licencijų atnaujinimas bei formų pateikimas. Paslaugų atkūrimo data oficialiame pranešime nenurodyta.",
+        "Šis atvejis aktualus ir įmonėms, kurios vienoje infrastruktūroje palaiko kelias paslaugas. Net jei incidentas pirmiausia pastebimas vienoje sistemoje, prevencinis kitų funkcijų sustabdymas gali turėti finansinių ir veiklos pasekmių. Tai nėra įrodymas, kad visos sustabdytos sistemos buvo pažeistos.",
+        "Organizacijoms verta iš anksto numatyti alternatyvius klientų aptarnavimo ir mokėjimų kanalus, atskirti sistemų prieigos teises, centralizuotai registruoti įvykius ir reguliariai išbandyti saugų paslaugų atkūrimą. Naudotojai turėtų sekti oficialius pranešimus ir nesinaudoti netikėtuose laiškuose ar žinutėse siūlomomis nepatikrintomis mokėjimo alternatyvomis."
+      ],
+      "sources": [
+        {
+          "name": "Vakarų Australijos vyriausybė – oficialus pranešimas, 2027-01-01",
+          "url": "https://www.wa.gov.au/government/announcements/fuelwatch-website-temporarily-closed-other-lgirs-functions-disabled"
+        },
+        {
+          "name": "The West Australian – departamento atstovo paaiškinimas, 2027-01-01",
+          "url": "https://thewest.com.au/business/wa-government-pulls-fuelwatch-offline-disables-licence-renewals-and-payments-over-cyber-security-fears-c-23358674"
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-kuehne-nagel-logistikos-duomenu-incidentas",
       "published": "2027-01-02",
       "sourceDate": "2027-01-01",
